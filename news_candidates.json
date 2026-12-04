@@ -1,23 +1,281 @@
 {
-  "generated_at": "2026-12-04T21:37:33.159215+00:00",
+  "generated_at": "2026-12-04T23:35:44.873007+00:00",
   "dia_editorial": "2026-12-04",
   "zona_horaria": "UTC-4 (Santo Domingo)",
   "ventana_frescura": "2026-12-03 a 2026-12-04",
   "gemini_model": "gemini-2.5-flash-lite",
   "min_relevance": 6,
-  "count": 6,
+  "count": 17,
   "count_by_day": {
-    "2026-12-04": 6
+    "2026-12-04": 16,
+    "2026-12-03": 1
   },
-  "new_this_run": 6,
+  "new_this_run": 11,
   "already_published": 0,
   "out_of_window": 0,
   "ttl_days": 1,
   "max_age_days": 1,
   "errors": 0,
   "sources": 19,
-  "elapsed_s": 1120.9,
+  "elapsed_s": 528.1,
   "candidates": [
+    {
+      "id": "n_6f76a649aab6fde7",
+      "source_key": "news_diariolibre_finanzas",
+      "source_name": "Diario Libre · Finanzas",
+      "url": "https://www.diariolibre.com/actualidad/nacional/2026/12/04/calle-en-moca-lleva-el-nombre-de-adriano-miguel-tejada-en-homenaje/3740181",
+      "title": "Calle en moca lleva el nombre de adriano miguel tejada en homenaje",
+      "summary": "URL Source: https://www.diariolibre.com/actualidad/nacional/2026/12/04/calle-en-moca-lleva-el-nombre-de-adriano-miguel-tejada-en-homenaje/3740181",
+      "body": "URL Source: https://www.diariolibre.com/actualidad/nacional/2026/12/04/calle-en-moca-lleva-el-nombre-de-adriano-miguel-tejada-en-homenaje/3740181",
+      "category": "Financiero",
+      "relevance": 10,
+      "señales": [
+        "entidad_rd"
+      ],
+      "rescatado_por_regla": false,
+      "cuerpo_recuperado": false,
+      "sin_ia": true,
+      "published_at": "2026-12-04T12:40:00+00:00",
+      "fecha_inferida_de_url": false,
+      "dia_editorial": "2026-12-04",
+      "fetched_at": "2026-12-04T23:33:58.727044+00:00",
+      "dia_lectura": "2026-12-04",
+      "status": "pending"
+    },
+    {
+      "id": "n_49b0dc509b60138d",
+      "source_key": "news_diariolibre_finanzas",
+      "source_name": "Diario Libre · Finanzas",
+      "url": "https://www.diariolibre.com/politica/congreso-nacional/2026/12/04/senado-aprueba-aumento-del-tope-de-deuda-en-rd75000-millones/3740152",
+      "title": "Senado aprueba aumento del tope de deuda en RD$75,000 millones",
+      "summary": "Title: Tras verlo solo un día y con urgencia, senadores elevan más de RD$75,000 millones el tope de deuda - Diario Libre",
+      "body": "Title: Tras verlo solo un día y con urgencia, senadores elevan más de RD$75,000 millones el tope de deuda - Diario Libre URL Source: https://www.diariolibre.com/politica/congreso-nacional/2026/12/04/senado-aprueba-aumento-del-tope-de-deuda-en-rd75000-millones/3740152",
+      "category": "Financiero",
+      "relevance": 10,
+      "señales": [
+        "entidad_rd",
+        "hecho"
+      ],
+      "rescatado_por_regla": false,
+      "cuerpo_recuperado": false,
+      "sin_ia": true,
+      "published_at": "2026-12-04T12:06:00+00:00",
+      "fecha_inferida_de_url": false,
+      "dia_editorial": "2026-12-04",
+      "fetched_at": "2026-12-04T23:33:57.843622+00:00",
+      "dia_lectura": "2026-12-04",
+      "status": "pending"
+    },
+    {
+      "id": "n_1ece0d3dea100449",
+      "source_key": "news_diariolibre_finanzas",
+      "source_name": "Diario Libre · Finanzas",
+      "url": "https://www.diariolibre.com/mundo/america-latina/2026/12/04/lanzan-panfletos-contra-el-regimen-de-cuba-desde-una-avioneta/3740199",
+      "title": "Lanzan panfletos contra el régimen de Cuba desde una avioneta",
+      "summary": "URL Source: https://www.diariolibre.com/mundo/america-latina/2026/12/04/lanzan-panfletos-contra-el-regimen-de-cuba-desde-una-avioneta/3740199",
+      "body": "URL Source: https://www.diariolibre.com/mundo/america-latina/2026/12/04/lanzan-panfletos-contra-el-regimen-de-cuba-desde-una-avioneta/3740199",
+      "category": "Financiero",
+      "relevance": 10,
+      "señales": [
+        "entidad_rd"
+      ],
+      "rescatado_por_regla": false,
+      "cuerpo_recuperado": false,
+      "sin_ia": true,
+      "published_at": "2026-12-04T13:06:00+00:00",
+      "fecha_inferida_de_url": false,
+      "dia_editorial": "2026-12-04",
+      "fetched_at": "2026-12-04T23:33:53.922694+00:00",
+      "dia_lectura": "2026-12-04",
+      "status": "pending"
+    },
+    {
+      "id": "n_70fc82c771169f97",
+      "source_key": "news_diariolibre_finanzas",
+      "source_name": "Diario Libre · Finanzas",
+      "url": "https://www.diariolibre.com/actualidad/ciudad/2026/12/04/calle-puerto-rico-refleja-contrastes-sociales-y-urbanisticos-en-sde/3739340",
+      "title": "Calle Puerto Rico refleja contrastes sociales y urbanísticos en SDE",
+      "summary": "URL Source: https://www.diariolibre.com/actualidad/ciudad/2026/12/04/calle-puerto-rico-refleja-contrastes-sociales-y-urbanisticos-en-sde/3739340",
+      "body": "URL Source: https://www.diariolibre.com/actualidad/ciudad/2026/12/04/calle-puerto-rico-refleja-contrastes-sociales-y-urbanisticos-en-sde/3739340",
+      "category": "Financiero",
+      "relevance": 10,
+      "señales": [
+        "entidad_rd"
+      ],
+      "rescatado_por_regla": false,
+      "cuerpo_recuperado": false,
+      "sin_ia": true,
+      "published_at": "2026-12-04T00:02:00+00:00",
+      "fecha_inferida_de_url": false,
+      "dia_editorial": "2026-12-03",
+      "fetched_at": "2026-12-04T23:33:52.954468+00:00",
+      "dia_lectura": "2026-12-04",
+      "status": "pending"
+    },
+    {
+      "id": "n_e2671443921212c9",
+      "source_key": "news_diariolibre",
+      "source_name": "Diario Libre · Economía",
+      "url": "https://www.diariolibre.com/revista/cultura/2026/12/04/festival-presidente-como-llegar-y-moverte-por-el-centro-olimpico/3740310",
+      "title": "Festival Presidente: cómo llegar y moverte por el Centro Olímpico",
+      "summary": "URL Source: https://www.diariolibre.com/revista/cultura/2026/12/04/festival-presidente-como-llegar-y-moverte-por-el-centro-olimpico/3740310",
+      "body": "URL Source: https://www.diariolibre.com/revista/cultura/2026/12/04/festival-presidente-como-llegar-y-moverte-por-el-centro-olimpico/3740310",
+      "category": "Financiero",
+      "relevance": 10,
+      "señales": [
+        "entidad_rd"
+      ],
+      "rescatado_por_regla": false,
+      "cuerpo_recuperado": false,
+      "sin_ia": true,
+      "published_at": "2026-12-04T14:53:00+00:00",
+      "fecha_inferida_de_url": false,
+      "dia_editorial": "2026-12-04",
+      "fetched_at": "2026-12-04T23:33:44.286574+00:00",
+      "dia_lectura": "2026-12-04",
+      "status": "pending"
+    },
+    {
+      "id": "n_8078b9dd6e3507da",
+      "source_key": "news_diariolibre",
+      "source_name": "Diario Libre · Economía",
+      "url": "https://www.diariolibre.com/actualidad/nacional/2026/12/04/dan-alta-a-estudiantes-intoxicados-por-golosinas-con-cannabis/3740346",
+      "title": "Dan alta a estudiantes intoxicados por golosinas con cannabis",
+      "summary": "URL Source: https://www.diariolibre.com/actualidad/nacional/2026/12/04/dan-alta-a-estudiantes-intoxicados-por-golosinas-con-cannabis/3740346",
+      "body": "URL Source: https://www.diariolibre.com/actualidad/nacional/2026/12/04/dan-alta-a-estudiantes-intoxicados-por-golosinas-con-cannabis/3740346",
+      "category": "Financiero",
+      "relevance": 10,
+      "señales": [
+        "entidad_rd"
+      ],
+      "rescatado_por_regla": false,
+      "cuerpo_recuperado": false,
+      "sin_ia": true,
+      "published_at": "2026-12-04T15:34:00+00:00",
+      "fecha_inferida_de_url": false,
+      "dia_editorial": "2026-12-04",
+      "fetched_at": "2026-12-04T23:33:44.002084+00:00",
+      "dia_lectura": "2026-12-04",
+      "status": "pending"
+    },
+    {
+      "id": "n_da7297ff2be9f13b",
+      "source_key": "news_diariolibre",
+      "source_name": "Diario Libre · Economía",
+      "url": "https://www.diariolibre.com/mundo/america-latina/2026/12/04/una-avioneta-lanza-panfletos-sobre-la-habana-para-exigir-elecciones/3740474",
+      "title": "Una avioneta lanza panfletos sobre La Habana para exigir elecciones",
+      "summary": "URL Source: https://www.diariolibre.com/mundo/america-latina/2026/12/04/una-avioneta-lanza-panfletos-sobre-la-habana-para-exigir-elecciones/3740474",
+      "body": "URL Source: https://www.diariolibre.com/mundo/america-latina/2026/12/04/una-avioneta-lanza-panfletos-sobre-la-habana-para-exigir-elecciones/3740474",
+      "category": "Financiero",
+      "relevance": 10,
+      "señales": [
+        "entidad_rd",
+        "hecho"
+      ],
+      "rescatado_por_regla": false,
+      "cuerpo_recuperado": false,
+      "sin_ia": true,
+      "published_at": "2026-12-04T17:53:00+00:00",
+      "fecha_inferida_de_url": false,
+      "dia_editorial": "2026-12-04",
+      "fetched_at": "2026-12-04T23:33:39.908469+00:00",
+      "dia_lectura": "2026-12-04",
+      "status": "pending"
+    },
+    {
+      "id": "n_c3e9b8ca72cad399",
+      "source_key": "news_diariolibre",
+      "source_name": "Diario Libre · Economía",
+      "url": "https://www.diariolibre.com/actualidad/justicia/2026/12/04/desindexacion-de-medios-en-republica-dominicana-genera-preocupacion/3740516",
+      "title": "Desindexación de medios en República Dominicana genera preocupación",
+      "summary": "URL Source: https://www.diariolibre.com/actualidad/justicia/2026/12/04/desindexacion-de-medios-en-republica-dominicana-genera-preocupacion/3740516",
+      "body": "URL Source: https://www.diariolibre.com/actualidad/justicia/2026/12/04/desindexacion-de-medios-en-republica-dominicana-genera-preocupacion/3740516",
+      "category": "Financiero",
+      "relevance": 10,
+      "señales": [
+        "entidad_rd",
+        "hecho"
+      ],
+      "rescatado_por_regla": false,
+      "cuerpo_recuperado": false,
+      "sin_ia": true,
+      "published_at": "2026-12-04T18:31:00+00:00",
+      "fecha_inferida_de_url": false,
+      "dia_editorial": "2026-12-04",
+      "fetched_at": "2026-12-04T23:33:39.533283+00:00",
+      "dia_lectura": "2026-12-04",
+      "status": "pending"
+    },
+    {
+      "id": "n_7dfefd624283011d",
+      "source_key": "news_diariolibre",
+      "source_name": "Diario Libre · Economía",
+      "url": "https://www.diariolibre.com/planeta/medioambiente/2026/12/04/fuertes-lluvias-causan-congestion-e-inundaciones-en-distrito-nacional/3740442",
+      "title": "Fuertes lluvias causan congestión e inundaciones en Distrito Nacional",
+      "summary": "URL Source: https://www.diariolibre.com/planeta/medioambiente/2026/12/04/fuertes-lluvias-causan-congestion-e-inundaciones-en-distrito-nacional/3740442",
+      "body": "URL Source: https://www.diariolibre.com/planeta/medioambiente/2026/12/04/fuertes-lluvias-causan-congestion-e-inundaciones-en-distrito-nacional/3740442",
+      "category": "Financiero",
+      "relevance": 10,
+      "señales": [
+        "entidad_rd"
+      ],
+      "rescatado_por_regla": false,
+      "cuerpo_recuperado": false,
+      "sin_ia": true,
+      "published_at": "2026-12-04T17:21:00+00:00",
+      "fecha_inferida_de_url": false,
+      "dia_editorial": "2026-12-04",
+      "fetched_at": "2026-12-04T23:33:33.529926+00:00",
+      "dia_lectura": "2026-12-04",
+      "status": "pending"
+    },
+    {
+      "id": "n_7d6bab0e65e80207",
+      "source_key": "news_diariolibre",
+      "source_name": "Diario Libre · Economía",
+      "url": "https://www.diariolibre.com/politica/partidos/2026/12/04/deuda-externa-dominicana-crece-por-debajo-del-promedio/3740456",
+      "title": "Deuda externa dominicana crece por debajo del promedio",
+      "summary": "Title: Gobierno responde a cuestionamientos del PLD: destaca menor ritmo de crecimiento de la deuda externa - Diario Libre",
+      "body": "Title: Gobierno responde a cuestionamientos del PLD: destaca menor ritmo de crecimiento de la deuda externa - Diario Libre URL Source: https://www.diariolibre.com/politica/partidos/2026/12/04/deuda-externa-dominicana-crece-por-debajo-del-promedio/3740456",
+      "category": "Financiero",
+      "relevance": 10,
+      "señales": [
+        "entidad_rd"
+      ],
+      "rescatado_por_regla": false,
+      "cuerpo_recuperado": false,
+      "sin_ia": true,
+      "published_at": "2026-12-04T17:36:00+00:00",
+      "fecha_inferida_de_url": false,
+      "dia_editorial": "2026-12-04",
+      "fetched_at": "2026-12-04T23:33:32.832227+00:00",
+      "dia_lectura": "2026-12-04",
+      "status": "pending"
+    },
+    {
+      "id": "n_174b912cef771fde",
+      "source_key": "news_eldinero",
+      "source_name": "El Dinero · Finanzas",
+      "url": "https://eldinero.com.do/390974/gobierno-congela-precios-de-principales-combustibles",
+      "title": "Gobierno congela precios de principales combustibles",
+      "summary": "El gobierno dominicano ha decidido congelar los precios de los principales combustibles, una medida que busca mitigar el impacto de la inflación en los hogares y empresas. Esta decisión podría tener repercusiones en el gasto público y en la política monetaria del Banco Central.",
+      "body": "El poder ejecutivo ha anunciado la congelación de los precios de los combustibles más consumidos en República Dominicana, buscando aliviar la presión inflacionaria sobre la economía. Esta medida, que entrará en vigor de inmediato, pretende estabilizar el costo de vida para los ciudadanos y las operaciones de diversos sectores productivos.",
+      "category": "Economia",
+      "relevance": 9,
+      "señales": [
+        "regulador",
+        "politica_monetaria"
+      ],
+      "rescatado_por_regla": false,
+      "cuerpo_recuperado": false,
+      "sin_ia": false,
+      "published_at": "2026-12-04T19:52:36+00:00",
+      "fecha_inferida_de_url": false,
+      "dia_editorial": "2026-12-04",
+      "fetched_at": "2026-12-04T23:27:24.504449+00:00",
+      "dia_lectura": "2026-12-04",
+      "status": "pending"
+    },
     {
       "id": "n_506a463985779695",
       "source_key": "news_gnews_bcrd",
@@ -161,43 +419,7 @@
       "relevance": 5,
       "señales": [],
       "detalle": "",
-      "fetched_at": "2026-12-04T21:19:08.883978+00:00"
-    },
-    {
-      "id": "n_73a7cefe41bc2e8b",
-      "motivo": "relevancia_baja",
-      "motivo_texto": "El modelo le puso poca relevancia financiera",
-      "title": "Eulen informa seguridad privada refuerza vigilancia ante movimiento comercial en diciembre",
-      "url": "https://eldinero.com.do/390977/eulen-informa-seguridad-privada-refuerza-vigilancia-ante-movimiento-comercial-en-diciembre",
-      "source_name": "El Dinero · Finanzas",
-      "relevance": 5,
-      "señales": [],
-      "detalle": "",
-      "fetched_at": "2026-12-04T21:19:14.768100+00:00"
-    },
-    {
-      "id": "n_174b912cef771fde",
-      "motivo": "relevancia_baja",
-      "motivo_texto": "El modelo le puso poca relevancia financiera",
-      "title": "Gobierno congela precios de principales combustibles",
-      "url": "https://eldinero.com.do/390974/gobierno-congela-precios-de-principales-combustibles",
-      "source_name": "El Dinero · Finanzas",
-      "relevance": 5,
-      "señales": [],
-      "detalle": "",
-      "fetched_at": "2026-12-04T21:19:26.647901+00:00"
-    },
-    {
-      "id": "n_64b2f29a1d6b8dc9",
-      "motivo": "relevancia_baja",
-      "motivo_texto": "El modelo le puso poca relevancia financiera",
-      "title": "MICM y Ceccom decomisan 26,000 artículos ilícitos en La Vega",
-      "url": "https://eldinero.com.do/390963/micm-y-ceccom-decomisan-26000-articulos-ilicitos-en-la-vega",
-      "source_name": "El Dinero · Finanzas",
-      "relevance": 5,
-      "señales": [],
-      "detalle": "",
-      "fetched_at": "2026-12-04T21:19:38.543263+00:00"
+      "fetched_at": "2026-12-04T23:27:00.843721+00:00"
     },
     {
       "id": "n_f0c322f696e676f1",
@@ -209,79 +431,67 @@
       "relevance": 5,
       "señales": [],
       "detalle": "",
-      "fetched_at": "2026-12-04T21:19:44.583511+00:00"
+      "fetched_at": "2026-12-04T23:27:12.795691+00:00"
     },
     {
-      "id": "n_70fc82c771169f97",
-      "motivo": "relevancia_baja",
-      "motivo_texto": "El modelo le puso poca relevancia financiera",
-      "title": "La calle Puerto Rico de Santo Domingo Este: un corredor que refleja transformación urbana",
-      "url": "https://www.diariolibre.com/actualidad/ciudad/2026/12/04/calle-puerto-rico-refleja-contrastes-sociales-y-urbanisticos-en-sde/3739340",
-      "source_name": "Diario Libre · Economía",
-      "relevance": 5,
+      "id": "n_73a7cefe41bc2e8b",
+      "motivo": "sin_detalle",
+      "motivo_texto": "El articulo no devolvio datos utiles",
+      "title": "Eulen informa seguridad privada refuerza vigilancia ante movimiento comercial en diciembre",
+      "url": "https://eldinero.com.do/390977/eulen-informa-seguridad-privada-refuerza-vigilancia-ante-movimiento-comercial-en-diciembre",
+      "source_name": "El Dinero · Finanzas",
+      "relevance": null,
       "señales": [],
       "detalle": "",
-      "fetched_at": "2026-12-04T21:20:00.802560+00:00"
+      "fetched_at": "2026-12-04T23:33:06.006757+00:00"
     },
     {
-      "id": "n_8078b9dd6e3507da",
-      "motivo": "relevancia_baja",
-      "motivo_texto": "El modelo le puso poca relevancia financiera",
-      "title": "Estudiantes intoxicados tras consumir presuntas golosinas con cannabis están en sus hogares",
-      "url": "https://www.diariolibre.com/actualidad/nacional/2026/12/04/dan-alta-a-estudiantes-intoxicados-por-golosinas-con-cannabis/3740346",
-      "source_name": "Diario Libre · Economía",
-      "relevance": 5,
+      "id": "n_64b2f29a1d6b8dc9",
+      "motivo": "sin_detalle",
+      "motivo_texto": "El articulo no devolvio datos utiles",
+      "title": "MICM y Ceccom decomisan 26,000 artículos ilícitos en La Vega",
+      "url": "https://eldinero.com.do/390963/micm-y-ceccom-decomisan-26000-articulos-ilicitos-en-la-vega",
+      "source_name": "El Dinero · Finanzas",
+      "relevance": null,
       "señales": [],
       "detalle": "",
-      "fetched_at": "2026-12-04T21:20:06.720384+00:00"
+      "fetched_at": "2026-12-04T23:33:17.971763+00:00"
     },
     {
-      "id": "n_e2671443921212c9",
-      "motivo": "relevancia_baja",
-      "motivo_texto": "El modelo le puso poca relevancia financiera",
-      "title": "Festival Presidente: todo lo que debes saber para llegar y moverte por el Centro Olímpico",
-      "url": "https://www.diariolibre.com/revista/cultura/2026/12/04/festival-presidente-como-llegar-y-moverte-por-el-centro-olimpico/3740310",
-      "source_name": "Diario Libre · Economía",
-      "relevance": 5,
+      "id": "n_fbb5771593a397e8",
+      "motivo": "sin_detalle",
+      "motivo_texto": "El articulo no devolvio datos utiles",
+      "title": "EE.UU. pierde 6,000 empleos en noviembre, pese a expectativas de creación de puestos de trabajo",
+      "url": "https://eldinero.com.do/390967/ee-uu-pierde-6000-empleos-en-noviembre-pese-a-expectativas-de-creacion-de-puestos-de-trabajo",
+      "source_name": "El Dinero · Finanzas",
+      "relevance": null,
       "señales": [],
       "detalle": "",
-      "fetched_at": "2026-12-04T21:20:12.869860+00:00"
-    },
-    {
-      "id": "n_e362a5e13dbb8b2f",
-      "motivo": "relevancia_baja",
-      "motivo_texto": "El modelo le puso poca relevancia financiera",
-      "title": "Estrellas del béisbol de RD y Puerto Rico se verán las caras en el Duelo del Caribe",
-      "url": "https://www.diariolibre.com/deportes/beisbol/2026/12/04/rd-y-puerto-rico-reuniran-a-sus-estrellas-en-el-duelo-del-caribe/3740275",
-      "source_name": "Diario Libre · Finanzas",
-      "relevance": 5,
-      "señales": [],
-      "detalle": "",
-      "fetched_at": "2026-12-04T21:21:00.853585+00:00"
+      "fetched_at": "2026-12-04T23:33:30.402743+00:00"
     },
     {
       "id": "n_8b9f9614266ea490",
-      "motivo": "relevancia_baja",
-      "motivo_texto": "El modelo le puso poca relevancia financiera",
-      "title": "Un hombre mató a puñaladas a una mujer y luego se lanzó frente a un tren del metro en Nueva York",
+      "motivo": "sin_detalle",
+      "motivo_texto": "El articulo no devolvio datos utiles",
+      "title": "Reportan caso de asesinato-suicidio en Nueva York",
       "url": "https://www.diariolibre.com/usa/actualidad/2026/12/04/reportan-caso-de-asesinato-suicidio-en-nueva-york/3740201",
       "source_name": "Diario Libre · Finanzas",
-      "relevance": 5,
+      "relevance": null,
       "señales": [],
-      "detalle": "",
-      "fetched_at": "2026-12-04T21:24:07.292811+00:00"
+      "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
+      "fetched_at": "2026-12-04T23:33:53.217785+00:00"
     },
     {
-      "id": "n_1ece0d3dea100449",
-      "motivo": "modelo_irrelevante",
-      "motivo_texto": "El modelo la marco como no noticiosa",
-      "title": "Lanzan panfletos contra el régimen cubano desde una avioneta sobre La Habana",
-      "url": "https://www.diariolibre.com/mundo/america-latina/2026/12/04/lanzan-panfletos-contra-el-regimen-de-cuba-desde-una-avioneta/3740199",
-      "source_name": "Diario Libre · Economía",
-      "relevance": 0,
+      "id": "n_e362a5e13dbb8b2f",
+      "motivo": "sin_detalle",
+      "motivo_texto": "El articulo no devolvio datos utiles",
+      "title": "RD y Puerto Rico reunirán a sus estrellas en el 'Duelo del Caribe'",
+      "url": "https://www.diariolibre.com/deportes/beisbol/2026/12/04/rd-y-puerto-rico-reuniran-a-sus-estrellas-en-el-duelo-del-caribe/3740275",
+      "source_name": "Diario Libre · Finanzas",
+      "relevance": null,
       "señales": [],
-      "detalle": "",
-      "fetched_at": "2026-12-04T21:20:24.918840+00:00"
+      "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
+      "fetched_at": "2026-12-04T23:33:53.878888+00:00"
     },
     {
       "id": "n_8d661def6f7d8b41",
@@ -293,7 +503,7 @@
       "relevance": null,
       "señales": [],
       "detalle": "el feed la fecha 2026-11-24, ventana 2026-12-03 a 2026-12-04",
-      "fetched_at": "2026-12-04T21:24:56.943551+00:00"
+      "fetched_at": "2026-12-04T23:34:17.193166+00:00"
     },
     {
       "id": "n_e00d7603e7330352",
@@ -305,7 +515,7 @@
       "relevance": null,
       "señales": [],
       "detalle": "el feed la fecha 2026-11-23, ventana 2026-12-03 a 2026-12-04",
-      "fetched_at": "2026-12-04T21:24:56.943656+00:00"
+      "fetched_at": "2026-12-04T23:34:17.193292+00:00"
     },
     {
       "id": "n_a6224c4825cba593",
@@ -317,7 +527,7 @@
       "relevance": null,
       "señales": [],
       "detalle": "el feed la fecha 2026-11-19, ventana 2026-12-03 a 2026-12-04",
-      "fetched_at": "2026-12-04T21:24:56.943755+00:00"
+      "fetched_at": "2026-12-04T23:34:17.193386+00:00"
     },
     {
       "id": "n_491d146ae3fc1adc",
@@ -329,7 +539,7 @@
       "relevance": null,
       "señales": [],
       "detalle": "el feed la fecha 2026-11-19, ventana 2026-12-03 a 2026-12-04",
-      "fetched_at": "2026-12-04T21:24:56.943850+00:00"
+      "fetched_at": "2026-12-04T23:34:17.193472+00:00"
     },
     {
       "id": "n_c5d3486f835ace55",
@@ -341,7 +551,7 @@
       "relevance": null,
       "señales": [],
       "detalle": "el feed la fecha 2026-11-19, ventana 2026-12-03 a 2026-12-04",
-      "fetched_at": "2026-12-04T21:24:56.943948+00:00"
+      "fetched_at": "2026-12-04T23:34:17.193558+00:00"
     },
     {
       "id": "n_22d6dce955e600a9",
@@ -353,7 +563,7 @@
       "relevance": null,
       "señales": [],
       "detalle": "el feed la fecha 2026-11-16, ventana 2026-12-03 a 2026-12-04",
-      "fetched_at": "2026-12-04T21:24:56.944047+00:00"
+      "fetched_at": "2026-12-04T23:34:17.193643+00:00"
     },
     {
       "id": "n_79caae90eae4d9e9",
@@ -365,31 +575,67 @@
       "relevance": null,
       "señales": [],
       "detalle": "el feed la fecha 2026-11-13, ventana 2026-12-03 a 2026-12-04",
-      "fetched_at": "2026-12-04T21:24:56.944141+00:00"
+      "fetched_at": "2026-12-04T23:34:17.193726+00:00"
     },
     {
       "id": "n_b241a4a54f30a3a6",
-      "motivo": "modelo_irrelevante",
-      "motivo_texto": "El modelo la marco como no noticiosa",
-      "title": "Just a moment...",
+      "motivo": "sin_detalle",
+      "motivo_texto": "El articulo no devolvio datos utiles",
+      "title": "Precio del Dólar en Chile hoy: El Peso chileno cotiza con pérdidas por segunda jornada consecutiva",
       "url": "https://www.fxstreet.es/news/precio-del-dolar-en-chile-hoy-el-peso-chileno-cotiza-con-perdidas-por-segunda-jornada-consecutiva-202612041950",
       "source_name": "Fuente guardada",
-      "relevance": 0,
+      "relevance": null,
       "señales": [],
-      "detalle": "",
-      "fetched_at": "2026-12-04T21:29:45.074118+00:00"
+      "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
+      "fetched_at": "2026-12-04T23:34:22.663694+00:00"
     },
     {
       "id": "n_3e22f546151695e5",
       "motivo": "sin_detalle",
       "motivo_texto": "El articulo no devolvio datos utiles",
-      "title": "Pronóstico del Precio del NZD/USD: Los bajistas ponen la mira en 0.5300 mientras la venta masiva se profundiza",
+      "title": "Pronóstico del NZD/USD: Los bajistas ponen la mira en 0.5300 mientras la venta masiva se profundiza",
       "url": "https://www.fxstreet.es/news/pronostico-del-precio-del-nzd-usd-los-bajistas-ponen-la-mira-en-05300-mientras-la-venta-masiva-se-profundiza-202612042019",
       "source_name": "Fuente guardada",
       "relevance": null,
       "señales": [],
-      "detalle": "",
-      "fetched_at": "2026-12-04T21:35:38.713076+00:00"
+      "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
+      "fetched_at": "2026-12-04T23:34:22.767615+00:00"
+    },
+    {
+      "id": "n_ea43a92ebcef3f9a",
+      "motivo": "sin_detalle",
+      "motivo_texto": "El articulo no devolvio datos utiles",
+      "title": "Pronóstico del Precio del USD/JPY: Los toros apuntan a 162.00 pese al riesgo de intervención",
+      "url": "https://www.fxstreet.es/news/pronostico-del-precio-del-usd-jpy-los-toros-apuntan-a-16200-pese-al-riesgo-de-intervencion-202612042244",
+      "source_name": "Fuente guardada",
+      "relevance": null,
+      "señales": [],
+      "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
+      "fetched_at": "2026-12-04T23:34:24.100969+00:00"
+    },
+    {
+      "id": "n_d6a8baa6bd91c30c",
+      "motivo": "sin_detalle",
+      "motivo_texto": "El articulo no devolvio datos utiles",
+      "title": "El Dólar australiano encuentra un cierto alivio en un NFP débil, pero las perspectivas del RBA pesan",
+      "url": "https://www.fxstreet.es/news/el-dolar-australiano-encuentra-cierto-alivio-en-unas-nominas-estadounidenses-debiles-pero-las-perspectivas-del-rba-pesan-202612041827",
+      "source_name": "Fuente guardada",
+      "relevance": null,
+      "señales": [],
+      "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
+      "fetched_at": "2026-12-04T23:34:24.894843+00:00"
+    },
+    {
+      "id": "n_1d1e2a8d0c00a992",
+      "motivo": "sin_detalle",
+      "motivo_texto": "El articulo no devolvio datos utiles",
+      "title": "Filipinas: La trayectoria de endurecimiento del BSP sigue en el punto de mira – UOB",
+      "url": "https://www.fxstreet.es/news/filipinas-la-trayectoria-de-endurecimiento-del-bsp-sigue-en-el-punto-de-mira-uob-202612041852",
+      "source_name": "Fuente guardada",
+      "relevance": null,
+      "señales": [],
+      "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
+      "fetched_at": "2026-12-04T23:34:27.874337+00:00"
     },
     {
       "id": "n_97be71b9b293b984",
@@ -401,43 +647,19 @@
       "relevance": null,
       "señales": [],
       "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
-      "fetched_at": "2026-12-04T21:35:41.313090+00:00"
+      "fetched_at": "2026-12-04T23:34:28.201714+00:00"
     },
     {
-      "id": "n_1d1e2a8d0c00a992",
+      "id": "n_fab771879178d653",
       "motivo": "sin_detalle",
       "motivo_texto": "El articulo no devolvio datos utiles",
-      "title": "Filipinas: la trayectoria de endurecimiento del BSP sigue en el punto de mira – UOB",
-      "url": "https://www.fxstreet.es/news/filipinas-la-trayectoria-de-endurecimiento-del-bsp-sigue-en-el-punto-de-mira-uob-202612041852",
-      "source_name": "Fuente guardada",
-      "relevance": null,
-      "señales": [],
-      "detalle": "",
-      "fetched_at": "2026-12-04T21:35:56.755200+00:00"
-    },
-    {
-      "id": "n_d6a8baa6bd91c30c",
-      "motivo": "sin_detalle",
-      "motivo_texto": "El articulo no devolvio datos utiles",
-      "title": "El Dólar australiano encuentra un cierto alivio en un NFP débil, pero las perspectivas del RBA pesan",
-      "url": "https://www.fxstreet.es/news/el-dolar-australiano-encuentra-cierto-alivio-en-unas-nominas-estadounidenses-debiles-pero-las-perspectivas-del-rba-pesan-202612041827",
-      "source_name": "Fuente guardada",
-      "relevance": null,
-      "señales": [],
-      "detalle": "",
-      "fetched_at": "2026-12-04T21:36:03.080811+00:00"
-    },
-    {
-      "id": "n_fbb5771593a397e8",
-      "motivo": "sin_detalle",
-      "motivo_texto": "El articulo no devolvio datos utiles",
-      "title": "EE.UU. pierde 6,000 empleos en noviembre, pese a expectativas de creación de puestos de trabajo",
-      "url": "https://eldinero.com.do/390967/ee-uu-pierde-6000-empleos-en-noviembre-pese-a-expectativas-de-creacion-de-puestos-de-trabajo",
+      "title": "OCDE prevé que la economía mundial crezca un 3.2% en 2026 y un 3.3% en 2027",
+      "url": "https://eldinero.com.do/390964/ocde-preve-que-la-economia-mundial-crezca-un-3-2-en-2026-y-un-3-3-en-2027",
       "source_name": "El Dinero · RSS",
       "relevance": null,
       "señales": [],
       "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
-      "fetched_at": "2026-12-04T21:36:12.071107+00:00"
+      "fetched_at": "2026-12-04T23:34:35.957874+00:00"
     },
     {
       "id": "n_a24ff36916b6feec",
@@ -449,7 +671,7 @@
       "relevance": null,
       "señales": [],
       "detalle": "el feed la fecha 2026-09-15, ventana 2026-12-03 a 2026-12-04",
-      "fetched_at": "2026-12-04T21:36:14.245507+00:00"
+      "fetched_at": "2026-12-04T23:34:37.556251+00:00"
     },
     {
       "id": "n_fda5422143d81d87",
@@ -461,43 +683,43 @@
       "relevance": null,
       "señales": [],
       "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
-      "fetched_at": "2026-12-04T21:36:20.431008+00:00"
+      "fetched_at": "2026-12-04T23:34:39.706795+00:00"
     },
     {
-      "id": "n_160cc7933623ea4e",
+      "id": "n_7cd1515e45a60060",
       "motivo": "sin_detalle",
       "motivo_texto": "El articulo no devolvio datos utiles",
-      "title": "Dos torres en Piantini y el mismo silencio: la trágica coincidencia de Yenny Carolina y Melissa Medina",
-      "url": "https://hoy.com.do/el-pais/dos-torres-piantini-silencio-tragica-coincidencia-yenny-carolina-melissa-medina_1110887.html",
+      "title": "¿Cómo están los estudiantes intoxicados con presunto cannabis en Santiago y qué dice el Minerd?",
+      "url": "https://hoy.com.do/el-pais/estan-estudiantes-intoxicados-presunto-cannabis-santiago-dice-minerd_1110915.html",
       "source_name": "Hoy Digital · Economía",
       "relevance": null,
       "señales": [],
       "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
-      "fetched_at": "2026-12-04T21:36:20.918543+00:00"
+      "fetched_at": "2026-12-04T23:34:43.700584+00:00"
     },
     {
-      "id": "n_150fc58ad09bef4c",
+      "id": "n_7cbc64115da9330f",
       "motivo": "sin_detalle",
       "motivo_texto": "El articulo no devolvio datos utiles",
-      "title": "El «vestido de la venganza» de la princesa Diana vuelve a subasta: esta es su millonaria valoración",
-      "url": "https://hoy.com.do/vivir/alegria/vestido-venganza-princesa-diana-vuelve-subasta-millonaria-valoracion_1110883.html",
+      "title": "La lucha contra la corrupción también tiene un costo político, recuerda Luis Abinader",
+      "url": "https://hoy.com.do/el-pais/lucha-corrupcion-tambien-costo-politico-recuerda-luis-abinader_1110919.html",
       "source_name": "Hoy Digital · Economía",
       "relevance": null,
       "señales": [],
       "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
-      "fetched_at": "2026-12-04T21:36:22.535894+00:00"
+      "fetched_at": "2026-12-04T23:34:48.004952+00:00"
     },
     {
-      "id": "n_a4d43b1bb1a496fc",
-      "motivo": "sin_detalle",
-      "motivo_texto": "El articulo no devolvio datos utiles",
-      "title": "Licey espera a Vladimir Guerrero Jr., Bryan Bello y Cristian Javier para la recta final de diciembre",
-      "url": "https://hoy.com.do/deportes/licey-espera-vladimir-guerrero-jr-bryan-bello-cristian-javier-recta-final-diciembre_1110904.html",
+      "id": "n_0f9b018195b7b984",
+      "motivo": "sin_cuerpo",
+      "motivo_texto": "No se pudo leer el cuerpo del articulo",
+      "title": "Gobierno haitiano reabre el principal hospital de Puerto Príncipe tras expulsar a bandas",
+      "url": "https://hoy.com.do/el-mundo/el-caribe/gobierno-haitiano-reabre-principal-hospital-puerto-principe-expulsar-bandas_1110907.html",
       "source_name": "Hoy Digital · Economía",
       "relevance": null,
       "señales": [],
-      "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
-      "fetched_at": "2026-12-04T21:36:27.326040+00:00"
+      "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
+      "fetched_at": "2026-12-04T23:34:53.366539+00:00"
     },
     {
       "id": "n_34c3078bda701769",
@@ -509,91 +731,91 @@
       "relevance": null,
       "señales": [],
       "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
-      "fetched_at": "2026-12-04T21:36:29.383621+00:00"
+      "fetched_at": "2026-12-04T23:34:56.298123+00:00"
     },
     {
-      "id": "n_c537785d696f47d9",
+      "id": "n_d767bd2aaecd9a74",
       "motivo": "sin_detalle",
       "motivo_texto": "El articulo no devolvio datos utiles",
-      "title": "Entre pacas y pulgas: el comercio que mueve las calles dominicanas",
-      "url": "https://hoy.com.do/economia/pacas-pulgas-comercio-mueve-calles-dominicanas_1110884.html",
+      "title": "La SIP alerta sobre orden judicial que amenaza el acceso a información periodística en RD",
+      "url": "https://hoy.com.do/el-pais/sip-alerta-sobre-orden-judicial-amenaza-acceso-informacion-periodistica-rd_1110913.html",
       "source_name": "Hoy Digital · Economía",
       "relevance": null,
       "señales": [],
       "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
-      "fetched_at": "2026-12-04T21:36:31.781886+00:00"
+      "fetched_at": "2026-12-04T23:34:59.967898+00:00"
     },
     {
-      "id": "n_264322dd9450a760",
+      "id": "n_85ef728ce2473796",
       "motivo": "sin_detalle",
       "motivo_texto": "El articulo no devolvio datos utiles",
-      "title": "Dan de alta a cinco estudiantes afectados por consumo de gomitas con presunto cannabis en Santiago",
-      "url": "https://eldia.com.do/dan-de-alta-a-cinco-estudiantes-afectados-por-consumo-de-gomitas-con-presunto-cannabis-en-santiago",
+      "title": "Bad Bunny repitió y y volvió a ser el artista más escuchado en 2026 en el mundo en Spotify",
+      "url": "https://eldia.com.do/bad-bunny-repitio-y-y-volvio-a-ser-el-artista-mas-escuchado-en-2026-en-el-mundo-en-spotify",
       "source_name": "El Día · Económicas",
       "relevance": null,
       "señales": [],
       "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
-      "fetched_at": "2026-12-04T21:36:37.986564+00:00"
+      "fetched_at": "2026-12-04T23:35:11.818093+00:00"
     },
     {
-      "id": "n_f1fe52ef8ebd5389",
+      "id": "n_0fb606a136126878",
       "motivo": "sin_detalle",
       "motivo_texto": "El articulo no devolvio datos utiles",
-      "title": "Comerciantes desmienten irregularidades en importaciones de cebolla",
-      "url": "https://eldia.com.do/comerciantes-desmienten-irregularidades-en-importaciones-de-cebolla",
+      "title": "Abinader: “Combatir la corrupción requiere voluntad política”",
+      "url": "https://eldia.com.do/abinader-combatir-la-corrupcion-requiere-voluntad-politica",
       "source_name": "El Día · Económicas",
       "relevance": null,
       "señales": [],
       "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
-      "fetched_at": "2026-12-04T21:36:38.404072+00:00"
+      "fetched_at": "2026-12-04T23:35:12.442870+00:00"
     },
     {
-      "id": "n_a4a23ef826b9dcf2",
+      "id": "n_fa666a5ad30ec233",
       "motivo": "sin_detalle",
       "motivo_texto": "El articulo no devolvio datos utiles",
-      "title": "Jasson Domínguez y Leandro López electos en Águilas de la Semana",
-      "url": "https://eldia.com.do/dominguez-y-lopez-reciben-distincion-aguilas",
+      "title": "Precandidatos del PLD recorren comunidad de La Ciénaga en Puerto Plata",
+      "url": "https://eldia.com.do/precandidatos-del-pld-recorren-comunidad-de-la-cienaga-en-puerto-plata",
       "source_name": "El Día · Económicas",
       "relevance": null,
       "señales": [],
       "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
-      "fetched_at": "2026-12-04T21:36:38.805256+00:00"
+      "fetched_at": "2026-12-04T23:35:12.910088+00:00"
     },
     {
-      "id": "n_8c33449e68f0af00",
+      "id": "n_4195298990e04fd9",
       "motivo": "sin_detalle",
       "motivo_texto": "El articulo no devolvio datos utiles",
-      "title": "Al menos 5 personas mueren en una explosión en el principal centro nuclear de Rusia, según las autoridades",
-      "url": "https://eldia.com.do/al-menos-5-personas-mueren-en-una-explosion-en-el-principal-centro-nuclear-de-rusia-segun-las-autoridades",
+      "title": "‘La Odisea’ rompe el récord histórico de los Critics Choice Awards con 19 nominaciones",
+      "url": "https://eldia.com.do/la-odisea-rompe-el-record-historico-de-los-critics-choice-awards-con-19-nominaciones",
       "source_name": "El Día · Económicas",
       "relevance": null,
       "señales": [],
       "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
-      "fetched_at": "2026-12-04T21:36:42.335681+00:00"
+      "fetched_at": "2026-12-04T23:35:13.381972+00:00"
     },
     {
-      "id": "n_683a2b51c2273a82",
+      "id": "n_3e3e548c90d6fdb7",
       "motivo": "sin_detalle",
       "motivo_texto": "El articulo no devolvio datos utiles",
-      "title": "Gobierno congela precios de los combustibles del 4 al 11 de diciembre",
-      "url": "https://eldia.com.do/gobierno-congela-precios-de-los-combustibles-del-4-al-11-de-diciembre",
+      "title": "Luis Miguel estrena nuevo sencillo 'Mi gran amor', el primero en casi una década",
+      "url": "https://eldia.com.do/luis-miguel-estrena-nuevo-sencillo-mi-gran-amor-el-primero-en-casi-una-decada",
       "source_name": "El Día · Económicas",
       "relevance": null,
       "señales": [],
       "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
-      "fetched_at": "2026-12-04T21:36:45.424547+00:00"
+      "fetched_at": "2026-12-04T23:35:16.179956+00:00"
     },
     {
-      "id": "n_773d3afbcaf22007",
+      "id": "n_ad779df0ffe2448b",
       "motivo": "sin_detalle",
       "motivo_texto": "El articulo no devolvio datos utiles",
-      "title": "Arrestan en EE.UU. a nigeriano-estadounidense por muerte de dominicana en Higüey",
-      "url": "https://eldia.com.do/arrestan-en-estados-unidos-a-ciudadano-nigeriano-y-norteamericano-por-muerte-de-dominicana-en-higuey",
+      "title": "La vida de José Joaquín Puello llega a un libro y un documental cinematográfico",
+      "url": "https://eldia.com.do/la-vida-de-jose-joaquin-puello-llega-a-un-libro-y-un-documental-cinematografico",
       "source_name": "El Día · Económicas",
       "relevance": null,
       "señales": [],
       "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
-      "fetched_at": "2026-12-04T21:36:53.659140+00:00"
+      "fetched_at": "2026-12-04T23:35:18.913262+00:00"
     },
     {
       "id": "n_6703230a97047ef8",
@@ -605,7 +827,7 @@
       "relevance": null,
       "señales": [],
       "detalle": "el feed la fecha 2026-12-01, ventana 2026-12-03 a 2026-12-04",
-      "fetched_at": "2026-12-04T21:37:08.252200+00:00"
+      "fetched_at": "2026-12-04T23:35:33.218632+00:00"
     },
     {
       "id": "n_2d0c73203b9768ff",
@@ -617,7 +839,7 @@
       "relevance": null,
       "señales": [],
       "detalle": "el feed la fecha 2026-12-02, ventana 2026-12-03 a 2026-12-04",
-      "fetched_at": "2026-12-04T21:37:08.252368+00:00"
+      "fetched_at": "2026-12-04T23:35:33.218799+00:00"
     },
     {
       "id": "n_06a61d61e970d221",
@@ -629,7 +851,7 @@
       "relevance": null,
       "señales": [],
       "detalle": "el feed la fecha 2026-12-01, ventana 2026-12-03 a 2026-12-04",
-      "fetched_at": "2026-12-04T21:37:08.252473+00:00"
+      "fetched_at": "2026-12-04T23:35:33.218902+00:00"
     },
     {
       "id": "n_2b0d80a8c6eab431",
@@ -641,7 +863,67 @@
       "relevance": null,
       "señales": [],
       "detalle": "el feed la fecha 2026-11-30, ventana 2026-12-03 a 2026-12-04",
-      "fetched_at": "2026-12-04T21:37:08.252674+00:00"
+      "fetched_at": "2026-12-04T23:35:33.219068+00:00"
+    },
+    {
+      "id": "n_165f9fc9b3117f40",
+      "motivo": "vieja",
+      "motivo_texto": "Publicada fuera del dia editorial en curso",
+      "title": "Ocho de cada 10 dólares en remesas que recibió República Dominicana en octubre llegaron desde Estados Unidos - Infobae",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPZ09QOWZ0UE9TYjRickw2Mk5IaGl3QzYyZ21jVlV2a3ZWVmlMYmh4SHRSYjJpYlI2dDZFcE5YSVZPQ3lXVDU2RjhoWU5OdHJwc0JsbXo1SXpQMjRjbWlWZXBXeHl6U2JubG1vdXdheHhwX0g4TmNJX0lVODRqNF9ha21KdV85M2syWDlONU9IUHcyUk5FNzRwWUNSOEZRYkN2VDNiMmRNS3o4Yll6NVJPRHhvcFBpQXNQV1F1bVMtQVZQOUhXLVhEaTJ4eGx0VjlIdlc5QTNPQ1IxSWN4eFl5aWhiYjlYV1dnVlYwcHlMa2VLT2NyeGlnR9IBkwJBVV95cUxPVDR1NkdxTFNrQ2Via1ZLMWhXcmNmSWNEWGlCTGdDR1JULXJWQnE2bmtQTEtYX3pXWWVXTU9rS2JFc2VaV3JLQjF3NkJ3M1U0dFVfdEhad1dmM0xwUklQT2tZREhZLTVMM1FvMHhiMldWUWtFNkZfTWwxbGhWQjZ4MURvZkNiRk5nWTdhVGV5dU1SQWtRWHVRZm5tUVpLdzNTaHlhZGY4aEk1YWVCcFBLMDliNF9LeF9xQVV4UGNaMVVIZ2FMSC14d3E4M1JGRGRlUUdMNkNXTVFCRjdjSWpNR09BaFdBNnpwQUdvR3FDYUZJa3dkQ2lETVVXQlpNQ0FaYTI0NHR0Y0c2Uy1yYVJHS3NiVQ?oc=5",
+      "source_name": "Google News · BCRD y política monetaria",
+      "relevance": null,
+      "señales": [],
+      "detalle": "el feed la fecha 2026-11-24, ventana 2026-12-03 a 2026-12-04",
+      "fetched_at": "2026-12-04T23:35:33.219298+00:00"
+    },
+    {
+      "id": "n_1ca42ab3993d1098",
+      "motivo": "vieja",
+      "motivo_texto": "Publicada fuera del dia editorial en curso",
+      "title": "Precio del dólar hoy martes 1 de diciembre de 2026 en RD: compra a RD$61.20 y venta a RD$61.80 - Revista Mercado",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVjM2d2RoTjZLR29XSDBMMUM3eEZMX2xCLTVPX3R2MXJCM0lUR1hqRDN0LXgtTGxmTURyeEZwX3ZldFhHeFJNcXdIMl8zTnVlUVJkeXZhQy1TWGxvQWJvZ1Bya2Z5a3RtTGxsMzdzSDhDQWlNaG5zdS02ckN5Wnc4S2dnNTNqWEpTRTZtTW03M202Z1JuQUFUeWw5dGhYZw?oc=5",
+      "source_name": "Google News · BCRD y política monetaria",
+      "relevance": null,
+      "señales": [],
+      "detalle": "el feed la fecha 2026-12-01, ventana 2026-12-03 a 2026-12-04",
+      "fetched_at": "2026-12-04T23:35:33.219395+00:00"
+    },
+    {
+      "id": "n_b26e61c688464908",
+      "motivo": "vieja",
+      "motivo_texto": "Publicada fuera del dia editorial en curso",
+      "title": "Precio del dólar hoy lunes 30 de noviembre de 2026 en RD: compra a RD$60.65 y venta a RD$61.10 - Revista Mercado",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPT2xhSmJTby1SVTNNM0xsbFNyd3h5Z3FHUXJDdDVYdmVJWlhzcVFNaHB6Zng0bHplazlQZlJfVzJMaDMwWnBPZE5iSzZJcENhYmJhZW91T2tfZmE0MHdUQ1pIUTJvRkxua1k3Z01ybkdSYmM2VDdpZk5WamwzdW1CeEtoeF94ck9aVGxWanc5Zk5yVmVNMHpWeE8zLU1QbG8?oc=5",
+      "source_name": "Google News · BCRD y política monetaria",
+      "relevance": null,
+      "señales": [],
+      "detalle": "el feed la fecha 2026-11-30, ventana 2026-12-03 a 2026-12-04",
+      "fetched_at": "2026-12-04T23:35:33.219493+00:00"
+    },
+    {
+      "id": "n_65c5cfcf18f188c5",
+      "motivo": "vieja",
+      "motivo_texto": "Publicada fuera del dia editorial en curso",
+      "title": "💵 El Banco Central de la República informó que las tasas de cambio para la compra y venta del Dólar Estadounidense para este 14 de noviembre de 2026, son de RD$60.3636/US$ y RD$60.8132/US$, respectivamente, las cuales servirán de referencia para - Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBnd3JqX3pjd2pibFdYZlhtdllManpGcDAxX0VFbExOaGJTMTkwZzFOc0JTNUZYY0lNVkR1MUk4U2ZZbzZMRG5SME1NdlhFbmUwbnc?oc=5",
+      "source_name": "Google News · BCRD y política monetaria",
+      "relevance": null,
+      "señales": [],
+      "detalle": "el feed la fecha 2026-11-14, ventana 2026-12-03 a 2026-12-04",
+      "fetched_at": "2026-12-04T23:35:33.219598+00:00"
+    },
+    {
+      "id": "n_e96b6ea8af9d636d",
+      "motivo": "vieja",
+      "motivo_texto": "Publicada fuera del dia editorial en curso",
+      "title": "El Banco Central mantiene su tasa de interés en 5.50% anual - Listín Diario",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUHhLeG9hNG5KdlZvcHRjZ2dzLW1GenNoS1JqSXpJM0ViaGtFcUZpUUw5b3Y2TXc3WlNobGtKREc5bXNPVmlmTHNPWXB6MlpZb18wOXlyT3Y0YWlMaHBMWEgycTVseDFYSWVzanBnMFdVXzlwOFFhRWdKRU9Ka3Z0UmpoR0VPM1NlajVrdWlUcy1JdW9fZFBYMGZ3NkpFNWJnb0tLcUhpRHdaMWxLczFN0gG0AUFVX3lxTE5vTzJwZHBBUldnVGVNOWprLWo3ZXUtWjBEQ1lreEhMSmkxVW95V1hWQmdveFQyRk9hQmpHX0xsUjMyaUlmTkF4R1RXaFBKRnh2cmc4bjlNVjVJRHZ5aTItQnRKc3JfMVJ3WlA5VHZsVkl2c3lrU2JqY1U0NFd4bDdIalA0bWlNNWRxNl93anNGeklnOG5hdmItUWxJTmxxVVJiODRsVVREekF6M3dQcnd6TF9weA?oc=5",
+      "source_name": "Google News · BCRD y política monetaria",
+      "relevance": null,
+      "señales": [],
+      "detalle": "el feed la fecha 2026-12-01, ventana 2026-12-03 a 2026-12-04",
+      "fetched_at": "2026-12-04T23:35:33.219769+00:00"
     },
     {
       "id": "n_49f94b5a64544c1e",
@@ -653,19 +935,7 @@
       "relevance": null,
       "señales": [],
       "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
-      "fetched_at": "2026-12-04T21:37:21.281249+00:00"
-    },
-    {
-      "id": "n_61ac879cd453cb70",
-      "motivo": "sin_detalle",
-      "motivo_texto": "El articulo no devolvio datos utiles",
-      "title": "Precio del dólar, este viernes 04 de diciembre de 2026, en República Dominicana - El Dia.com.do",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaVFreEJIQTF4T0l4ekN6QXhmMlNyVUFib0RvNnVtQ25meDZEanIxYnYza3dRNXpSRHUyS2ZuRV90VWNzZFlZOFB4ZkJVbFloUjkwd1QtZ3JtVXA0S3hKTjRzRmYxODRUcl9XeFY1YUJJSmUzajlEcUlsQjFQajdPOEFGQzZmbHpjQzJ3cE5ENG1yUThWUWJMX2tETVNZYmc2?oc=5",
-      "source_name": "Google News · BCRD y política monetaria",
-      "relevance": null,
-      "señales": [],
-      "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
-      "fetched_at": "2026-12-04T21:37:22.841926+00:00"
+      "fetched_at": "2026-12-04T23:35:34.486787+00:00"
     },
     {
       "id": "n_70c7b85ac21da7a4",
@@ -677,19 +947,7 @@
       "relevance": null,
       "señales": [],
       "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
-      "fetched_at": "2026-12-04T21:37:23.048896+00:00"
-    },
-    {
-      "id": "n_9dc407c85799bb39",
-      "motivo": "sin_detalle",
-      "motivo_texto": "El articulo no devolvio datos utiles",
-      "title": "Precio del dólar hoy en RD: 4 de diciembre de 2026 - El Caribe",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTUhra1pNZ2hhZE5DMkg3S0dNdHRMWUpXNGtlRGJ0elNtenhNMGF4RkZ5UjZCbGxnU0tZWV81UVBsdHBWU3BQX0Znb1R5cmR2WUJjQldhYjJNLUJKZU14SnVURnRvMVVldGFIVTdHQTFpQTZpaU03MmpwbnFhc3c0ZzRTS1l3dEdsNG5aNktaR3VROHpNN25sdmRB?oc=5",
-      "source_name": "Google News · BCRD y política monetaria",
-      "relevance": null,
-      "señales": [],
-      "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
-      "fetched_at": "2026-12-04T21:37:24.287176+00:00"
+      "fetched_at": "2026-12-04T23:35:34.992682+00:00"
     },
     {
       "id": "n_2359f5582bb71dc2",
@@ -701,7 +959,43 @@
       "relevance": null,
       "señales": [],
       "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
-      "fetched_at": "2026-12-04T21:37:24.336014+00:00"
+      "fetched_at": "2026-12-04T23:35:35.648777+00:00"
+    },
+    {
+      "id": "n_61ac879cd453cb70",
+      "motivo": "sin_detalle",
+      "motivo_texto": "El articulo no devolvio datos utiles",
+      "title": "Precio del dólar, este viernes 04 de diciembre de 2026, en República Dominicana - El Dia.com.do",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaVFreEJIQTF4T0l4ekN6QXhmMlNyVUFib0RvNnVtQ25meDZEanIxYnYza3dRNXpSRHUyS2ZuRV90VWNzZFlZOFB4ZkJVbFloUjkwd1QtZ3JtVXA0S3hKTjRzRmYxODRUcl9XeFY1YUJJSmUzajlEcUlsQjFQajdPOEFGQzZmbHpjQzJ3cE5ENG1yUThWUWJMX2tETVNZYmc2?oc=5",
+      "source_name": "Google News · BCRD y política monetaria",
+      "relevance": null,
+      "señales": [],
+      "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
+      "fetched_at": "2026-12-04T23:35:36.078271+00:00"
+    },
+    {
+      "id": "n_9dc407c85799bb39",
+      "motivo": "sin_cuerpo",
+      "motivo_texto": "No se pudo leer el cuerpo del articulo",
+      "title": "Precio del dólar hoy en RD: 4 de diciembre de 2026 - El Caribe",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTUhra1pNZ2hhZE5DMkg3S0dNdHRMWUpXNGtlRGJ0elNtenhNMGF4RkZ5UjZCbGxnU0tZWV81UVBsdHBWU3BQX0Znb1R5cmR2WUJjQldhYjJNLUJKZU14SnVURnRvMVVldGFIVTdHQTFpQTZpaU03MmpwbnFhc3c0ZzRTS1l3dEdsNG5aNktaR3VROHpNN25sdmRB?oc=5",
+      "source_name": "Google News · BCRD y política monetaria",
+      "relevance": null,
+      "señales": [],
+      "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
+      "fetched_at": "2026-12-04T23:35:36.764114+00:00"
+    },
+    {
+      "id": "n_35311dd2e545d623",
+      "motivo": "sin_cuerpo",
+      "motivo_texto": "No se pudo leer el cuerpo del articulo",
+      "title": "Precio del dólar, jueves 03 de diciembre de 2026, en República Dominicana - El Dia.com.do",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdV9KZEFiLXpSbl9VVGJWeW9UanlUdzgzdURsTm5qMzc3TEpxcm1XWllFeDBobXgyOVA3bE5ndG05VmFmZHBxZW1CSGdCSF91U3VTVm1qV2JMTFVYMVFoQnJrcnJLanBtN2dfbTRBbWU2TEh3dGx4Q3FiMHZ4Q1B3d1lWODJuX0VXWWg0dmJubDFXQUpzVTV2dg?oc=5",
+      "source_name": "Google News · BCRD y política monetaria",
+      "relevance": null,
+      "señales": [],
+      "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
+      "fetched_at": "2026-12-04T23:35:37.939672+00:00"
     },
     {
       "id": "n_212b557245d56315",
@@ -713,7 +1007,7 @@
       "relevance": null,
       "señales": [],
       "detalle": "el feed la fecha 2026-12-01, ventana 2026-12-03 a 2026-12-04",
-      "fetched_at": "2026-12-04T21:37:26.394072+00:00"
+      "fetched_at": "2026-12-04T23:35:39.965868+00:00"
     },
     {
       "id": "n_b050b20cb0fdcf57",
@@ -725,19 +1019,7 @@
       "relevance": null,
       "señales": [],
       "detalle": "el feed la fecha 2026-11-10, ventana 2026-12-03 a 2026-12-04",
-      "fetched_at": "2026-12-04T21:37:26.394185+00:00"
-    },
-    {
-      "id": "n_1d98a7603171232f",
-      "motivo": "vieja",
-      "motivo_texto": "Publicada fuera del dia editorial en curso",
-      "title": "La Superintendencia de Bancos regula la autorización de convenios de asociación entre entidades financieras - Dentons",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZ1ZBYUExQ1lXc3RleS1Yc2pBSHNaX01fX2Z5Vjdnc3VJdnVzaUZ6bmNyeXlucDRzMHZ3bWVhV1BkNmp2RUNJcnpZZGRlRW1wYlJmNVFmYS1YUkNxQUlJb0pxYzVsR0NpMVcwRUlMTWNwUC1JZkY1VHpJMDJ4eG9fVUVNVG5hdUg3RW92aGtmV3hja3ZmNXA1VXl4aFRNOFBwYkkwamdoZHdhekZjQ3BNRllsMjJqV0NRXzIxMFROS1psbGJ1azlGUkpacE90bjgyeUtCaHVxNA?oc=5",
-      "source_name": "Google News · Banca y Superintendencia",
-      "relevance": null,
-      "señales": [],
-      "detalle": "el feed la fecha 2026-08-14, ventana 2026-12-03 a 2026-12-04",
-      "fetched_at": "2026-12-04T21:37:26.394361+00:00"
+      "fetched_at": "2026-12-04T23:35:39.966069+00:00"
     },
     {
       "id": "n_0628b1e30c20fc54",
@@ -749,7 +1031,7 @@
       "relevance": null,
       "señales": [],
       "detalle": "el feed la fecha 2026-11-16, ventana 2026-12-03 a 2026-12-04",
-      "fetched_at": "2026-12-04T21:37:26.394466+00:00"
+      "fetched_at": "2026-12-04T23:35:39.966180+00:00"
     },
     {
       "id": "n_003f4a38f486b277",
@@ -761,19 +1043,7 @@
       "relevance": null,
       "señales": [],
       "detalle": "el feed la fecha 2026-11-30, ventana 2026-12-03 a 2026-12-04",
-      "fetched_at": "2026-12-04T21:37:26.394668+00:00"
-    },
-    {
-      "id": "n_eef3b3b532772bec",
-      "motivo": "vieja",
-      "motivo_texto": "Publicada fuera del dia editorial en curso",
-      "title": "La Superintendencia de Bancos de Guatemala cierra conferencias sobre lavado de dinero con foco en fraudes mediante inteligencia artificial - DPL News",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOTk1ldEkxbzNhSC1DNnVUSzEtZE51VWg0VlNnYVhGQndNVEdoZWptNC16UXE1dmNaeVY2b0ZOUEhFSkZURGdrUmMzdWpLWnpzOVhkMUVjOElFSkRGOEI4RFEydzFkdkJweThORDg0ZWtsRjR3LWJBemhvSVZPYVhTd1QtWU9ybE1QRW9ES3NvS1lSNDJPdDdCTWx5QV8tRWNJNHl1SlZGQkRrYkMwQ0VIQVpRMFV0OEFSUFdFejhZSUppNUR0WmJyRG01VjE2MEZldWE3YUZjOHh4dkdhbkJUUGxGeHVad084S24wczd6UUM?oc=5",
-      "source_name": "Google News · Banca y Superintendencia",
-      "relevance": null,
-      "señales": [],
-      "detalle": "el feed la fecha 2026-10-29, ventana 2026-12-03 a 2026-12-04",
-      "fetched_at": "2026-12-04T21:37:26.394766+00:00"
+      "fetched_at": "2026-12-04T23:35:39.966374+00:00"
     },
     {
       "id": "n_77ea713ba0dffe64",
@@ -785,19 +1055,67 @@
       "relevance": null,
       "señales": [],
       "detalle": "el feed la fecha 2026-11-18, ventana 2026-12-03 a 2026-12-04",
-      "fetched_at": "2026-12-04T21:37:26.394868+00:00"
+      "fetched_at": "2026-12-04T23:35:39.966487+00:00"
     },
     {
-      "id": "n_283cc53ffb307230",
+      "id": "n_4eefc505bfa03c90",
       "motivo": "vieja",
       "motivo_texto": "Publicada fuera del dia editorial en curso",
-      "title": "Superintendencia de Bancos impulsa estrategia para fortalecer el bienestar financiero de los deudores - Presidencia de la República Dominicana",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOME0zTHM1Slc0UjZGRkFwLU9GbGRTY3J3aDExZnJRVDNTUUZaYkZEQVRWenFlZC16SGdVQjV3UkhQcV9nSFF2N3laRkEzSUl0eVBFNDhVT2FkUjZTRHhVdm9iZF9qTW1xanBfWnVZN0xsZUQ2Ykp6ck56dFdXY204VTN1SWRPZnJaTmJYLS1pYmFxQ01nSmtlNl9hLXBlNnNOeXJZa1VUejRRV0lwRFQ4SXdGWXJkMmxla1VuLXgtZkNKZw?oc=5",
+      "title": "La banca dominicana gana RD$100,881 millones hasta octubre, 13.9 % más: qué bancos ganan más - Revista Mercado",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdlFvSHlQeVJ6bG9HSmEwelVsQ1pfRDd0a0tKeUJuZFphdldBeFZOaDAwalJIZjVIRmszcmwxS0t0UFNHMEU0YzFRa1ZiYWswR1EySFRuMWVoVVBCYUoyS3ZtMTdUNmNVSEl4SXVFdzQzQlhzdV9xMTAzV2x5NXJUR2g4YnQtOU4zXzNfVzNMX1EyZHRlS0RsQXVEamhoUld2ZEVuQWFkUlZjb1BRRGhr?oc=5",
       "source_name": "Google News · Banca y Superintendencia",
       "relevance": null,
       "señales": [],
-      "detalle": "el feed la fecha 2026-10-08, ventana 2026-12-03 a 2026-12-04",
-      "fetched_at": "2026-12-04T21:37:26.394962+00:00"
+      "detalle": "el feed la fecha 2026-11-26, ventana 2026-12-03 a 2026-12-04",
+      "fetched_at": "2026-12-04T23:35:39.966591+00:00"
+    },
+    {
+      "id": "n_31bc46beefd235ae",
+      "motivo": "vieja",
+      "motivo_texto": "Publicada fuera del dia editorial en curso",
+      "title": "Digitalización de la banca dominicana - El Dia.com.do",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBrVVZMSnpncnNzQjB4WElYVkVRVkIwbDNwTFh6cG95X2RBTUNka2hONGxCX2Zsb0REVFV3VlpINzlrOWlhbFFLWHdjZ3NXWFBDZnRJZ092QmtlV1VXUkxmdGJZRjVpRkFudmRN?oc=5",
+      "source_name": "Google News · Banca y Superintendencia",
+      "relevance": null,
+      "señales": [],
+      "detalle": "el feed la fecha 2026-11-16, ventana 2026-12-03 a 2026-12-04",
+      "fetched_at": "2026-12-04T23:35:39.966688+00:00"
+    },
+    {
+      "id": "n_f6f71f94afa4e02b",
+      "motivo": "vieja",
+      "motivo_texto": "Publicada fuera del dia editorial en curso",
+      "title": "Superintendencia de Bancos garantiza normalidad en RD pese a fallas en EE. UU. - El Caribe",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaWlkWUx0eExlUDItRnJiTkJHd2l0aEhEcXRpWlFYZ1VHNlZSLUtKU2xhbmFsVHVsbmwxWDBGX3FzdkJjZGUwWnI3MWhVVEtpR1ZvTlVaX0U5NmhLNVlnVWRNVWV6Wi1zdktHWlA2NWRuSjF4UHVZV2x3dGNTSDlyWFMyT2w0RFNCcS1wUjJOa2dkWjJET1hhZkU1VklESFlDVzBjR3pHc0lhQnI4dWctOFZGUThDbFpTSElr?oc=5",
+      "source_name": "Google News · Banca y Superintendencia",
+      "relevance": null,
+      "señales": [],
+      "detalle": "el feed la fecha 2026-11-17, ventana 2026-12-03 a 2026-12-04",
+      "fetched_at": "2026-12-04T23:35:39.966789+00:00"
+    },
+    {
+      "id": "n_d9c7becfdf9854f2",
+      "motivo": "vieja",
+      "motivo_texto": "Publicada fuera del dia editorial en curso",
+      "title": "“Ella está indignada y se siente usada”, afirma abogado de Liana Caballero y apunta a la Superintendencia de Bancos - Ñanduti",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYktLM0hIMjhfVTRZZlF1TldONDhBZTJTeHhmeERidzRnY0VacTYtS1YxSmN6VU5RR3NBcFd6Y3k1REZfX2xCRWJyVloxbzdhc2JuXzJHSllWZE1zQVQtQ0NYYkpLbWNKT0dEOFdub0NMREZWdFpVMGtDS0pzaUwta2pKUV9xZ1VZYnVWczdkNUFkMi1oYmNHNnlZTkEzaUVYb016VE11ZWVybngxM2tNcEtBUllmUUFQNlRyV3hMcnMxWHdqNGMzSnVzZ2tweWgt?oc=5",
+      "source_name": "Google News · Banca y Superintendencia",
+      "relevance": null,
+      "señales": [],
+      "detalle": "el feed la fecha 2026-12-02, ventana 2026-12-03 a 2026-12-04",
+      "fetched_at": "2026-12-04T23:35:39.966890+00:00"
+    },
+    {
+      "id": "n_1d98a7603171232f",
+      "motivo": "vieja",
+      "motivo_texto": "Publicada fuera del dia editorial en curso",
+      "title": "La Superintendencia de Bancos regula la autorización de convenios de asociación entre entidades financieras - Dentons",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZ1ZBYUExQ1lXc3RleS1Yc2pBSHNaX01fX2Z5Vjdnc3VJdnVzaUZ6bmNyeXlucDRzMHZ3bWVhV1BkNmp2RUNJcnpZZGRlRW1wYlJmNVFmYS1YUkNxQUlJb0pxYzVsR0NpMVcwRUlMTWNwUC1JZkY1VHpJMDJ4eG9fVUVNVG5hdUg3RW92aGtmV3hja3ZmNXA1VXl4aFRNOFBwYkkwamdoZHdhekZjQ3BNRllsMjJqV0NRXzIxMFROS1psbGJ1azlGUkpacE90bjgyeUtCaHVxNA?oc=5",
+      "source_name": "Google News · Banca y Superintendencia",
+      "relevance": null,
+      "señales": [],
+      "detalle": "el feed la fecha 2026-08-14, ventana 2026-12-03 a 2026-12-04",
+      "fetched_at": "2026-12-04T23:35:39.967049+00:00"
     },
     {
       "id": "n_ba5789299f0d7c20",
@@ -809,67 +1127,7 @@
       "relevance": null,
       "señales": [],
       "detalle": "el feed la fecha 2026-11-18, ventana 2026-12-03 a 2026-12-04",
-      "fetched_at": "2026-12-04T21:37:26.395086+00:00"
-    },
-    {
-      "id": "n_60bb9e7b52c29151",
-      "motivo": "vieja",
-      "motivo_texto": "Publicada fuera del dia editorial en curso",
-      "title": "Superintendencia de Bancos inaugura salón de reuniones en honor a Socorro de la Cruz - El Nuevo Diario",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRnpiN1hzQ2szbnlyZnEtVXhaRElLMzU0d2ttSjNEN2pkb3VXMnh6bTQwRXd3dTdjRml6S2s5Yi05YWF6S1ZIUHNkRjBvMFY2a08welFpY0xaT1piaXZfYmoxTXJ4NnVpWjhLdUp4VGhIVmZHTVRTY3hnNHQxYnMtUTJOaEZMckhGMFpSd2cxVzItMmNjZHlLX3ZuS1E2dlhTSjU3SkxfMkk1czVYaTRSOUJvcm4?oc=5",
-      "source_name": "Google News · Banca y Superintendencia",
-      "relevance": null,
-      "señales": [],
-      "detalle": "el feed la fecha 2026-11-27, ventana 2026-12-03 a 2026-12-04",
-      "fetched_at": "2026-12-04T21:37:26.395187+00:00"
-    },
-    {
-      "id": "n_f0324ba66c647069",
-      "motivo": "vieja",
-      "motivo_texto": "Publicada fuera del dia editorial en curso",
-      "title": "Superintendencia de Bancos habilita mecanismo para simplificar el cumplimiento de requerimientos de información regulatoria - Presidencia de la República Dominicana",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOGpyVnV6cHhPZWJTT084Sl9ZU25XX3BLNDRad1BQR2JlU2o2QWtPN1h1UWhRaFhxWkhFUmYwbHBVbGFtRW5ibi03dHRmVFJmZl9SQWlFRGtLZHpWM0JkMmV0anlURjVEUHVna2JGc2N3TWwtQzJEYVRjMWlOdnJwRzBTX1RlSmE0Nm45QUV3UzZVMXVsNVFyOGlMT3IzSWR6enUzbm8ybklVczBTM0czQVZoSFVjLVU4?oc=5",
-      "source_name": "Google News · Banca y Superintendencia",
-      "relevance": null,
-      "señales": [],
-      "detalle": "el feed la fecha 2026-09-16, ventana 2026-12-03 a 2026-12-04",
-      "fetched_at": "2026-12-04T21:37:26.395265+00:00"
-    },
-    {
-      "id": "n_60505f54f0f433e3",
-      "motivo": "vieja",
-      "motivo_texto": "Publicada fuera del dia editorial en curso",
-      "title": "Superintendencia de Bancos y BID promueven uso de economía conductual en el sector financiero - Acento",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTGV0blFFT2pzZEVkS2lFbkROa1FZbFVnY25XSFJjekt6QWVtVzBtWWlkYlJpNFgwZkplLTA3b3prSUp2OG1ORDhJaW81YzVKUFpyOU90NThQeEhTVjdGTnJFYVU5aWpxREpoZHhjR1RjOGxLdVZjLU5PTEV6Z2JvQ3k0dFBJbi1sRDE3VC1fX3RwdFlfTnlOQXlfQ21TZmt3eVhsYmRUQ2s2a2tTNjVYSWVFZHY4ZXhOcEtYR1JwZ2RlQkdlZkFITG8td1pvUWhpekJB0gHTAUFVX3lxTE1MZXRuUUVPanNkRWRLaUVuRE5rUVlsVWdjbldIUmN6S3pBZW1XMG1ZaWRiUmk0WDBmSmUtMDdvemtJSnY4bU5EOElpbzVjNUpQWnI5T3Q1OFB4SFNWN0ZOckVhVTlpanFESmhkeGNHVGM4bEt1VmMtTk9MRXpnYm9DeTR0UEluLWxEMTdULV9fdHB0WV9OeU5BeV9DbVNma3d5WGxiZFRDazZra1M2NVhJZUVkdjhleE5wS1hHUnBnZGVCR2VmQUhMby13Wm9RaGl6QkE?oc=5",
-      "source_name": "Google News · Banca y Superintendencia",
-      "relevance": null,
-      "señales": [],
-      "detalle": "el feed la fecha 2026-11-09, ventana 2026-12-03 a 2026-12-04",
-      "fetched_at": "2026-12-04T21:37:26.395333+00:00"
-    },
-    {
-      "id": "n_3ef2d7d5253477b3",
-      "motivo": "vieja",
-      "motivo_texto": "Publicada fuera del dia editorial en curso",
-      "title": "Superintendencia de Bancos impulsa la innovación regulatoria con intercambio internacional sobre economía conductual - Presidencia de la República Dominicana",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPT0pyU0lYc05vOUpYTVRYR3Z5WTZHWEZnR0VIOUQ1UE1qZ1hsa1lZcmVtdjJYcDE3bmxWT202OHBSa04waWxtNEFaSDVPRkJLbWlRUHhaWkR0czJSMldqSXpUN3JNTjNYMzJqRU5kakpVa2o4MWZaYWJSbndDMEJjTC1maTVvTU1ycUU3V1JsMnZNcFUxaXZvamo0YkUtOXVCNjJUTURZQURpNlNiOV9UVy1UX0k5enpMcGpmNnV6NGdoZENp?oc=5",
-      "source_name": "Google News · Banca y Superintendencia",
-      "relevance": null,
-      "señales": [],
-      "detalle": "el feed la fecha 2026-07-08, ventana 2026-12-03 a 2026-12-04",
-      "fetched_at": "2026-12-04T21:37:26.395396+00:00"
-    },
-    {
-      "id": "n_36379ff0e122be8d",
-      "motivo": "vieja",
-      "motivo_texto": "Publicada fuera del dia editorial en curso",
-      "title": "Superintendencia de Bancos deposita anteproyecto de ley para agilizar el acceso a bienes y fondos de personas fallecidas - Presidencia de la República Dominicana",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQc09HWGxNUFRTR0xzcGRIWm82NndvLTVfdGY0UGtvXy02RXByQVEzVUlOQkRsMkduRzVkcHREMmdoeGp4VU5TVVN5MDFxNlJNSGlfbU1RWnMxRjQ4aEw2QXN4bC1iN1p6TWRzQnVRbENiYmpyRTZwdzY3NzRGeF9GSU5QVS1wSmxwa3p4NzFUMGNMZ2pYdy16T0pScVRtU3l2STBDb3FJaXRvXzdsM1pHZlZHNlJ2YzEyOU9HdmtiV0N3dw?oc=5",
-      "source_name": "Google News · Banca y Superintendencia",
-      "relevance": null,
-      "señales": [],
-      "detalle": "el feed la fecha 2026-07-20, ventana 2026-12-03 a 2026-12-04",
-      "fetched_at": "2026-12-04T21:37:26.395457+00:00"
+      "fetched_at": "2026-12-04T23:35:39.967160+00:00"
     }
   ]
 }
