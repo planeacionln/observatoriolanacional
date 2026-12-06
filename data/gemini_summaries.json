@@ -1,22 +1,22 @@
 {
-  "generado_en": "2026-11-21T18:56:47.241062+00:00",
+  "generado_en": "2026-12-06T20:11:19.378099+00:00",
   "modelo": "gemini-2.5-flash-lite",
   "secciones": {
     "macro": {
-      "periodo": "2026-11",
-      "titulo": "Panorama macroeconómico dominicano: actividad en expansión y estabilidad cambiaria",
-      "resumen": "La economía dominicana muestra una tendencia de expansión, evidenciada por la aceleración del Índice Mensual de Actividad Económica (IMAE) en junio de 2026, que alcanzó un 6.40%. Paralelamente, se observa una apreciación del peso dominicano frente al dólar, reflejando un entorno de estabilidad cambiaria.",
+      "periodo": "2026-12",
+      "titulo": "Actividad económica acelera y la inflación se mantiene controlada",
+      "resumen": "La economía dominicana muestra una tendencia de aceleración en su ritmo de crecimiento, evidenciada por el IMAE. La inflación interanual se mantiene en niveles moderados, alejándose de los picos observados previamente.",
       "puntos": [
-        "El IMAE registró un crecimiento interanual de 6.40% en junio de 2026, marcando una aceleración respecto a meses previos.",
-        "El tipo de cambio del dólar ha mostrado una tendencia a la baja, cerrando en 60.34 RD$ el 17 de noviembre de 2026.",
-        "Las remesas, aunque volátiles, se mantuvieron en niveles elevados, superando los mil millones de dólares en varios meses recientes."
+        "El Índice Mensual de Actividad Económica (IMAE) registró un crecimiento de 6.40% en junio de 2026, marcando una aceleración respecto a meses anteriores.",
+        "La variación interanual del Índice de Precios al Consumidor (IPC) se situó en 4.98% en enero de 2026, mostrando una desaceleración respecto a 2023 y 2022.",
+        "Las remesas recibidas en junio de 2026 sumaron US$1,049.30 millones, manteniendo un flujo robusto aunque con variaciones mensuales."
       ],
       "vigilar": [
-        "La evolución de la inflación interanual, que se ubicó en 4.98% en enero de 2026.",
-        "Las decisiones de política monetaria de la Reserva Federal de Estados Unidos y su impacto en los flujos de capital.",
-        "Las proyecciones de crecimiento económico para 2026 y 2027, según el FMI y analistas locales."
+        "Comportamiento del tipo de cambio del dólar, que ha mostrado fluctuaciones recientes cerrando en RD$61.65 el 2 de diciembre de 2026.",
+        "Publicaciones futuras del Banco Central de la República Dominicana sobre indicadores monetarios y financieros.",
+        "Evolución de los precios del petróleo WTI, que se situaron en US$85.33 por barril el 3 de diciembre de 2026."
       ],
-      "generado_en": "2026-11-21T18:56:51.871144+00:00",
+      "generado_en": "2026-12-06T20:11:23.827236+00:00",
       "fuentes": [
         "bcrd",
         "titulares"
@@ -24,20 +24,20 @@
     },
     "sib": {
       "periodo": "2026-10",
-      "titulo": "Sistema Financiero: Calidad de Cartera y Rentabilidad Estables",
-      "resumen": "El sistema financiero dominicano mantiene indicadores de calidad de cartera y rentabilidad en niveles estables al cierre de octubre de 2026. Las Asociaciones de Ahorros y Préstamos (AAyP) presentan una morosidad de 2.05% y un ROE de 8.85%.",
+      "titulo": "Sistema financiero dominicano: estabilidad con retos en rentabilidad y eficiencia",
+      "resumen": "El sistema financiero dominicano mantiene indicadores de calidad de cartera estables, con una morosidad general en descenso, especialmente en la banca múltiple. La rentabilidad, medida por ROE y ROA, se mantiene sólida en el agregado del sistema, aunque con diferencias notables entre tipos de entidades. El sector de Asociaciones de Ahorros y Préstamos (AAyP) muestra una tendencia de crecimiento en activos y una morosidad contenida, pero enfrenta desafíos en eficiencia operativa.",
       "puntos": [
-        "La morosidad general del sistema se ubicó en 2.05% para las AAyP y 1.56% para los Bancos Múltiples.",
-        "El ROE promedio de las AAyP fue de 8.85%, mientras que el de los Bancos Múltiples alcanzó 20.28%.",
-        "La eficiencia (Cost-to-income) de las AAyP se situó en 64.40%, mostrando una mejora respecto a meses anteriores.",
-        "Los activos totales de las AAyP sumaron RD$444.2 mil millones al cierre del período."
+        "La morosidad general del sistema se ubicó en 2.05% para las AAyP y 1.56% para los Bancos Múltiples al cierre de octubre 2026.",
+        "El ROE promedio de las AAyP fue de 8.85% y el ROA de 1.57% en octubre 2026.",
+        "Los activos totales de las AAyP alcanzaron RD$444.2 mil millones en octubre 2026, mostrando una tendencia de crecimiento.",
+        "La eficiencia (CTI) de las AAyP se situó en 64.40% en octubre 2026, con una ligera mejora respecto al año anterior."
       ],
       "vigilar": [
-        "La morosidad de las AAyP mostró una leve alza en los últimos meses, cerrando en 2.05%.",
-        "La eficiencia de las AAyP, aunque mejoró, se mantiene por encima de la de los Bancos Múltiples.",
-        "Se observa una tendencia decreciente en la morosidad de los Bancos Múltiples, ubicándose en 1.56%."
+        "La morosidad de las AAyP se mantuvo en 2.05% en octubre 2026, con fluctuaciones en los meses previos.",
+        "La eficiencia (CTI) de las AAyP, aunque mejoró, se mantiene por encima de la banca múltiple.",
+        "Se observa una dispersión significativa en los indicadores de morosidad y rentabilidad entre las distintas asociaciones."
       ],
-      "generado_en": "2026-11-21T18:57:07.198704+00:00",
+      "generado_en": "2026-12-06T20:11:31.504594+00:00",
       "fuentes": [
         "sib_snapshot"
       ]
