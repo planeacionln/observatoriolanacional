@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T06:27:35.796080+00:00",
+  "generated_at": "2026-12-12T08:22:23.173841+00:00",
   "dia_editorial": "2026-12-12",
   "zona_horaria": "UTC-4 (Santo Domingo)",
   "ventana_frescura": "2026-12-11 a 2026-12-12",
@@ -10,14 +10,14 @@
     "2026-12-12": 1,
     "2026-12-11": 2
   },
-  "new_this_run": 3,
+  "new_this_run": 0,
   "already_published": 0,
   "out_of_window": 0,
   "ttl_days": 1,
   "max_age_days": 1,
   "errors": 0,
   "sources": 19,
-  "elapsed_s": 514.6,
+  "elapsed_s": 70.3,
   "candidates": [
     {
       "id": "n_ba3920472b4466cf",
@@ -92,135 +92,147 @@
   "discarded": [
     {
       "id": "n_958f64c0a6fd18a2",
-      "motivo": "sin_detalle",
-      "motivo_texto": "El articulo no devolvio datos utiles",
+      "motivo": "sin_cuerpo",
+      "motivo_texto": "No se pudo leer el cuerpo del articulo",
       "title": "Crecimiento en mipymes de la construcción fue limitado en 2025 y lento en lo que va de este año",
       "url": "https://eldinero.com.do/391654/crecimiento-en-mipymes-de-la-construccion-fue-limitado-en-2025-y-lento-en-lo-que-va-de-este-ano",
       "source_name": "El Dinero · Finanzas",
       "relevance": null,
       "señales": [],
-      "detalle": "",
-      "fetched_at": "2026-12-12T06:25:03.197566+00:00"
-    },
-    {
-      "id": "n_cf35c11b9fd22918",
-      "motivo": "sin_detalle",
-      "motivo_texto": "El articulo no devolvio datos utiles",
-      "title": "Gobierno destina RD$366.2 millones para mantener congelados precios de los combustibles",
-      "url": "https://eldinero.com.do/391648/gobierno-destina-rd366-2-millones-para-mantener-congelados-precios-de-los-combustibles",
-      "source_name": "El Dinero · Finanzas",
-      "relevance": null,
-      "señales": [],
-      "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
-      "fetched_at": "2026-12-12T06:25:03.600297+00:00"
-    },
-    {
-      "id": "n_8c7bfbb16340bb42",
-      "motivo": "sin_detalle",
-      "motivo_texto": "El articulo no devolvio datos utiles",
-      "title": "Fundéu presenta candidatas a palabra del año 2026",
-      "url": "https://eldinero.com.do/391645/fundeu-presenta-candidatas-a-palabra-del-ano-2026",
-      "source_name": "El Dinero · Finanzas",
-      "relevance": null,
-      "señales": [],
-      "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
-      "fetched_at": "2026-12-12T06:25:06.195619+00:00"
+      "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
+      "fetched_at": "2026-12-12T08:21:26.782230+00:00"
     },
     {
       "id": "n_d62e060b2bcdd701",
-      "motivo": "sin_detalle",
-      "motivo_texto": "El articulo no devolvio datos utiles",
+      "motivo": "sin_cuerpo",
+      "motivo_texto": "No se pudo leer el cuerpo del articulo",
       "title": "Luis David Flores, de elDinero, gana segundo lugar en Premio Regional de Periodismo en Sostenibilidad",
       "url": "https://eldinero.com.do/391651/luis-david-flores-de-eldinero-gana-segundo-lugar-en-premio-regional-de-periodismo-en-sostenibilidad",
       "source_name": "El Dinero · Finanzas",
       "relevance": null,
       "señales": [],
-      "detalle": "",
-      "fetched_at": "2026-12-12T06:25:15.252430+00:00"
+      "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
+      "fetched_at": "2026-12-12T08:21:27.580061+00:00"
     },
     {
       "id": "n_82f2b1103a755603",
-      "motivo": "sin_detalle",
-      "motivo_texto": "El articulo no devolvio datos utiles",
+      "motivo": "sin_cuerpo",
+      "motivo_texto": "No se pudo leer el cuerpo del articulo",
       "title": "Rolando Guzmán presenta en Intec su libro “Economía Monetaria”",
       "url": "https://eldinero.com.do/391663/rolando-guzman-presenta-en-intec-su-libro-economia-monetaria",
       "source_name": "El Dinero · Finanzas",
       "relevance": null,
       "señales": [],
-      "detalle": "",
-      "fetched_at": "2026-12-12T06:25:21.192234+00:00"
+      "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
+      "fetched_at": "2026-12-12T08:21:28.126516+00:00"
+    },
+    {
+      "id": "n_8c7bfbb16340bb42",
+      "motivo": "sin_cuerpo",
+      "motivo_texto": "No se pudo leer el cuerpo del articulo",
+      "title": "Fundéu presenta candidatas a palabra del año 2026",
+      "url": "https://eldinero.com.do/391645/fundeu-presenta-candidatas-a-palabra-del-ano-2026",
+      "source_name": "El Dinero · Finanzas",
+      "relevance": null,
+      "señales": [],
+      "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
+      "fetched_at": "2026-12-12T08:21:28.426059+00:00"
+    },
+    {
+      "id": "n_cf35c11b9fd22918",
+      "motivo": "sin_cuerpo",
+      "motivo_texto": "No se pudo leer el cuerpo del articulo",
+      "title": "Gobierno destina RD$366.2 millones para mantener congelados precios de los combustibles",
+      "url": "https://eldinero.com.do/391648/gobierno-destina-rd366-2-millones-para-mantener-congelados-precios-de-los-combustibles",
+      "source_name": "El Dinero · Finanzas",
+      "relevance": null,
+      "señales": [],
+      "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
+      "fetched_at": "2026-12-12T08:21:28.663523+00:00"
+    },
+    {
+      "id": "n_85440d426b28f147",
+      "motivo": "sin_cuerpo",
+      "motivo_texto": "No se pudo leer el cuerpo del articulo",
+      "title": "El ritmo de ventas de vehículos usados cae un 4.2% en EE.UU. en noviembre",
+      "url": "https://eldinero.com.do/391641/el-ritmo-de-ventas-de-vehiculos-usados-cae-un-4-2-en-ee-uu-en-noviembre",
+      "source_name": "El Dinero · Finanzas",
+      "relevance": null,
+      "señales": [],
+      "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
+      "fetched_at": "2026-12-12T08:21:29.143098+00:00"
     },
     {
       "id": "n_814c19cad69c3522",
-      "motivo": "sin_detalle",
-      "motivo_texto": "El articulo no devolvio datos utiles",
+      "motivo": "sin_cuerpo",
+      "motivo_texto": "No se pudo leer el cuerpo del articulo",
       "title": "Merengue y música urbana en el primer día del Festival Presidente 2026",
       "url": "https://www.diariolibre.com/revista/musica/2026/12/12/merengue-y-musica-urbana-en-el-primer-dia-del-festival-presidente-2026/3747315",
       "source_name": "Diario Libre · Economía",
       "relevance": null,
       "señales": [],
-      "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
-      "fetched_at": "2026-12-12T06:25:23.129942+00:00"
-    },
-    {
-      "id": "n_c3288ffd8154a3aa",
-      "motivo": "sin_detalle",
-      "motivo_texto": "El articulo no devolvio datos utiles",
-      "title": "Cuba tacha de \"fábula\" la oferta de EE. UU. para exilio de líderes",
-      "url": "https://www.diariolibre.com/mundo/america-latina/2026/12/11/cuba-tacha-de-fabula-la-oferta-de-ee-uu-para-exilio-de-lideres/3747281",
-      "source_name": "Diario Libre · Economía",
-      "relevance": null,
-      "señales": [],
-      "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
-      "fetched_at": "2026-12-12T06:25:23.171370+00:00"
+      "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
+      "fetched_at": "2026-12-12T08:21:31.749148+00:00"
     },
     {
       "id": "n_a0aa38c1ec181d5d",
-      "motivo": "sin_detalle",
-      "motivo_texto": "El articulo no devolvio datos utiles",
+      "motivo": "sin_cuerpo",
+      "motivo_texto": "No se pudo leer el cuerpo del articulo",
       "title": "Familia de Francheska Peralta espera respuestas",
       "url": "https://www.diariolibre.com/actualidad/nacional/2026/12/12/familia-de-francheska-peralta-espera-respuestas/3747266",
       "source_name": "Diario Libre · Economía",
       "relevance": null,
       "señales": [],
-      "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
-      "fetched_at": "2026-12-12T06:25:27.395256+00:00"
+      "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
+      "fetched_at": "2026-12-12T08:21:31.752832+00:00"
     },
     {
       "id": "n_9e4b9eb093377b12",
-      "motivo": "sin_detalle",
-      "motivo_texto": "El articulo no devolvio datos utiles",
+      "motivo": "sin_cuerpo",
+      "motivo_texto": "No se pudo leer el cuerpo del articulo",
       "title": "Noticias que fueron tendencia viernes 11",
       "url": "https://www.diariolibre.com/actualidad/nacional/2026/12/11/noticias-que-fueron-tendencia-viernes-11/3746737",
       "source_name": "Diario Libre · Economía",
       "relevance": null,
       "señales": [],
-      "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
-      "fetched_at": "2026-12-12T06:25:30.236162+00:00"
+      "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
+      "fetched_at": "2026-12-12T08:21:31.835689+00:00"
     },
     {
       "id": "n_ceef56c9758bb734",
-      "motivo": "sin_detalle",
-      "motivo_texto": "El articulo no devolvio datos utiles",
+      "motivo": "sin_cuerpo",
+      "motivo_texto": "No se pudo leer el cuerpo del articulo",
       "title": "Prensa de Nicaragua dice que Daniel Ortega está grave",
       "url": "https://www.diariolibre.com/mundo/america-latina/2026/12/11/prensa-de-nicaragua-dice-que-daniel-ortega-esta-grave/3747259",
       "source_name": "Diario Libre · Economía",
       "relevance": null,
       "señales": [],
-      "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
-      "fetched_at": "2026-12-12T06:25:30.585465+00:00"
+      "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
+      "fetched_at": "2026-12-12T08:21:31.880019+00:00"
     },
     {
       "id": "n_72126331aa17eddd",
-      "motivo": "sin_detalle",
-      "motivo_texto": "El articulo no devolvio datos utiles",
+      "motivo": "sin_cuerpo",
+      "motivo_texto": "No se pudo leer el cuerpo del articulo",
       "title": "Águilas le remontan al Licey y se colocan a un juego del cuarto lugar",
       "url": "https://www.diariolibre.com/deportes/beisbol/2026/12/11/aguilas-le-remontan-al-licey-y-se-colocan-a-un-juego-del-cuarto-lugar/3747287",
       "source_name": "Diario Libre · Economía",
       "relevance": null,
       "señales": [],
-      "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
-      "fetched_at": "2026-12-12T06:25:35.577371+00:00"
+      "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
+      "fetched_at": "2026-12-12T08:21:31.983899+00:00"
+    },
+    {
+      "id": "n_c3288ffd8154a3aa",
+      "motivo": "sin_cuerpo",
+      "motivo_texto": "No se pudo leer el cuerpo del articulo",
+      "title": "Cuba tacha de \"fábula\" la oferta de EE. UU. para exilio de líderes",
+      "url": "https://www.diariolibre.com/mundo/america-latina/2026/12/11/cuba-tacha-de-fabula-la-oferta-de-ee-uu-para-exilio-de-lideres/3747281",
+      "source_name": "Diario Libre · Economía",
+      "relevance": null,
+      "señales": [],
+      "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
+      "fetched_at": "2026-12-12T08:21:33.047604+00:00"
     },
     {
       "id": "n_ae73f0d7384f3602",
@@ -232,7 +244,7 @@
       "relevance": null,
       "señales": [],
       "detalle": "el feed la fecha 2026-12-10, ventana 2026-12-11 a 2026-12-12",
-      "fetched_at": "2026-12-12T06:26:06.665464+00:00"
+      "fetched_at": "2026-12-12T08:21:55.093585+00:00"
     },
     {
       "id": "n_fe8fa1e82c821b52",
@@ -244,7 +256,7 @@
       "relevance": null,
       "señales": [],
       "detalle": "el feed la fecha 2026-12-08, ventana 2026-12-11 a 2026-12-12",
-      "fetched_at": "2026-12-12T06:26:06.665515+00:00"
+      "fetched_at": "2026-12-12T08:21:55.093654+00:00"
     },
     {
       "id": "n_9393c8fde3db9394",
@@ -256,7 +268,7 @@
       "relevance": null,
       "señales": [],
       "detalle": "el feed la fecha 2026-12-07, ventana 2026-12-11 a 2026-12-12",
-      "fetched_at": "2026-12-12T06:26:06.665562+00:00"
+      "fetched_at": "2026-12-12T08:21:55.093710+00:00"
     },
     {
       "id": "n_fba87ca5ab875c3b",
@@ -268,7 +280,7 @@
       "relevance": null,
       "señales": [],
       "detalle": "el feed la fecha 2026-12-04, ventana 2026-12-11 a 2026-12-12",
-      "fetched_at": "2026-12-12T06:26:06.665604+00:00"
+      "fetched_at": "2026-12-12T08:21:55.093761+00:00"
     },
     {
       "id": "n_40cbb18ae81cd4b4",
@@ -280,7 +292,7 @@
       "relevance": null,
       "señales": [],
       "detalle": "el feed la fecha 2026-11-26, ventana 2026-12-11 a 2026-12-12",
-      "fetched_at": "2026-12-12T06:26:06.665672+00:00"
+      "fetched_at": "2026-12-12T08:21:55.093846+00:00"
     },
     {
       "id": "n_8d661def6f7d8b41",
@@ -292,7 +304,7 @@
       "relevance": null,
       "señales": [],
       "detalle": "el feed la fecha 2026-11-24, ventana 2026-12-11 a 2026-12-12",
-      "fetched_at": "2026-12-12T06:26:06.665712+00:00"
+      "fetched_at": "2026-12-12T08:21:55.093897+00:00"
     },
     {
       "id": "n_e00d7603e7330352",
@@ -304,7 +316,7 @@
       "relevance": null,
       "señales": [],
       "detalle": "el feed la fecha 2026-11-23, ventana 2026-12-11 a 2026-12-12",
-      "fetched_at": "2026-12-12T06:26:06.665759+00:00"
+      "fetched_at": "2026-12-12T08:21:55.093948+00:00"
     },
     {
       "id": "n_a6224c4825cba593",
@@ -316,7 +328,7 @@
       "relevance": null,
       "señales": [],
       "detalle": "el feed la fecha 2026-11-19, ventana 2026-12-11 a 2026-12-12",
-      "fetched_at": "2026-12-12T06:26:06.665802+00:00"
+      "fetched_at": "2026-12-12T08:21:55.093999+00:00"
     },
     {
       "id": "n_491d146ae3fc1adc",
@@ -328,19 +340,79 @@
       "relevance": null,
       "señales": [],
       "detalle": "el feed la fecha 2026-11-19, ventana 2026-12-11 a 2026-12-12",
-      "fetched_at": "2026-12-12T06:26:06.665841+00:00"
+      "fetched_at": "2026-12-12T08:21:55.094043+00:00"
     },
     {
-      "id": "n_85440d426b28f147",
-      "motivo": "sin_detalle",
-      "motivo_texto": "El articulo no devolvio datos utiles",
-      "title": "El ritmo de ventas de vehículos usados cae un 4.2% en EE.UU. en noviembre",
-      "url": "https://eldinero.com.do/391641/el-ritmo-de-ventas-de-vehiculos-usados-cae-un-4-2-en-ee-uu-en-noviembre",
-      "source_name": "El Dinero · RSS",
+      "id": "n_86730e557dd8853f",
+      "motivo": "sin_cuerpo",
+      "motivo_texto": "No se pudo leer el cuerpo del articulo",
+      "title": "China: Pekín señala una flexibilización monetaria más agresiva - Commerzbank",
+      "url": "https://www.fxstreet.es/news/china-pekin-senala-una-flexibilizacion-monetaria-mas-agresiva-commerzbank-202612111924",
+      "source_name": "Fuente guardada",
       "relevance": null,
       "señales": [],
-      "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
-      "fetched_at": "2026-12-12T06:26:14.022145+00:00"
+      "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
+      "fetched_at": "2026-12-12T08:21:57.943586+00:00"
+    },
+    {
+      "id": "n_d89ad54064309f94",
+      "motivo": "sin_cuerpo",
+      "motivo_texto": "No se pudo leer el cuerpo del articulo",
+      "title": "Pronóstico de la Plata: El XAG/USD intenta formar una base por encima de la SMA de 200 semanas",
+      "url": "https://www.fxstreet.es/news/plata-prevision-del-precio-el-xag-usd-intenta-formar-una-base-por-encima-de-la-sma-de-200-semanas-202612111748",
+      "source_name": "Fuente guardada",
+      "relevance": null,
+      "señales": [],
+      "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
+      "fetched_at": "2026-12-12T08:21:57.995286+00:00"
+    },
+    {
+      "id": "n_f4b52438dd4ea68f",
+      "motivo": "sin_cuerpo",
+      "motivo_texto": "No se pudo leer el cuerpo del articulo",
+      "title": "Yuan chino: Podría debilitarse frente al Dólar estadounidense – UOB",
+      "url": "https://www.fxstreet.es/news/yuan-chino-podria-debilitarse-frente-al-dolar-estadounidense-uob-202612112019",
+      "source_name": "Fuente guardada",
+      "relevance": null,
+      "señales": [],
+      "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
+      "fetched_at": "2026-12-12T08:21:58.039970+00:00"
+    },
+    {
+      "id": "n_243beffc475dfbe8",
+      "motivo": "sin_cuerpo",
+      "motivo_texto": "No se pudo leer el cuerpo del articulo",
+      "title": "Dólar de Singapur: Crecen los riesgos a la baja frente al Dólar estadounidense – UOB",
+      "url": "https://www.fxstreet.es/news/dolar-de-singapur-crecen-los-riesgos-a-la-baja-frente-al-dolar-estadounidense-uob-202612111724",
+      "source_name": "Fuente guardada",
+      "relevance": null,
+      "señales": [],
+      "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
+      "fetched_at": "2026-12-12T08:21:58.062015+00:00"
+    },
+    {
+      "id": "n_6f4212641d5cd33b",
+      "motivo": "sin_cuerpo",
+      "motivo_texto": "No se pudo leer el cuerpo del articulo",
+      "title": "Fed: Las empresas están decididas a trasladar las presiones generalizadas sobre los precios - Thomas Barkin",
+      "url": "https://www.fxstreet.es/news/barkin-de-la-fed-afirma-que-las-empresas-estan-decididas-a-trasladar-las-presiones-generalizadas-sobre-los-precios-202612111652",
+      "source_name": "Fuente guardada",
+      "relevance": null,
+      "señales": [],
+      "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
+      "fetched_at": "2026-12-12T08:21:58.083205+00:00"
+    },
+    {
+      "id": "n_252a82115c9d2abe",
+      "motivo": "sin_cuerpo",
+      "motivo_texto": "No se pudo leer el cuerpo del articulo",
+      "title": "China: La eficacia fiscal cobra protagonismo de cara a 2027 – Standard Chartered",
+      "url": "https://www.fxstreet.es/news/china-la-eficacia-fiscal-cobra-protagonismo-de-cara-a-2027-standard-chartered-202612111635",
+      "source_name": "Fuente guardada",
+      "relevance": null,
+      "señales": [],
+      "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
+      "fetched_at": "2026-12-12T08:21:58.249504+00:00"
     },
     {
       "id": "n_781098a4e0b0d60a",
@@ -352,7 +424,7 @@
       "relevance": null,
       "señales": [],
       "detalle": "el feed la fecha 2026-12-09, ventana 2026-12-11 a 2026-12-12",
-      "fetched_at": "2026-12-12T06:26:15.661306+00:00"
+      "fetched_at": "2026-12-12T08:22:06.001568+00:00"
     },
     {
       "id": "n_5ade7d372209c0b6",
@@ -364,7 +436,7 @@
       "relevance": null,
       "señales": [],
       "detalle": "el feed la fecha 2026-12-10, ventana 2026-12-11 a 2026-12-12",
-      "fetched_at": "2026-12-12T06:26:15.661372+00:00"
+      "fetched_at": "2026-12-12T08:22:06.001637+00:00"
     },
     {
       "id": "n_38903291ac5149cb",
@@ -376,139 +448,151 @@
       "relevance": null,
       "señales": [],
       "detalle": "el feed la fecha 2026-11-23, ventana 2026-12-11 a 2026-12-12",
-      "fetched_at": "2026-12-12T06:26:15.661419+00:00"
+      "fetched_at": "2026-12-12T08:22:06.001697+00:00"
     },
     {
       "id": "n_5aa9b3936e53285e",
-      "motivo": "sin_detalle",
-      "motivo_texto": "El articulo no devolvio datos utiles",
+      "motivo": "sin_cuerpo",
+      "motivo_texto": "No se pudo leer el cuerpo del articulo",
       "title": "En República Dominicana no se construyen pistas de atletismo desde hace más de 20 años",
       "url": "https://hoy.com.do/deportes/tenis/republica-dominicana-construyen-pistas-atletismo-20-anos_1111652.html",
       "source_name": "Hoy Digital · Economía",
       "relevance": null,
       "señales": [],
-      "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
-      "fetched_at": "2026-12-12T06:26:22.235641+00:00"
-    },
-    {
-      "id": "n_dcda0bc79a03ddec",
-      "motivo": "sin_detalle",
-      "motivo_texto": "El articulo no devolvio datos utiles",
-      "title": "Festival Presidente: primer día con un modelo de entretenimiento sostenible, inclusivo y de alto impacto económico",
-      "url": "https://hoy.com.do/vivir/alegria/festival-presidente-primer-dia-modelo-entretenimiento-sostenible-inclusivo-alto-impacto-economico_1111687.html",
-      "source_name": "Hoy Digital · Economía",
-      "relevance": null,
-      "señales": [],
-      "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
-      "fetched_at": "2026-12-12T06:26:23.157277+00:00"
+      "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
+      "fetched_at": "2026-12-12T08:22:06.174292+00:00"
     },
     {
       "id": "n_75c65439fe5ce690",
-      "motivo": "sin_detalle",
-      "motivo_texto": "El articulo no devolvio datos utiles",
+      "motivo": "sin_cuerpo",
+      "motivo_texto": "No se pudo leer el cuerpo del articulo",
       "title": "Arzobispo llama a rechazar la pasividad ante males sociales",
       "url": "https://hoy.com.do/el-pais/arzobispo-llama-rechazar-pasividad-males-sociales_1111676.html",
       "source_name": "Hoy Digital · Economía",
       "relevance": null,
       "señales": [],
-      "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
-      "fetched_at": "2026-12-12T06:26:24.373756+00:00"
+      "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
+      "fetched_at": "2026-12-12T08:22:06.198179+00:00"
     },
     {
-      "id": "n_b225b9f57fd720f2",
-      "motivo": "sin_detalle",
-      "motivo_texto": "El articulo no devolvio datos utiles",
-      "title": "La suspensión reunificación familiar EU afecta haitianos",
-      "url": "https://hoy.com.do/el-mundo/suspension-reunificacion-familiar-eu-afecta-haitianos_1111665.html",
+      "id": "n_dcda0bc79a03ddec",
+      "motivo": "sin_cuerpo",
+      "motivo_texto": "No se pudo leer el cuerpo del articulo",
+      "title": "Festival Presidente: primer día con un modelo de entretenimiento sostenible, inclusivo y de alto impacto económico",
+      "url": "https://hoy.com.do/vivir/alegria/festival-presidente-primer-dia-modelo-entretenimiento-sostenible-inclusivo-alto-impacto-economico_1111687.html",
       "source_name": "Hoy Digital · Economía",
       "relevance": null,
       "señales": [],
-      "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
-      "fetched_at": "2026-12-12T06:26:31.257056+00:00"
+      "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
+      "fetched_at": "2026-12-12T08:22:06.248373+00:00"
     },
     {
       "id": "n_e0ff818f8b1caa94",
-      "motivo": "sin_detalle",
-      "motivo_texto": "El articulo no devolvio datos utiles",
+      "motivo": "sin_cuerpo",
+      "motivo_texto": "No se pudo leer el cuerpo del articulo",
       "title": "Luis Abinader :\"Sin una familia fuerte no va a haber un país fuerte\"",
       "url": "https://hoy.com.do/el-pais/luis-abinader-familia-fuerte-haber-pais-fuerte_1111615.html",
       "source_name": "Hoy Digital · Economía",
       "relevance": null,
       "señales": [],
-      "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
-      "fetched_at": "2026-12-12T06:26:34.169093+00:00"
+      "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
+      "fetched_at": "2026-12-12T08:22:06.303982+00:00"
     },
     {
-      "id": "n_6d17fcf1ed2cb1af",
-      "motivo": "sin_detalle",
-      "motivo_texto": "El articulo no devolvio datos utiles",
-      "title": "¡Vuelo letal! Águilas someten 6-4 al Licey y se ponen a un juego de la clasificación",
-      "url": "https://eldia.com.do/aguilas-se-meten-de-lleno-en-lucha-por-clasificar",
-      "source_name": "El Día · Económicas",
+      "id": "n_b225b9f57fd720f2",
+      "motivo": "sin_cuerpo",
+      "motivo_texto": "No se pudo leer el cuerpo del articulo",
+      "title": "La suspensión reunificación familiar EU afecta haitianos",
+      "url": "https://hoy.com.do/el-mundo/suspension-reunificacion-familiar-eu-afecta-haitianos_1111665.html",
+      "source_name": "Hoy Digital · Economía",
       "relevance": null,
       "señales": [],
-      "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
-      "fetched_at": "2026-12-12T06:26:46.249649+00:00"
+      "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
+      "fetched_at": "2026-12-12T08:22:06.328714+00:00"
+    },
+    {
+      "id": "n_a430237917c26723",
+      "motivo": "sin_cuerpo",
+      "motivo_texto": "No se pudo leer el cuerpo del articulo",
+      "title": "EE.UU. presiona a líderes cubanos con un exilio en Turquía bajo amenaza militar, según NYT",
+      "url": "https://hoy.com.do/el-mundo/estados-unidos/ee-uu-presiona-lideres-cubanos-exilio-turquia-amenaza-militar-nyt_1111617.html",
+      "source_name": "Hoy Digital · Economía",
+      "relevance": null,
+      "señales": [],
+      "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
+      "fetched_at": "2026-12-12T08:22:06.417286+00:00"
     },
     {
       "id": "n_b488b7696df193b3",
-      "motivo": "sin_detalle",
-      "motivo_texto": "El articulo no devolvio datos utiles",
+      "motivo": "sin_cuerpo",
+      "motivo_texto": "No se pudo leer el cuerpo del articulo",
       "title": "Leones dan paliza a los Toros con grand slam de Franchy Cordero",
       "url": "https://eldia.com.do/leones-derrotana-los-toros-con-bateo-largo-metraje",
       "source_name": "El Día · Económicas",
       "relevance": null,
       "señales": [],
-      "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
-      "fetched_at": "2026-12-12T06:26:46.410490+00:00"
+      "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
+      "fetched_at": "2026-12-12T08:22:12.952572+00:00"
     },
     {
       "id": "n_901ec6d9f5cd1a35",
-      "motivo": "sin_detalle",
-      "motivo_texto": "El articulo no devolvio datos utiles",
+      "motivo": "sin_cuerpo",
+      "motivo_texto": "No se pudo leer el cuerpo del articulo",
       "title": "Estrellas vencen 9-3 a los Gigantes con jonrón y cuatro remolcadas de Jorge Mateo",
       "url": "https://eldia.com.do/estrellas-vencen-9-3-a-los-gigantes-con-jonron-y-cuatro-remolcadas-de-jorge-mateo",
       "source_name": "El Día · Económicas",
       "relevance": null,
       "señales": [],
-      "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
-      "fetched_at": "2026-12-12T06:26:47.176527+00:00"
+      "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
+      "fetched_at": "2026-12-12T08:22:12.997386+00:00"
     },
     {
-      "id": "n_40bbf52a9267d88b",
-      "motivo": "sin_detalle",
-      "motivo_texto": "El articulo no devolvio datos utiles",
-      "title": "Caso Rompeolas: imponen 18 meses de prisión preventiva a regidor y otro implicado en red de narcotráfico",
-      "url": "https://eldia.com.do/caso-rompeolas-imponen-18-meses-de-prision-preventiva-a-regidor-y-otro-implicado-en-red-de-narcotrafico",
+      "id": "n_6d17fcf1ed2cb1af",
+      "motivo": "sin_cuerpo",
+      "motivo_texto": "No se pudo leer el cuerpo del articulo",
+      "title": "¡Vuelo letal! Águilas someten 6-4 al Licey y se ponen a un juego de la clasificación",
+      "url": "https://eldia.com.do/aguilas-se-meten-de-lleno-en-lucha-por-clasificar",
       "source_name": "El Día · Económicas",
       "relevance": null,
       "señales": [],
-      "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
-      "fetched_at": "2026-12-12T06:26:52.487095+00:00"
+      "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
+      "fetched_at": "2026-12-12T08:22:13.068181+00:00"
     },
     {
       "id": "n_fba84a60b6d454c6",
-      "motivo": "sin_detalle",
-      "motivo_texto": "El articulo no devolvio datos utiles",
+      "motivo": "sin_cuerpo",
+      "motivo_texto": "No se pudo leer el cuerpo del articulo",
       "title": "El presidente de Nicaragua, Daniel Ortega, está grave de salud, según la prensa de Nicaragua",
       "url": "https://eldia.com.do/el-presidente-de-nicaragua-daniel-ortega-esta-grave-de-salud-segun-la-prensa-de-nicaragua",
       "source_name": "El Día · Económicas",
       "relevance": null,
       "señales": [],
-      "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
-      "fetched_at": "2026-12-12T06:26:53.548056+00:00"
+      "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
+      "fetched_at": "2026-12-12T08:22:13.120006+00:00"
+    },
+    {
+      "id": "n_40bbf52a9267d88b",
+      "motivo": "sin_cuerpo",
+      "motivo_texto": "No se pudo leer el cuerpo del articulo",
+      "title": "Caso Rompeolas: imponen 18 meses de prisión preventiva a regidor y otro implicado en red de narcotráfico",
+      "url": "https://eldia.com.do/caso-rompeolas-imponen-18-meses-de-prision-preventiva-a-regidor-y-otro-implicado-en-red-de-narcotrafico",
+      "source_name": "El Día · Económicas",
+      "relevance": null,
+      "señales": [],
+      "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
+      "fetched_at": "2026-12-12T08:22:13.127784+00:00"
     },
     {
       "id": "n_6e4a4b936a78b176",
-      "motivo": "sin_detalle",
-      "motivo_texto": "El articulo no devolvio datos utiles",
+      "motivo": "sin_cuerpo",
+      "motivo_texto": "No se pudo leer el cuerpo del articulo",
       "title": "Muere Jorge González Evans, histórico tecladista de Los Ángeles Negros, a los 83 años",
       "url": "https://eldia.com.do/muere-jorge-gonzalez-evans-historico-tecladista-de-los-angeles-negros-a-los-83-anos",
       "source_name": "El Día · Económicas",
       "relevance": null,
       "señales": [],
-      "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
-      "fetched_at": "2026-12-12T06:26:53.734833+00:00"
+      "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
+      "fetched_at": "2026-12-12T08:22:13.232886+00:00"
     },
     {
       "id": "n_d6bcb27041ae2f8e",
@@ -520,7 +604,7 @@
       "relevance": null,
       "señales": [],
       "detalle": "el feed la fecha 2026-12-06, ventana 2026-12-11 a 2026-12-12",
-      "fetched_at": "2026-12-12T06:27:15.037609+00:00"
+      "fetched_at": "2026-12-12T08:22:20.922841+00:00"
     },
     {
       "id": "n_2a35ba79e91897d9",
@@ -532,7 +616,7 @@
       "relevance": null,
       "señales": [],
       "detalle": "el feed la fecha 2026-12-09, ventana 2026-12-11 a 2026-12-12",
-      "fetched_at": "2026-12-12T06:27:15.037682+00:00"
+      "fetched_at": "2026-12-12T08:22:20.922920+00:00"
     },
     {
       "id": "n_2b7150bc555c4fe3",
@@ -544,7 +628,7 @@
       "relevance": null,
       "señales": [],
       "detalle": "el feed la fecha 2026-12-06, ventana 2026-12-11 a 2026-12-12",
-      "fetched_at": "2026-12-12T06:27:15.037739+00:00"
+      "fetched_at": "2026-12-12T08:22:20.922985+00:00"
     },
     {
       "id": "n_a34294e0ffbbdc0d",
@@ -556,7 +640,7 @@
       "relevance": null,
       "señales": [],
       "detalle": "el feed la fecha 2026-12-04, ventana 2026-12-11 a 2026-12-12",
-      "fetched_at": "2026-12-12T06:27:15.037804+00:00"
+      "fetched_at": "2026-12-12T08:22:20.923052+00:00"
     },
     {
       "id": "n_9ab78c5ea2e075c5",
@@ -568,7 +652,7 @@
       "relevance": null,
       "señales": [],
       "detalle": "el feed la fecha 2026-12-06, ventana 2026-12-11 a 2026-12-12",
-      "fetched_at": "2026-12-12T06:27:15.037853+00:00"
+      "fetched_at": "2026-12-12T08:22:20.923105+00:00"
     },
     {
       "id": "n_60b58c8a3ef9ba5b",
@@ -580,7 +664,7 @@
       "relevance": null,
       "señales": [],
       "detalle": "el feed la fecha 2026-12-09, ventana 2026-12-11 a 2026-12-12",
-      "fetched_at": "2026-12-12T06:27:15.037901+00:00"
+      "fetched_at": "2026-12-12T08:22:20.923155+00:00"
     },
     {
       "id": "n_165f9fc9b3117f40",
@@ -592,7 +676,7 @@
       "relevance": null,
       "señales": [],
       "detalle": "el feed la fecha 2026-11-24, ventana 2026-12-11 a 2026-12-12",
-      "fetched_at": "2026-12-12T06:27:15.037950+00:00"
+      "fetched_at": "2026-12-12T08:22:20.923206+00:00"
     },
     {
       "id": "n_c06802f2eccf46f7",
@@ -604,7 +688,7 @@
       "relevance": null,
       "señales": [],
       "detalle": "el feed la fecha 2026-11-26, ventana 2026-12-11 a 2026-12-12",
-      "fetched_at": "2026-12-12T06:27:15.037992+00:00"
+      "fetched_at": "2026-12-12T08:22:20.923252+00:00"
     },
     {
       "id": "n_9a877aa488770214",
@@ -616,7 +700,7 @@
       "relevance": null,
       "señales": [],
       "detalle": "el feed la fecha 2026-12-10, ventana 2026-12-11 a 2026-12-12",
-      "fetched_at": "2026-12-12T06:27:15.038032+00:00"
+      "fetched_at": "2026-12-12T08:22:20.923297+00:00"
     },
     {
       "id": "n_6703230a97047ef8",
@@ -628,7 +712,7 @@
       "relevance": null,
       "señales": [],
       "detalle": "el feed la fecha 2026-12-01, ventana 2026-12-11 a 2026-12-12",
-      "fetched_at": "2026-12-12T06:27:15.038079+00:00"
+      "fetched_at": "2026-12-12T08:22:20.923372+00:00"
     },
     {
       "id": "n_c653b5a092280008",
@@ -640,7 +724,7 @@
       "relevance": null,
       "señales": [],
       "detalle": "el feed la fecha 2026-10-11, ventana 2026-12-11 a 2026-12-12",
-      "fetched_at": "2026-12-12T06:27:15.038121+00:00"
+      "fetched_at": "2026-12-12T08:22:20.923420+00:00"
     },
     {
       "id": "n_691fcc83448f56f3",
@@ -652,7 +736,7 @@
       "relevance": null,
       "señales": [],
       "detalle": "el feed la fecha 2026-09-30, ventana 2026-12-11 a 2026-12-12",
-      "fetched_at": "2026-12-12T06:27:15.038171+00:00"
+      "fetched_at": "2026-12-12T08:22:20.923470+00:00"
     },
     {
       "id": "n_a7b38dce5f0d30c6",
@@ -664,7 +748,7 @@
       "relevance": null,
       "señales": [],
       "detalle": "el feed la fecha 2026-12-07, ventana 2026-12-11 a 2026-12-12",
-      "fetched_at": "2026-12-12T06:27:15.038214+00:00"
+      "fetched_at": "2026-12-12T08:22:20.923515+00:00"
     },
     {
       "id": "n_65c5cfcf18f188c5",
@@ -676,7 +760,7 @@
       "relevance": null,
       "señales": [],
       "detalle": "el feed la fecha 2026-11-14, ventana 2026-12-11 a 2026-12-12",
-      "fetched_at": "2026-12-12T06:27:15.038260+00:00"
+      "fetched_at": "2026-12-12T08:22:20.923562+00:00"
     },
     {
       "id": "n_c322a6bd8cc13f79",
@@ -688,7 +772,7 @@
       "relevance": null,
       "señales": [],
       "detalle": "el feed la fecha 2026-11-15, ventana 2026-12-11 a 2026-12-12",
-      "fetched_at": "2026-12-12T06:27:15.038303+00:00"
+      "fetched_at": "2026-12-12T08:22:20.923610+00:00"
     },
     {
       "id": "n_a9954b17a7824c05",
@@ -700,7 +784,7 @@
       "relevance": null,
       "señales": [],
       "detalle": "el feed la fecha 2026-10-12, ventana 2026-12-11 a 2026-12-12",
-      "fetched_at": "2026-12-12T06:27:15.038386+00:00"
+      "fetched_at": "2026-12-12T08:22:20.923655+00:00"
     },
     {
       "id": "n_02ff33bf7a922b52",
@@ -712,7 +796,7 @@
       "relevance": null,
       "señales": [],
       "detalle": "el feed la fecha 2026-10-04, ventana 2026-12-11 a 2026-12-12",
-      "fetched_at": "2026-12-12T06:27:15.038448+00:00"
+      "fetched_at": "2026-12-12T08:22:20.923699+00:00"
     },
     {
       "id": "n_11914081dad29cd8",
@@ -724,91 +808,7 @@
       "relevance": null,
       "señales": [],
       "detalle": "el feed la fecha 2026-10-07, ventana 2026-12-11 a 2026-12-12",
-      "fetched_at": "2026-12-12T06:27:15.038497+00:00"
-    },
-    {
-      "id": "n_2b0d80a8c6eab431",
-      "motivo": "vieja",
-      "motivo_texto": "Publicada fuera del dia editorial en curso",
-      "title": "República Dominicana mantiene su tasa de política monetaria en 5,50 % anual - Infobae",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPazRSd0lwcVN1eG5OUEFYclFQUTNSYXZ6S1dCQThDcXBrQ195T2tOaWhXS1JCR1ZjVXE3eE1JN2diMmtTMmhESTlOZmg3eVpSejdnOVYwQUZXRk1VTDZ3Q2NhOENLS3hKMGF6cl9UQXJ6VXMwelozbV9JQ1QzNXExMUFQbUdFZlZjUXNHajZqM1JGMWxTUTk4dVFlV21acGR6ME1SaFFTQlNIWURINUdQWDNUd2VBLUhka0NZd2gtRGRQU2PSAd4BQVVfeXFMUFJUMHFUcVpzZXdLS1B0c1g2SWdoZmVuTGMyMEhiVFdKLU9wcWFJQU1LWjJkaDJBWERqT3hUTmlMblFpbjQ3UVFrTS1fR0llUElzaG9RRk5yU0NEZkdlcmlybmxWcXB1b3UtZFZEVmk4U2Exekkwbi1fV09hSjdaU0tia0xDeEZTZElndzFWaTBxSG11TlBGckJlaU4tZklxQ0Exdmtsd1ZFeXZkaW9oQXQ3M0cxLTE2MnRPWlhlTkJ2M3JNZTJtUDQ5MmlmZFJ3ZlB6RjB6eENfeFpZbUpR?oc=5",
-      "source_name": "Google News · BCRD y política monetaria",
-      "relevance": null,
-      "señales": [],
-      "detalle": "el feed la fecha 2026-11-30, ventana 2026-12-11 a 2026-12-12",
-      "fetched_at": "2026-12-12T06:27:15.038551+00:00"
-    },
-    {
-      "id": "n_4bfeee1f1b778bf4",
-      "motivo": "vieja",
-      "motivo_texto": "Publicada fuera del dia editorial en curso",
-      "title": "Tasa del dólar y euro este martes 08 de diciembre de 2026 - El Dia.com.do",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1OWkxHZVZaRVpOTHhoUjhwNWMwdEFfLTd3Q2hnNW5BVHBrc2p6eDRrYkdQcFg3S0ZnRWpaRjRoOHI0NmJYS2s3cjdOWWtGdWZtaGxpbFlzeFd2RWxCOVJjdmlFUEdIQ0N0NWNEX1dBMk5DdTdFdFM1SFFmcw?oc=5",
-      "source_name": "Google News · BCRD y política monetaria",
-      "relevance": null,
-      "señales": [],
-      "detalle": "el feed la fecha 2026-12-08, ventana 2026-12-11 a 2026-12-12",
-      "fetched_at": "2026-12-12T06:27:15.038597+00:00"
-    },
-    {
-      "id": "n_7e8b252e66b9f7de",
-      "motivo": "vieja",
-      "motivo_texto": "Publicada fuera del dia editorial en curso",
-      "title": "El Banco Central de la República Dominicana vuelve a mantener los tipos de interés en el 5,50% - Infobae",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMmVfOFlJcl84Ymg5UUNPbm0zQ1dISHRMVnZXaXhNV0FRcVNTb1FtbzlsUUNaMklYSjg3Zkw4NHVXZ1lKR01tUmhvd2NpalVmVHNiVFFzazdERnFXQWVCT1RHYkppWVpma1Z2Q1p0M2FPTWFyY0xkRl80MkJPMkVqU3A1VzlsN001b0sxclRReWU0ejhEZjhTR1k1Nk1xNVhmTXBSY2tMc0xyMGxpQ1ZzcmJUX3lDS19BWGdaenA2OGtpQmpHeWlGT3Z2ajd6SHFMdVhOaTBrWG1tR3lRa0HSAfgBQVVfeXFMUEFfZjlsWEo2eEhfSnBabG1BUHM4MG1OOV90S2I3REk3eHMwMV9FYWxqMkdBbkZwRjM0bjhXS3I0X0tkaWRpa1Q5TFdqa2ozNTJlT0QyOTA4aUxGRmVDM0I3dkZhVk1mTmxLaVFzN1l6aDBuVWJGQ0FMSUxVekRYbGZFVjJZWkp0bGZwc3hTZk00RmtvdWlUeG1xcVNRNzR6RFJOR3EzT2JJWmJEelVfVkJJcXhtMjZzOGNRRC16aEs0NXNVa09OTndxdk1tTXR1QUdzVVIyeUlMQ0l5bVB2Q1d1MUJSU0R1ZERjdlU3eWVMeHp3aG1HQlI?oc=5",
-      "source_name": "Google News · BCRD y política monetaria",
-      "relevance": null,
-      "señales": [],
-      "detalle": "el feed la fecha 2026-12-01, ventana 2026-12-11 a 2026-12-12",
-      "fetched_at": "2026-12-12T06:27:15.038649+00:00"
-    },
-    {
-      "id": "n_261af2d5368997db",
-      "motivo": "vieja",
-      "motivo_texto": "Publicada fuera del dia editorial en curso",
-      "title": "Una tasa de interés que pocos aceptan - Diario Libre",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMkc3QURTSG9acG9TQ1U3WEtwM0p1bE1KekRoeXVGUXc1XzEtUzZ6Ny1vX2VDcmNITHFYVnhJVVhYYm5vdFV4aVFuUFVHczlJT09iOHBGQ0cyQ0lhLWlLcVpWVzFsUGJwcmlOS0dSR3E0MWJYbE1jc1VHWkZSbXM1ZDVDcDNock5qWDNkcjgtbDVWQ1cxTklEVG9JekxhcTMzNTZndnlSNnA0TWRVWnNZeUdrVU5zdjlSTGlhVXdoRdIBxAFBVV95cUxONkdVR3ExVGRQQlZlVjYya2stVzRDd0sxMGpyb1lBcU1SSDNDdTZSUmd3X1hnM1hkcmJid0FCOHZPbFFqUjJlcHBCMW1EcWxYUjJwMzRoUE5STzFINkE5eDU4T1haMk1rVVdUdTBFR2tEU3Y0eGpmaE43LUFDSm5vNFpsUzZWMUlpMUFXb0VNdE5VNWVfazA3ZjJNSHpzdTR1TG9PWU5GYWRzSUtSX1ZpWllKT251LUtjS0Z4VXNwZUVzbm1y?oc=5",
-      "source_name": "Google News · BCRD y política monetaria",
-      "relevance": null,
-      "señales": [],
-      "detalle": "el feed la fecha 2026-12-06, ventana 2026-12-11 a 2026-12-12",
-      "fetched_at": "2026-12-12T06:27:15.038701+00:00"
-    },
-    {
-      "id": "n_823e1761b30d6619",
-      "motivo": "vieja",
-      "motivo_texto": "Publicada fuera del dia editorial en curso",
-      "title": "El Banco Central de la República informó que la compra y venta del Dólar Estadounidense para este miércoles 09 de septiembre de 2026, son de RD$58.6307/US$ y RD$58.8666/US$ respectivamente. ⁣ ⁣ La entidad subrayó que estas tasas son el promed - Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1VaEZyTDdKWmhva1dkUXR1WW9aS3kyZFJqTGxxckxteUJyQ2VyRmxOTFhRVXVxeGVMdVFvdlRCMS11N24tczlpcExjOExaeDFTZ2ZHOWln?oc=5",
-      "source_name": "Google News · BCRD y política monetaria",
-      "relevance": null,
-      "señales": [],
-      "detalle": "el feed la fecha 2026-09-09, ventana 2026-12-11 a 2026-12-12",
-      "fetched_at": "2026-12-12T06:27:15.038748+00:00"
-    },
-    {
-      "id": "n_8373bdc65ab7ecff",
-      "motivo": "sin_detalle",
-      "motivo_texto": "El articulo no devolvio datos utiles",
-      "title": "Precio del dólar hoy viernes 11 de diciembre de 2026 en RD: compra a RD$61.77 y venta a RD$62.27 - Revista Mercado",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVXN2eHpydWRtRjVWaHZpN0NzcEZ2UUkzVmJuQm5zTmRiN2cwYTdDcFAxSXN3ZDdzSGJLdEtuY2M1Z3Y1UEt6RDRSX05JWGFxLXFWMkRzQy01TEFUTGJZNE9Ga1dteDdqN1FxVlhDWUtPN1NReFNKVW9GZEJaZGJuUWEyWS1Bc0tZQjdHMFJZV2M3WVhGbDJUeFJRNUkteU0?oc=5",
-      "source_name": "Google News · BCRD y política monetaria",
-      "relevance": null,
-      "señales": [],
-      "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
-      "fetched_at": "2026-12-12T06:27:28.183930+00:00"
-    },
-    {
-      "id": "n_91a6cf5556c6394e",
-      "motivo": "sin_detalle",
-      "motivo_texto": "El articulo no devolvio datos utiles",
-      "title": "¿A cuánto se compra y se vende el dólar en República Dominicana este 11 de diciembre? - Hoy Digital",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOR1BCQ0J4Q1dzYnIwWXF0LW42Vjdld2NMVGRoR0Juc0xNaHVIRXh5ejFEU2Y3bDlXTWZpQWRkd2JHeWVMM2VSS0ZfNW55UFF2V196bnlZUG1HMTlpVEx4WkUyQjZGZ1NTcGktNWVnTHQwZ19IN3ZxQ1dsSzJzM3hUUDJUMzhXbGhjQ1Z1MlZaRnRPMHNjSHdjSW4yTnBOZzNMWHfSAacBQVVfeXFMUHJ3UlRscUZuSnVHUm1GdDF5NWw1SGxZeDZLNGlkQjVTemhmVEVYNUdtcl9LVWhGY1F4bGNoYkJqRXVCdmJGTWxHN0VpR1A0QlVXd1dJUW5MN0ItbDNrdDhLSVB6dUhpckpjTFU1WXBFX05JUWRyOFhtSUxxV1cyb081SEpwd0M0UkRDMEtlWEpaRHppbjRIOVp3SU9YbUxac29RelpQUjA?oc=5",
-      "source_name": "Google News · BCRD y política monetaria",
-      "relevance": null,
-      "señales": [],
-      "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
-      "fetched_at": "2026-12-12T06:27:29.296242+00:00"
+      "fetched_at": "2026-12-12T08:22:20.923742+00:00"
     }
   ]
 }
