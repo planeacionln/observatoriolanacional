@@ -1,15 +1,12 @@
 {
-  "generated_at": "2026-12-12T08:22:23.173841+00:00",
-  "dia_editorial": "2026-12-12",
+  "generated_at": "2026-12-15T10:31:36.391808+00:00",
+  "dia_editorial": "2026-12-15",
   "zona_horaria": "UTC-4 (Santo Domingo)",
-  "ventana_frescura": "2026-12-11 a 2026-12-12",
+  "ventana_frescura": "2026-12-14 a 2026-12-15",
   "gemini_model": "gemini-2.5-flash-lite",
   "min_relevance": 6,
-  "count": 3,
-  "count_by_day": {
-    "2026-12-12": 1,
-    "2026-12-11": 2
-  },
+  "count": 0,
+  "count_by_day": {},
   "new_this_run": 0,
   "already_published": 0,
   "out_of_window": 0,
@@ -17,222 +14,153 @@
   "max_age_days": 1,
   "errors": 0,
   "sources": 19,
-  "elapsed_s": 70.3,
-  "candidates": [
-    {
-      "id": "n_ba3920472b4466cf",
-      "source_key": "busqueda_web",
-      "source_name": "Búsqueda web",
-      "url": "https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiwJWzoasZYCUrPuUM_P_4Rb7ei03j-0nRs0c4F=w16",
-      "title": "Superintendencia de Bancos informa sistema financiero dominicano acumula RD$3.60 billones en depósitos; dice morosidad descendió a 1.67 %",
-      "summary": "URL Source: https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiwJWzoasZYCUrPuUM P 4Rb7ei03j-0nRs0c4F=w16",
-      "body": "URL Source: https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiwJWzoasZYCUrPuUM P 4Rb7ei03j-0nRs0c4F=w16",
-      "category": "Financiero",
-      "relevance": 9,
-      "señales": [
-        "regulador",
-        "banca"
-      ],
-      "rescatado_por_regla": false,
-      "cuerpo_recuperado": false,
-      "sin_ia": true,
-      "published_at": "2026-12-11T12:26:32+00:00",
-      "fecha_inferida_de_url": false,
-      "dia_editorial": "2026-12-11",
-      "fetched_at": "2026-12-12T06:27:32.369064+00:00",
-      "dia_lectura": "2026-12-12",
-      "status": "pending"
-    },
-    {
-      "id": "n_0ba11847112fcfb9",
-      "source_key": "news_hoy",
-      "source_name": "Hoy Digital · Economía",
-      "url": "https://hoy.com.do/el-pais/presidente-espera-alza-inversion-extranjera_1111658.html",
-      "title": "Presidente espera alza de inversión extranjera",
-      "summary": "País Agenda Almuerzo Corripio Calles y avenidas Hoy a Fondo El tema de Hoy Foro de Expertos Hoy en tu Barrio Grano a grano Especiales de Hoy Provincias Esquina Joven",
-      "body": "País Agenda Almuerzo Corripio Calles y avenidas Hoy a Fondo El tema de Hoy Foro de Expertos Hoy en tu Barrio Grano a grano Especiales de Hoy Provincias Esquina Joven El mandatario entregó ayer 1,080 títulos de propiedad a parceleros de Reforma Agraria San P. Macorís, Villa Altagracia y Azua Facebook Twitter Bluesky Send (mailto:?subject=JPresidente%20espera%20alza%20de%20inversi%C3%B3n%20extranjera&body==https://hoy.com.do/el-pais/presidente-espera-alza-inversion-extranjera 1111658.html utm source=rrss-comp&utm medium=tw&utm campaign=fixed-btn \"Compartir en Send\") Whatsapp Whatsapp Telegram Copiar enlace",
-      "category": "Economia",
-      "relevance": 8,
-      "señales": [
-        "macro"
-      ],
-      "rescatado_por_regla": false,
-      "cuerpo_recuperado": false,
-      "sin_ia": true,
-      "published_at": "2026-12-12T00:00:00-04:00",
-      "fecha_inferida_de_url": false,
-      "dia_editorial": "2026-12-12",
-      "fetched_at": "2026-12-12T06:26:29.615755+00:00",
-      "dia_lectura": "2026-12-12",
-      "status": "pending"
-    },
-    {
-      "id": "n_4fefd62ddf07a7db",
-      "source_key": "news_eldinero",
-      "source_name": "El Dinero · Finanzas",
-      "url": "https://eldinero.com.do/391660/canciller-bisono-participara-en-reunion-interministerial-de-la-oea-sobre-delincuencia-organizada-transnacional-en-panama",
-      "title": "Canciller Bisonó participará en reunión interministerial de la OEA sobre delincuencia organizada transnacional en Panamá",
-      "summary": "El Canciller dominicano asistirá a una reunión de la OEA en Panamá para abordar la delincuencia organizada transnacional. El encuentro busca fortalecer la cooperación hemisférica y atacar las fuentes de financiamiento del crimen, como el comercio ilícito, que impactan la seguridad y las economías de la región.",
-      "body": "El Canciller de la República Dominicana, Víctor Bisonó, liderará la delegación nacional en la Primera Reunión Interministerial sobre Delincuencia Organizada Transnacional en Panamá. El objetivo es fortalecer la cooperación regional contra esta amenaza, atacando sus fuentes de financiamiento y protegiendo la seguridad y economías de los países miembros de la OEA.",
-      "category": "Global",
-      "relevance": 7,
-      "señales": [],
-      "rescatado_por_regla": false,
-      "cuerpo_recuperado": false,
-      "sin_ia": false,
-      "published_at": "2026-12-11T21:12:06+00:00",
-      "fecha_inferida_de_url": false,
-      "dia_editorial": "2026-12-11",
-      "fetched_at": "2026-12-12T06:20:40.000622+00:00",
-      "dia_lectura": "2026-12-12",
-      "status": "pending"
-    }
-  ],
+  "elapsed_s": 75.2,
+  "candidates": [],
   "discarded_count": 60,
   "discarded": [
     {
-      "id": "n_958f64c0a6fd18a2",
+      "id": "n_0f86ca2a2de29e61",
       "motivo": "sin_cuerpo",
       "motivo_texto": "No se pudo leer el cuerpo del articulo",
-      "title": "Crecimiento en mipymes de la construcción fue limitado en 2025 y lento en lo que va de este año",
-      "url": "https://eldinero.com.do/391654/crecimiento-en-mipymes-de-la-construccion-fue-limitado-en-2025-y-lento-en-lo-que-va-de-este-ano",
+      "title": "Banco Caribe reúne a clientes y aliados en su encuentro corporativo anual",
+      "url": "https://eldinero.com.do/391800/banco-caribe-reune-a-clientes-y-aliados-en-su-encuentro-corporativo-anual",
       "source_name": "El Dinero · Finanzas",
       "relevance": null,
       "señales": [],
       "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
-      "fetched_at": "2026-12-12T08:21:26.782230+00:00"
+      "fetched_at": "2026-12-15T10:30:40.385825+00:00"
     },
     {
-      "id": "n_d62e060b2bcdd701",
+      "id": "n_db547ddb8364b7f9",
       "motivo": "sin_cuerpo",
       "motivo_texto": "No se pudo leer el cuerpo del articulo",
-      "title": "Luis David Flores, de elDinero, gana segundo lugar en Premio Regional de Periodismo en Sostenibilidad",
-      "url": "https://eldinero.com.do/391651/luis-david-flores-de-eldinero-gana-segundo-lugar-en-premio-regional-de-periodismo-en-sostenibilidad",
+      "title": "Las micro y pequeñas empresas generan el 55.5% de los empleos en 2025",
+      "url": "https://eldinero.com.do/391794/las-micro-y-pequenas-empresas-generan-el-55-5-de-los-empleos-en-2025",
       "source_name": "El Dinero · Finanzas",
       "relevance": null,
       "señales": [],
       "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
-      "fetched_at": "2026-12-12T08:21:27.580061+00:00"
+      "fetched_at": "2026-12-15T10:30:41.071518+00:00"
     },
     {
-      "id": "n_82f2b1103a755603",
+      "id": "n_7decd501ab2f2c75",
       "motivo": "sin_cuerpo",
       "motivo_texto": "No se pudo leer el cuerpo del articulo",
-      "title": "Rolando Guzmán presenta en Intec su libro “Economía Monetaria”",
-      "url": "https://eldinero.com.do/391663/rolando-guzman-presenta-en-intec-su-libro-economia-monetaria",
+      "title": "CAF aprueba US$380 millones para fortalecer la innovación, la formación técnico-profesional y la conectividad vial de RD",
+      "url": "https://eldinero.com.do/391804/caf-aprueba-us380-millones-para-fortalecer-la-innovacion-la-formacion-tecnico-profesional-y-la-conectividad-vial-de-rd",
       "source_name": "El Dinero · Finanzas",
       "relevance": null,
       "señales": [],
       "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
-      "fetched_at": "2026-12-12T08:21:28.126516+00:00"
+      "fetched_at": "2026-12-15T10:30:41.167519+00:00"
     },
     {
-      "id": "n_8c7bfbb16340bb42",
+      "id": "n_420f10bece3f16e6",
       "motivo": "sin_cuerpo",
       "motivo_texto": "No se pudo leer el cuerpo del articulo",
-      "title": "Fundéu presenta candidatas a palabra del año 2026",
-      "url": "https://eldinero.com.do/391645/fundeu-presenta-candidatas-a-palabra-del-ano-2026",
+      "title": "Este martes entra en vigor la Ley de Residuos Sólidos que regula uso de fundas plásticas",
+      "url": "https://eldinero.com.do/391803/este-martes-entra-en-vigor-la-ley-de-residuos-solidos-que-regula-uso-de-fundas-plasticas",
       "source_name": "El Dinero · Finanzas",
       "relevance": null,
       "señales": [],
       "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
-      "fetched_at": "2026-12-12T08:21:28.426059+00:00"
+      "fetched_at": "2026-12-15T10:30:41.423853+00:00"
     },
     {
-      "id": "n_cf35c11b9fd22918",
+      "id": "n_ae9060ff02e32a18",
       "motivo": "sin_cuerpo",
       "motivo_texto": "No se pudo leer el cuerpo del articulo",
-      "title": "Gobierno destina RD$366.2 millones para mantener congelados precios de los combustibles",
-      "url": "https://eldinero.com.do/391648/gobierno-destina-rd366-2-millones-para-mantener-congelados-precios-de-los-combustibles",
+      "title": "¿Cómo andan los precios de las frutas navideñas en los supermercados?",
+      "url": "https://eldinero.com.do/391791/como-andan-los-precios-de-las-frutas-navidenas-en-los-supermercados",
       "source_name": "El Dinero · Finanzas",
       "relevance": null,
       "señales": [],
       "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
-      "fetched_at": "2026-12-12T08:21:28.663523+00:00"
+      "fetched_at": "2026-12-15T10:30:41.812706+00:00"
     },
     {
-      "id": "n_85440d426b28f147",
+      "id": "n_da83db4f015965a6",
       "motivo": "sin_cuerpo",
       "motivo_texto": "No se pudo leer el cuerpo del articulo",
-      "title": "El ritmo de ventas de vehículos usados cae un 4.2% en EE.UU. en noviembre",
-      "url": "https://eldinero.com.do/391641/el-ritmo-de-ventas-de-vehiculos-usados-cae-un-4-2-en-ee-uu-en-noviembre",
+      "title": "Producción de ajíes, tomates y pepino supera el millón de quintales bajo ambiente protegido",
+      "url": "https://eldinero.com.do/391774/produccion-de-ajies-tomates-y-pepino-supera-el-millon-de-quintales-bajo-ambiente-protegido",
       "source_name": "El Dinero · Finanzas",
       "relevance": null,
       "señales": [],
       "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
-      "fetched_at": "2026-12-12T08:21:29.143098+00:00"
+      "fetched_at": "2026-12-15T10:30:41.926186+00:00"
     },
     {
-      "id": "n_814c19cad69c3522",
+      "id": "n_507b471572e8cda0",
       "motivo": "sin_cuerpo",
       "motivo_texto": "No se pudo leer el cuerpo del articulo",
-      "title": "Merengue y música urbana en el primer día del Festival Presidente 2026",
-      "url": "https://www.diariolibre.com/revista/musica/2026/12/12/merengue-y-musica-urbana-en-el-primer-dia-del-festival-presidente-2026/3747315",
+      "title": "Muerte Francheska Peralta, los controles que fallaron",
+      "url": "https://www.diariolibre.com/actualidad/nacional/2026/12/15/muerte-francheska-peralta-los-controles-que-fallaron/3749600",
       "source_name": "Diario Libre · Economía",
       "relevance": null,
       "señales": [],
       "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
-      "fetched_at": "2026-12-12T08:21:31.749148+00:00"
+      "fetched_at": "2026-12-15T10:30:44.178150+00:00"
     },
     {
-      "id": "n_a0aa38c1ec181d5d",
+      "id": "n_8a9b03c3bf4803e0",
       "motivo": "sin_cuerpo",
       "motivo_texto": "No se pudo leer el cuerpo del articulo",
-      "title": "Familia de Francheska Peralta espera respuestas",
-      "url": "https://www.diariolibre.com/actualidad/nacional/2026/12/12/familia-de-francheska-peralta-espera-respuestas/3747266",
+      "title": "¿Qué reformas necesita RD ante el envejecimiento de la población?",
+      "url": "https://www.diariolibre.com/economia/empleo/2026/12/15/que-reformas-necesita-rd-ante-el-envejecimiento-de-la-poblacion/3749575",
       "source_name": "Diario Libre · Economía",
       "relevance": null,
       "señales": [],
       "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
-      "fetched_at": "2026-12-12T08:21:31.752832+00:00"
+      "fetched_at": "2026-12-15T10:30:44.354873+00:00"
     },
     {
-      "id": "n_9e4b9eb093377b12",
+      "id": "n_0646b3fd1cab4d2a",
       "motivo": "sin_cuerpo",
       "motivo_texto": "No se pudo leer el cuerpo del articulo",
-      "title": "Noticias que fueron tendencia viernes 11",
-      "url": "https://www.diariolibre.com/actualidad/nacional/2026/12/11/noticias-que-fueron-tendencia-viernes-11/3746737",
+      "title": "Prohibición entregar fundas plásticas gratis comienza 16 de diciembre",
+      "url": "https://www.diariolibre.com/planeta/medioambiente/2026/12/14/prohibicion-entregar-fundas-plasticas-gratis-comienza-16-de-diciembre/3749612",
       "source_name": "Diario Libre · Economía",
       "relevance": null,
       "señales": [],
       "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
-      "fetched_at": "2026-12-12T08:21:31.835689+00:00"
+      "fetched_at": "2026-12-15T10:30:44.477619+00:00"
     },
     {
-      "id": "n_ceef56c9758bb734",
+      "id": "n_7420d2829bd3a917",
       "motivo": "sin_cuerpo",
       "motivo_texto": "No se pudo leer el cuerpo del articulo",
-      "title": "Prensa de Nicaragua dice que Daniel Ortega está grave",
-      "url": "https://www.diariolibre.com/mundo/america-latina/2026/12/11/prensa-de-nicaragua-dice-que-daniel-ortega-esta-grave/3747259",
+      "title": "Los diputados analizan emisión deuda pública propuesta por Abinader",
+      "url": "https://www.diariolibre.com/politica/gobierno/2026/12/15/los-diputados-analizan-emision-deuda-publica-propuesta-por-abinader/3749260",
       "source_name": "Diario Libre · Economía",
       "relevance": null,
       "señales": [],
       "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
-      "fetched_at": "2026-12-12T08:21:31.880019+00:00"
+      "fetched_at": "2026-12-15T10:30:44.822918+00:00"
     },
     {
-      "id": "n_72126331aa17eddd",
+      "id": "n_287612e2f7c39b47",
       "motivo": "sin_cuerpo",
       "motivo_texto": "No se pudo leer el cuerpo del articulo",
-      "title": "Águilas le remontan al Licey y se colocan a un juego del cuarto lugar",
-      "url": "https://www.diariolibre.com/deportes/beisbol/2026/12/11/aguilas-le-remontan-al-licey-y-se-colocan-a-un-juego-del-cuarto-lugar/3747287",
+      "title": "Márohu, la estrella taína fotografiada desde República Dominicana",
+      "url": "https://www.diariolibre.com/planeta/ciencia/2026/12/15/marohu-la-estrella-taina-fotografiada-desde-republica-dominicana/3747057",
       "source_name": "Diario Libre · Economía",
       "relevance": null,
       "señales": [],
       "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
-      "fetched_at": "2026-12-12T08:21:31.983899+00:00"
+      "fetched_at": "2026-12-15T10:30:44.870718+00:00"
     },
     {
-      "id": "n_c3288ffd8154a3aa",
+      "id": "n_6f9a5696c4884ffc",
       "motivo": "sin_cuerpo",
       "motivo_texto": "No se pudo leer el cuerpo del articulo",
-      "title": "Cuba tacha de \"fábula\" la oferta de EE. UU. para exilio de líderes",
-      "url": "https://www.diariolibre.com/mundo/america-latina/2026/12/11/cuba-tacha-de-fabula-la-oferta-de-ee-uu-para-exilio-de-lideres/3747281",
+      "title": "Estrellas llegan a playoffs vía dominio a la mejor ofensiva",
+      "url": "https://www.diariolibre.com/deportes/beisbol/2026/12/15/estrellas-llegan-a-playoffs-via-dominio-a-la-mejor-ofensiva/3749540",
       "source_name": "Diario Libre · Economía",
       "relevance": null,
       "señales": [],
       "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
-      "fetched_at": "2026-12-12T08:21:33.047604+00:00"
+      "fetched_at": "2026-12-15T10:30:45.174438+00:00"
     },
     {
       "id": "n_ae73f0d7384f3602",
@@ -243,8 +171,8 @@
       "source_name": "Fuente guardada",
       "relevance": null,
       "señales": [],
-      "detalle": "el feed la fecha 2026-12-10, ventana 2026-12-11 a 2026-12-12",
-      "fetched_at": "2026-12-12T08:21:55.093585+00:00"
+      "detalle": "el feed la fecha 2026-12-10, ventana 2026-12-14 a 2026-12-15",
+      "fetched_at": "2026-12-15T10:31:09.652172+00:00"
     },
     {
       "id": "n_fe8fa1e82c821b52",
@@ -255,8 +183,8 @@
       "source_name": "Fuente guardada",
       "relevance": null,
       "señales": [],
-      "detalle": "el feed la fecha 2026-12-08, ventana 2026-12-11 a 2026-12-12",
-      "fetched_at": "2026-12-12T08:21:55.093654+00:00"
+      "detalle": "el feed la fecha 2026-12-08, ventana 2026-12-14 a 2026-12-15",
+      "fetched_at": "2026-12-15T10:31:09.652208+00:00"
     },
     {
       "id": "n_9393c8fde3db9394",
@@ -267,8 +195,8 @@
       "source_name": "Fuente guardada",
       "relevance": null,
       "señales": [],
-      "detalle": "el feed la fecha 2026-12-07, ventana 2026-12-11 a 2026-12-12",
-      "fetched_at": "2026-12-12T08:21:55.093710+00:00"
+      "detalle": "el feed la fecha 2026-12-07, ventana 2026-12-14 a 2026-12-15",
+      "fetched_at": "2026-12-15T10:31:09.652240+00:00"
     },
     {
       "id": "n_fba87ca5ab875c3b",
@@ -279,8 +207,8 @@
       "source_name": "Fuente guardada",
       "relevance": null,
       "señales": [],
-      "detalle": "el feed la fecha 2026-12-04, ventana 2026-12-11 a 2026-12-12",
-      "fetched_at": "2026-12-12T08:21:55.093761+00:00"
+      "detalle": "el feed la fecha 2026-12-04, ventana 2026-12-14 a 2026-12-15",
+      "fetched_at": "2026-12-15T10:31:09.652272+00:00"
     },
     {
       "id": "n_40cbb18ae81cd4b4",
@@ -291,8 +219,8 @@
       "source_name": "Fuente guardada",
       "relevance": null,
       "señales": [],
-      "detalle": "el feed la fecha 2026-11-26, ventana 2026-12-11 a 2026-12-12",
-      "fetched_at": "2026-12-12T08:21:55.093846+00:00"
+      "detalle": "el feed la fecha 2026-11-26, ventana 2026-12-14 a 2026-12-15",
+      "fetched_at": "2026-12-15T10:31:09.652335+00:00"
     },
     {
       "id": "n_8d661def6f7d8b41",
@@ -303,8 +231,8 @@
       "source_name": "Fuente guardada",
       "relevance": null,
       "señales": [],
-      "detalle": "el feed la fecha 2026-11-24, ventana 2026-12-11 a 2026-12-12",
-      "fetched_at": "2026-12-12T08:21:55.093897+00:00"
+      "detalle": "el feed la fecha 2026-11-24, ventana 2026-12-14 a 2026-12-15",
+      "fetched_at": "2026-12-15T10:31:09.652371+00:00"
     },
     {
       "id": "n_e00d7603e7330352",
@@ -315,8 +243,8 @@
       "source_name": "Fuente guardada",
       "relevance": null,
       "señales": [],
-      "detalle": "el feed la fecha 2026-11-23, ventana 2026-12-11 a 2026-12-12",
-      "fetched_at": "2026-12-12T08:21:55.093948+00:00"
+      "detalle": "el feed la fecha 2026-11-23, ventana 2026-12-14 a 2026-12-15",
+      "fetched_at": "2026-12-15T10:31:09.652411+00:00"
     },
     {
       "id": "n_a6224c4825cba593",
@@ -327,8 +255,8 @@
       "source_name": "Fuente guardada",
       "relevance": null,
       "señales": [],
-      "detalle": "el feed la fecha 2026-11-19, ventana 2026-12-11 a 2026-12-12",
-      "fetched_at": "2026-12-12T08:21:55.093999+00:00"
+      "detalle": "el feed la fecha 2026-11-19, ventana 2026-12-14 a 2026-12-15",
+      "fetched_at": "2026-12-15T10:31:09.652454+00:00"
     },
     {
       "id": "n_491d146ae3fc1adc",
@@ -339,272 +267,164 @@
       "source_name": "Fuente guardada",
       "relevance": null,
       "señales": [],
-      "detalle": "el feed la fecha 2026-11-19, ventana 2026-12-11 a 2026-12-12",
-      "fetched_at": "2026-12-12T08:21:55.094043+00:00"
+      "detalle": "el feed la fecha 2026-11-19, ventana 2026-12-14 a 2026-12-15",
+      "fetched_at": "2026-12-15T10:31:09.652490+00:00"
     },
     {
-      "id": "n_86730e557dd8853f",
+      "id": "n_ae8ad534611df326",
       "motivo": "sin_cuerpo",
       "motivo_texto": "No se pudo leer el cuerpo del articulo",
-      "title": "China: Pekín señala una flexibilización monetaria más agresiva - Commerzbank",
-      "url": "https://www.fxstreet.es/news/china-pekin-senala-una-flexibilizacion-monetaria-mas-agresiva-commerzbank-202612111924",
-      "source_name": "Fuente guardada",
+      "title": "Floyd Mayweather no olvida la pegada del dominicano Victoriano Sosa",
+      "url": "https://hoy.com.do/deportes/floyd-mayweather-olvida-pegada-dominicano-victoriano-sosa_1111876.html",
+      "source_name": "Hoy Digital · Economía",
       "relevance": null,
       "señales": [],
       "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
-      "fetched_at": "2026-12-12T08:21:57.943586+00:00"
+      "fetched_at": "2026-12-15T10:31:20.790660+00:00"
     },
     {
-      "id": "n_d89ad54064309f94",
+      "id": "n_11e13c7052501524",
       "motivo": "sin_cuerpo",
       "motivo_texto": "No se pudo leer el cuerpo del articulo",
-      "title": "Pronóstico de la Plata: El XAG/USD intenta formar una base por encima de la SMA de 200 semanas",
-      "url": "https://www.fxstreet.es/news/plata-prevision-del-precio-el-xag-usd-intenta-formar-una-base-por-encima-de-la-sma-de-200-semanas-202612111748",
-      "source_name": "Fuente guardada",
+      "title": "El PLD denuncia el alto costo de la cena navideña",
+      "url": "https://hoy.com.do/el-pais/pld-denuncia-alto-costo-cena-navidena_1111908.html",
+      "source_name": "Hoy Digital · Economía",
       "relevance": null,
       "señales": [],
       "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
-      "fetched_at": "2026-12-12T08:21:57.995286+00:00"
+      "fetched_at": "2026-12-15T10:31:20.796005+00:00"
     },
     {
-      "id": "n_f4b52438dd4ea68f",
+      "id": "n_299db837cf5516e0",
       "motivo": "sin_cuerpo",
       "motivo_texto": "No se pudo leer el cuerpo del articulo",
-      "title": "Yuan chino: Podría debilitarse frente al Dólar estadounidense – UOB",
-      "url": "https://www.fxstreet.es/news/yuan-chino-podria-debilitarse-frente-al-dolar-estadounidense-uob-202612112019",
-      "source_name": "Fuente guardada",
+      "title": "El error que muchos cometen antes de la cena de Nochebuena",
+      "url": "https://hoy.com.do/vivir/nutricion/error-cometen-cena-nochebuena_1111830.html",
+      "source_name": "Hoy Digital · Economía",
       "relevance": null,
       "señales": [],
       "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
-      "fetched_at": "2026-12-12T08:21:58.039970+00:00"
+      "fetched_at": "2026-12-15T10:31:20.801599+00:00"
     },
     {
-      "id": "n_243beffc475dfbe8",
+      "id": "n_76ac43414239eeb0",
       "motivo": "sin_cuerpo",
       "motivo_texto": "No se pudo leer el cuerpo del articulo",
-      "title": "Dólar de Singapur: Crecen los riesgos a la baja frente al Dólar estadounidense – UOB",
-      "url": "https://www.fxstreet.es/news/dolar-de-singapur-crecen-los-riesgos-a-la-baja-frente-al-dolar-estadounidense-uob-202612111724",
-      "source_name": "Fuente guardada",
+      "title": "Yaxel Lendeborg aprende de Curry, Green y Horford",
+      "url": "https://hoy.com.do/deportes/nba/yaxel-lendeborg-aprende-curry-green-horford_1111888.html",
+      "source_name": "Hoy Digital · Economía",
       "relevance": null,
       "señales": [],
       "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
-      "fetched_at": "2026-12-12T08:21:58.062015+00:00"
+      "fetched_at": "2026-12-15T10:31:20.874185+00:00"
     },
     {
-      "id": "n_6f4212641d5cd33b",
+      "id": "n_0bf0a3e915ef9b5f",
       "motivo": "sin_cuerpo",
       "motivo_texto": "No se pudo leer el cuerpo del articulo",
-      "title": "Fed: Las empresas están decididas a trasladar las presiones generalizadas sobre los precios - Thomas Barkin",
-      "url": "https://www.fxstreet.es/news/barkin-de-la-fed-afirma-que-las-empresas-estan-decididas-a-trasladar-las-presiones-generalizadas-sobre-los-precios-202612111652",
-      "source_name": "Fuente guardada",
+      "title": "Cabildo busca resolver con una ordenanza problema de basura",
+      "url": "https://hoy.com.do/el-pais/el-tema-de-hoy/cabildo-busca-resolver-ordenanza-problema-basura_1111905.html",
+      "source_name": "Hoy Digital · Economía",
       "relevance": null,
       "señales": [],
       "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
-      "fetched_at": "2026-12-12T08:21:58.083205+00:00"
+      "fetched_at": "2026-12-15T10:31:20.909530+00:00"
     },
     {
-      "id": "n_252a82115c9d2abe",
+      "id": "n_de2a97eb4e6e92d2",
       "motivo": "sin_cuerpo",
       "motivo_texto": "No se pudo leer el cuerpo del articulo",
-      "title": "China: La eficacia fiscal cobra protagonismo de cara a 2027 – Standard Chartered",
-      "url": "https://www.fxstreet.es/news/china-la-eficacia-fiscal-cobra-protagonismo-de-cara-a-2027-standard-chartered-202612111635",
-      "source_name": "Fuente guardada",
+      "title": "Medio Ambiente establece criterios para reducir el consumo de fundas plásticas",
+      "url": "https://hoy.com.do/el-pais/medio-ambiente-establece-criterios-reducir-consumo-fundas-plasticas_1111902.html",
+      "source_name": "Hoy Digital · Economía",
       "relevance": null,
       "señales": [],
       "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
-      "fetched_at": "2026-12-12T08:21:58.249504+00:00"
+      "fetched_at": "2026-12-15T10:31:20.973451+00:00"
     },
     {
-      "id": "n_781098a4e0b0d60a",
+      "id": "n_25b10dd11db1c79e",
+      "motivo": "sin_cuerpo",
+      "motivo_texto": "No se pudo leer el cuerpo del articulo",
+      "title": "Un exconvicto por agresión sexual confiesa violó y mató a Francheska",
+      "url": "https://eldia.com.do/un-exconvicto-por-agresion-sexual-confiesa-violo-y-mato-a-francheska",
+      "source_name": "El Día · Económicas",
+      "relevance": null,
+      "señales": [],
+      "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
+      "fetched_at": "2026-12-15T10:31:26.516258+00:00"
+    },
+    {
+      "id": "n_6a0d0246d4a97020",
+      "motivo": "sin_cuerpo",
+      "motivo_texto": "No se pudo leer el cuerpo del articulo",
+      "title": "Estado ha relegado responsabilidad de regular contenidos en los medios",
+      "url": "https://eldia.com.do/estado-ha-relegado-responsabilidad-de-regular-contenidos-en-los-medios",
+      "source_name": "El Día · Económicas",
+      "relevance": null,
+      "señales": [],
+      "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
+      "fetched_at": "2026-12-15T10:31:26.523934+00:00"
+    },
+    {
+      "id": "n_19a41e383c550763",
+      "motivo": "sin_cuerpo",
+      "motivo_texto": "No se pudo leer el cuerpo del articulo",
+      "title": "Edición impresa 15 de diciembre del 2026",
+      "url": "https://eldia.com.do/edicion-impresa-15-de-diciembre-del-2026",
+      "source_name": "El Día · Económicas",
+      "relevance": null,
+      "señales": [],
+      "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
+      "fetched_at": "2026-12-15T10:31:26.573787+00:00"
+    },
+    {
+      "id": "n_0692be7a40545ea9",
+      "motivo": "sin_cuerpo",
+      "motivo_texto": "No se pudo leer el cuerpo del articulo",
+      "title": "Gilberto Santa Rosa escoge a República Dominicana para inicio de gira 2027",
+      "url": "https://eldia.com.do/gilberto-santa-rosa-escoge-a-republica-dominicana-para-inicio-de-gira-2027",
+      "source_name": "El Día · Económicas",
+      "relevance": null,
+      "señales": [],
+      "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
+      "fetched_at": "2026-12-15T10:31:26.613244+00:00"
+    },
+    {
+      "id": "n_153992751344fe31",
+      "motivo": "sin_cuerpo",
+      "motivo_texto": "No se pudo leer el cuerpo del articulo",
+      "title": "Un cierre letal: 7 juegos decidirán tres puestos",
+      "url": "https://eldia.com.do/un-cierre-letal-7-juegos-decidiran-tres-puestos",
+      "source_name": "El Día · Económicas",
+      "relevance": null,
+      "señales": [],
+      "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
+      "fetched_at": "2026-12-15T10:31:26.746282+00:00"
+    },
+    {
+      "id": "n_f5cc307e1983b573",
+      "motivo": "sin_cuerpo",
+      "motivo_texto": "No se pudo leer el cuerpo del articulo",
+      "title": "La moda navideña se viste de sofisticación y detalles artesanales",
+      "url": "https://eldia.com.do/la-moda-navidena-se-viste-de-sofisticacion-y-detalles-artesanales",
+      "source_name": "El Día · Económicas",
+      "relevance": null,
+      "señales": [],
+      "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
+      "fetched_at": "2026-12-15T10:31:26.801276+00:00"
+    },
+    {
+      "id": "n_67e1e55d06ef1af4",
       "motivo": "vieja",
       "motivo_texto": "Publicada fuera del dia editorial en curso",
-      "title": "Gobierno completa entrega del doble sueldo por RD$35,619 millones",
-      "url": "https://hoy.com.do/economia/gobierno-completa-entrega-doble-sueldo-rd-35-619-millones_1111371.html",
-      "source_name": "Hoy Digital · Economía",
-      "relevance": null,
-      "señales": [],
-      "detalle": "el feed la fecha 2026-12-09, ventana 2026-12-11 a 2026-12-12",
-      "fetched_at": "2026-12-12T08:22:06.001568+00:00"
-    },
-    {
-      "id": "n_5ade7d372209c0b6",
-      "motivo": "vieja",
-      "motivo_texto": "Publicada fuera del dia editorial en curso",
-      "title": "UASD pide prudencia ante desaparición de Francheska Peralta, estudiante de Psicología Clínica",
-      "url": "https://hoy.com.do/el-pais/uasd-pide-prudencia-desaparicion-francheska-peralta-estudiante-psicologia-clinica_1111491.html",
-      "source_name": "Hoy Digital · Economía",
-      "relevance": null,
-      "señales": [],
-      "detalle": "el feed la fecha 2026-12-10, ventana 2026-12-11 a 2026-12-12",
-      "fetched_at": "2026-12-12T08:22:06.001637+00:00"
-    },
-    {
-      "id": "n_38903291ac5149cb",
-      "motivo": "vieja",
-      "motivo_texto": "Publicada fuera del dia editorial en curso",
-      "title": "Iglesia Católica dice violencia y pobreza golpean a la familia",
-      "url": "https://hoy.com.do/el-pais/iglesia-catolica-dice-violencia-pobreza-golpean-familia_1109540.html",
-      "source_name": "Hoy Digital · Economía",
-      "relevance": null,
-      "señales": [],
-      "detalle": "el feed la fecha 2026-11-23, ventana 2026-12-11 a 2026-12-12",
-      "fetched_at": "2026-12-12T08:22:06.001697+00:00"
-    },
-    {
-      "id": "n_5aa9b3936e53285e",
-      "motivo": "sin_cuerpo",
-      "motivo_texto": "No se pudo leer el cuerpo del articulo",
-      "title": "En República Dominicana no se construyen pistas de atletismo desde hace más de 20 años",
-      "url": "https://hoy.com.do/deportes/tenis/republica-dominicana-construyen-pistas-atletismo-20-anos_1111652.html",
-      "source_name": "Hoy Digital · Economía",
-      "relevance": null,
-      "señales": [],
-      "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
-      "fetched_at": "2026-12-12T08:22:06.174292+00:00"
-    },
-    {
-      "id": "n_75c65439fe5ce690",
-      "motivo": "sin_cuerpo",
-      "motivo_texto": "No se pudo leer el cuerpo del articulo",
-      "title": "Arzobispo llama a rechazar la pasividad ante males sociales",
-      "url": "https://hoy.com.do/el-pais/arzobispo-llama-rechazar-pasividad-males-sociales_1111676.html",
-      "source_name": "Hoy Digital · Economía",
-      "relevance": null,
-      "señales": [],
-      "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
-      "fetched_at": "2026-12-12T08:22:06.198179+00:00"
-    },
-    {
-      "id": "n_dcda0bc79a03ddec",
-      "motivo": "sin_cuerpo",
-      "motivo_texto": "No se pudo leer el cuerpo del articulo",
-      "title": "Festival Presidente: primer día con un modelo de entretenimiento sostenible, inclusivo y de alto impacto económico",
-      "url": "https://hoy.com.do/vivir/alegria/festival-presidente-primer-dia-modelo-entretenimiento-sostenible-inclusivo-alto-impacto-economico_1111687.html",
-      "source_name": "Hoy Digital · Economía",
-      "relevance": null,
-      "señales": [],
-      "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
-      "fetched_at": "2026-12-12T08:22:06.248373+00:00"
-    },
-    {
-      "id": "n_e0ff818f8b1caa94",
-      "motivo": "sin_cuerpo",
-      "motivo_texto": "No se pudo leer el cuerpo del articulo",
-      "title": "Luis Abinader :\"Sin una familia fuerte no va a haber un país fuerte\"",
-      "url": "https://hoy.com.do/el-pais/luis-abinader-familia-fuerte-haber-pais-fuerte_1111615.html",
-      "source_name": "Hoy Digital · Economía",
-      "relevance": null,
-      "señales": [],
-      "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
-      "fetched_at": "2026-12-12T08:22:06.303982+00:00"
-    },
-    {
-      "id": "n_b225b9f57fd720f2",
-      "motivo": "sin_cuerpo",
-      "motivo_texto": "No se pudo leer el cuerpo del articulo",
-      "title": "La suspensión reunificación familiar EU afecta haitianos",
-      "url": "https://hoy.com.do/el-mundo/suspension-reunificacion-familiar-eu-afecta-haitianos_1111665.html",
-      "source_name": "Hoy Digital · Economía",
-      "relevance": null,
-      "señales": [],
-      "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
-      "fetched_at": "2026-12-12T08:22:06.328714+00:00"
-    },
-    {
-      "id": "n_a430237917c26723",
-      "motivo": "sin_cuerpo",
-      "motivo_texto": "No se pudo leer el cuerpo del articulo",
-      "title": "EE.UU. presiona a líderes cubanos con un exilio en Turquía bajo amenaza militar, según NYT",
-      "url": "https://hoy.com.do/el-mundo/estados-unidos/ee-uu-presiona-lideres-cubanos-exilio-turquia-amenaza-militar-nyt_1111617.html",
-      "source_name": "Hoy Digital · Economía",
-      "relevance": null,
-      "señales": [],
-      "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
-      "fetched_at": "2026-12-12T08:22:06.417286+00:00"
-    },
-    {
-      "id": "n_b488b7696df193b3",
-      "motivo": "sin_cuerpo",
-      "motivo_texto": "No se pudo leer el cuerpo del articulo",
-      "title": "Leones dan paliza a los Toros con grand slam de Franchy Cordero",
-      "url": "https://eldia.com.do/leones-derrotana-los-toros-con-bateo-largo-metraje",
-      "source_name": "El Día · Económicas",
-      "relevance": null,
-      "señales": [],
-      "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
-      "fetched_at": "2026-12-12T08:22:12.952572+00:00"
-    },
-    {
-      "id": "n_901ec6d9f5cd1a35",
-      "motivo": "sin_cuerpo",
-      "motivo_texto": "No se pudo leer el cuerpo del articulo",
-      "title": "Estrellas vencen 9-3 a los Gigantes con jonrón y cuatro remolcadas de Jorge Mateo",
-      "url": "https://eldia.com.do/estrellas-vencen-9-3-a-los-gigantes-con-jonron-y-cuatro-remolcadas-de-jorge-mateo",
-      "source_name": "El Día · Económicas",
-      "relevance": null,
-      "señales": [],
-      "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
-      "fetched_at": "2026-12-12T08:22:12.997386+00:00"
-    },
-    {
-      "id": "n_6d17fcf1ed2cb1af",
-      "motivo": "sin_cuerpo",
-      "motivo_texto": "No se pudo leer el cuerpo del articulo",
-      "title": "¡Vuelo letal! Águilas someten 6-4 al Licey y se ponen a un juego de la clasificación",
-      "url": "https://eldia.com.do/aguilas-se-meten-de-lleno-en-lucha-por-clasificar",
-      "source_name": "El Día · Económicas",
-      "relevance": null,
-      "señales": [],
-      "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
-      "fetched_at": "2026-12-12T08:22:13.068181+00:00"
-    },
-    {
-      "id": "n_fba84a60b6d454c6",
-      "motivo": "sin_cuerpo",
-      "motivo_texto": "No se pudo leer el cuerpo del articulo",
-      "title": "El presidente de Nicaragua, Daniel Ortega, está grave de salud, según la prensa de Nicaragua",
-      "url": "https://eldia.com.do/el-presidente-de-nicaragua-daniel-ortega-esta-grave-de-salud-segun-la-prensa-de-nicaragua",
-      "source_name": "El Día · Económicas",
-      "relevance": null,
-      "señales": [],
-      "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
-      "fetched_at": "2026-12-12T08:22:13.120006+00:00"
-    },
-    {
-      "id": "n_40bbf52a9267d88b",
-      "motivo": "sin_cuerpo",
-      "motivo_texto": "No se pudo leer el cuerpo del articulo",
-      "title": "Caso Rompeolas: imponen 18 meses de prisión preventiva a regidor y otro implicado en red de narcotráfico",
-      "url": "https://eldia.com.do/caso-rompeolas-imponen-18-meses-de-prision-preventiva-a-regidor-y-otro-implicado-en-red-de-narcotrafico",
-      "source_name": "El Día · Económicas",
-      "relevance": null,
-      "señales": [],
-      "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
-      "fetched_at": "2026-12-12T08:22:13.127784+00:00"
-    },
-    {
-      "id": "n_6e4a4b936a78b176",
-      "motivo": "sin_cuerpo",
-      "motivo_texto": "No se pudo leer el cuerpo del articulo",
-      "title": "Muere Jorge González Evans, histórico tecladista de Los Ángeles Negros, a los 83 años",
-      "url": "https://eldia.com.do/muere-jorge-gonzalez-evans-historico-tecladista-de-los-angeles-negros-a-los-83-anos",
-      "source_name": "El Día · Económicas",
-      "relevance": null,
-      "señales": [],
-      "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
-      "fetched_at": "2026-12-12T08:22:13.232886+00:00"
-    },
-    {
-      "id": "n_d6bcb27041ae2f8e",
-      "motivo": "vieja",
-      "motivo_texto": "Publicada fuera del dia editorial en curso",
-      "title": "El Banco Central de la República Dominicana (BCRD) informa que el índice de precios al consumidor (IPC) registró una variación mensual en noviembre de 0.49 %, resultado con el cual la inflación interanual medida desde noviembre de 2025 hasta noviem - Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1EYTVvWC1PX0phZWRaT2p4T1lRNHR2aFAxMU5sMU9WWVB5bi1TYnZBajF4dm92bkVBdDZNTjhKMENhNlV0MTBlRlpaYXlfakNQa1E?oc=5",
+      "title": "El Banco Central de la República informó que las tasas de cambio para la compra y venta del Dólar Estadounidense para este 13 de diciembre de 2026, son de RD$61.9267/US$ y RD$62.2909/US$, respectivamente, las cuales servirán de referencia para la - Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9RZUkxS3pfM3hsck90U19iTUJMdVdKYzdkQUl3R1ZlNHVvSUlXdnFTdWlkaDZLT0VzbGhFU25WemlvVGFEbTRqc3lBbXM0aldLYmpQOHhR?oc=5",
       "source_name": "Google News · BCRD y política monetaria",
       "relevance": null,
       "señales": [],
-      "detalle": "el feed la fecha 2026-12-06, ventana 2026-12-11 a 2026-12-12",
-      "fetched_at": "2026-12-12T08:22:20.922841+00:00"
+      "detalle": "el feed la fecha 2026-12-13, ventana 2026-12-14 a 2026-12-15",
+      "fetched_at": "2026-12-15T10:31:34.204314+00:00"
     },
     {
       "id": "n_2a35ba79e91897d9",
@@ -615,20 +435,20 @@
       "source_name": "Google News · BCRD y política monetaria",
       "relevance": null,
       "señales": [],
-      "detalle": "el feed la fecha 2026-12-09, ventana 2026-12-11 a 2026-12-12",
-      "fetched_at": "2026-12-12T08:22:20.922920+00:00"
+      "detalle": "el feed la fecha 2026-12-09, ventana 2026-12-14 a 2026-12-15",
+      "fetched_at": "2026-12-15T10:31:34.204366+00:00"
     },
     {
-      "id": "n_2b7150bc555c4fe3",
+      "id": "n_bbc574556cd4ebb5",
       "motivo": "vieja",
       "motivo_texto": "Publicada fuera del dia editorial en curso",
-      "title": "Alimentos, pasajes aéreos y cerveza impulsaron la inflación de noviembre en República Dominicana - Infobae",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQQzYzeFcyWHlYUENYdkU5aWZfamQ1ZHI4bzZndFhWMlVGMlhURVN5Y0FEZGtYd3NFYU03UmhRd0dUNTBTaEIzV0tMbEQyUi1OZWUxb3lyMlBkbHVBcFpDQldHQXQ5dHVCMDl3c1ZONE1GVWVhZzNvQ1ZIZUI3aEs5WkRraFJ2ODNXVmdrWG9JWlUwQnh3WWRMZzhnNUlUUHpZbnczMDdSS2Z3aDhJTHV5U0c5VUJKbUljQmM1RnNibzdzeUZkMW9rT203YVBmRTBPZUZxaDlKcGFkUFNfZnlxQ3lwb3JPbVHSAYICQVVfeXFMTWZNakpfQVF4b1BHcGUzTXZBSTVCcWlFQ3dNWHdlWkR4YkwwSWZUWWtGZ3U4TGh2R3NWb3hJeS1QM0F4aTZheXlfVUhiMS1YN25wOWVNMEdUamhWUDU3ZWRxXzhNQ1JOVkRUYXNPZ2hYMFlHUkhueDMzTDRNSThGUjRTLUs1aDE2bWhDbDRVZjZRcWYxTGo1eGJCa3E3Ymg3QkxWeUlkeUQ4WXgxTFlZejFZaXc5aWZXeC1ma19rR0N0VDFyeFJkRktqOURoWTFwQk16MFgxYTFiNTU3NVJDZWgzbnlQcGhfWDZad1hweUlBNTBubFR3MkpENU5tbjQxcWlR?oc=5",
+      "title": "Remesas crecen 7.9 % y superan los US$11,600 millones hasta noviembre - Noticias SIN",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMFk5TExBbnZQTGZBYW1NYlUtY0dGYnlBNmtOVkFBVTJsVnNBemZCUEZ6RnV0TlFYS04tTkZjeGxmMmEyNDJJX1FrOUpyZUV3SGVQSkhmM1ZPd0xrdnozYldmbVlPdzB0dVo1VGczZHo3b20zMkZ2Ri1RaEJMRVpIZ3VaZWpFcGg4c21SZFlzRmlQNURYSHlCY1ozbUtsdGZyVVhXUi1KVWhJUknSAbMBQVVfeXFMTzl4UU5QZnRlSTUzU0lrWmUxekNMaTQ3QmhhTG1nQXAzTXlaYWluVUY5bG5CQVFGeEdZcm81SDVCNGEwb0FZdUE0TkdkNGZmX0JjMU5JQzBmUnZvVlNKYmVQVVhjYldZeEVCbHRlQTNfTFoxMkdFekdOUnZRZU84R2R4M2o5OGpHaEpDdzl6TFZCb0V0a0tiVUJtRmxqcS0zRzF2TXFBWFdOX2dBU1RiTFJfbDg?oc=5",
       "source_name": "Google News · BCRD y política monetaria",
       "relevance": null,
       "señales": [],
-      "detalle": "el feed la fecha 2026-12-06, ventana 2026-12-11 a 2026-12-12",
-      "fetched_at": "2026-12-12T08:22:20.922985+00:00"
+      "detalle": "el feed la fecha 2026-12-13, ventana 2026-12-14 a 2026-12-15",
+      "fetched_at": "2026-12-15T10:31:34.204410+00:00"
     },
     {
       "id": "n_a34294e0ffbbdc0d",
@@ -639,44 +459,32 @@
       "source_name": "Google News · BCRD y política monetaria",
       "relevance": null,
       "señales": [],
-      "detalle": "el feed la fecha 2026-12-04, ventana 2026-12-11 a 2026-12-12",
-      "fetched_at": "2026-12-12T08:22:20.923052+00:00"
+      "detalle": "el feed la fecha 2026-12-04, ventana 2026-12-14 a 2026-12-15",
+      "fetched_at": "2026-12-15T10:31:34.204451+00:00"
     },
     {
-      "id": "n_9ab78c5ea2e075c5",
+      "id": "n_0ab0a60ebec4d501",
       "motivo": "vieja",
       "motivo_texto": "Publicada fuera del dia editorial en curso",
-      "title": "La inflación interanual en República Dominicana se situó en 4,91 % en noviembre - El Nacional — La voz de todos",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVXJtcG01eEo4RmNwYWJqZjdCRVRaTk9oclhxWThXNk5mNzlTWGJrejlINUhDaWpNN1lkSVA0bjlxb3h3T0liaXphaENZRjlFb2RvT0NGSGFxWVBVWWxLQ1g1c285c0I4TkJmRTg4WTF2MGpxdVJuT0lLbTFxYTFCd1hqcjNrNHU0TzRnNkItLVV2Xy1KRVNhMG8zbWxSeUZKZGhCUkU3OUh3UzUxMmfSAbMBQVVfeXFMTjljcGZEZXZ5eHVOSmpSdGNDTUU1ZkV3TUFoLTJrTWNvTUFTUnp4NUhxdXQ5dUlUN1FPZDNyZmU4c2VOeER4NUxCdktNUlZqOWEzTFhKZnJFNlBBeTBYNWM5dk9nR1ZEc1hhcFpFaHVHa0ZxWnF5RDNmTXVrQ1VQWjg1VHdJOFhHTjRQNFhDZkVDRHI0b0steVNQOXZxQ0lreTNTNmN0TGJmbEMxUl9qVFZmVTQ?oc=5",
+      "title": "El Banco Central de la República Dominicana eleva su tasa de política monetaria a 5.50% anual - Infobae",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNaExidE5KOEtaUGk1TmIwQmQyTWRUNnVjRWxZMzNGRWItYjdUVVZwYlk1TlA2UFhSQzhsY2pnYmZodDlaT3lmdlc0MUVITzZTdjlfYWk5S1RQSnNFMGpyRWFqX2VvR0E0MTM5a0M3OEVtUzBSTkJCaXRRdDNyb1RIaWNTZnV6TWM3NU03VmtjOFQ1RVBadng3Y3VtZDNSOHhHMHVhRkN4NGl6emJGM1JxYTRDT1ZQVG1xSnZkQXp2RldpRER3Z1MzcFlSZDFLTUNjOXdXd2tFd1l0dUY3ZU9Famtn?oc=5",
       "source_name": "Google News · BCRD y política monetaria",
       "relevance": null,
       "señales": [],
-      "detalle": "el feed la fecha 2026-12-06, ventana 2026-12-11 a 2026-12-12",
-      "fetched_at": "2026-12-12T08:22:20.923105+00:00"
+      "detalle": "el feed la fecha 2026-09-30, ventana 2026-12-14 a 2026-12-15",
+      "fetched_at": "2026-12-15T10:31:34.204495+00:00"
     },
     {
-      "id": "n_60b58c8a3ef9ba5b",
+      "id": "n_8373bdc65ab7ecff",
       "motivo": "vieja",
       "motivo_texto": "Publicada fuera del dia editorial en curso",
-      "title": "Precio del dólar hoy miércoles 9 de diciembre de 2026 en RD: compra a RD$61.61 y venta a RD$62.05 - Revista Mercado",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVE1qQ2RJTXA0cG9Lb2ZQdGJqY3BVSjhFWW16UDNDbVpFV1E1bzVzczYwQ0NxMWNOWk5iLXZpSklaZm1CdGNJZXBvbGRSbnJUMEdDRXJPelhxZVp5Uk5LR3lBdHNINkhmNENvbEFaU2VZaWFyUG5mRXlSQlh6TzR5U2lyWk9qTVZHY3pITXY0aWVibkl2U3lSOGIzUzRPUQ?oc=5",
+      "title": "Precio del dólar hoy viernes 11 de diciembre de 2026 en RD: compra a RD$61.77 y venta a RD$62.27 - Revista Mercado",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVXN2eHpydWRtRjVWaHZpN0NzcEZ2UUkzVmJuQm5zTmRiN2cwYTdDcFAxSXN3ZDdzSGJLdEtuY2M1Z3Y1UEt6RDRSX05JWGFxLXFWMkRzQy01TEFUTGJZNE9Ga1dteDdqN1FxVlhDWUtPN1NReFNKVW9GZEJaZGJuUWEyWS1Bc0tZQjdHMFJZV2M3WVhGbDJUeFJRNUkteU0?oc=5",
       "source_name": "Google News · BCRD y política monetaria",
       "relevance": null,
       "señales": [],
-      "detalle": "el feed la fecha 2026-12-09, ventana 2026-12-11 a 2026-12-12",
-      "fetched_at": "2026-12-12T08:22:20.923155+00:00"
-    },
-    {
-      "id": "n_165f9fc9b3117f40",
-      "motivo": "vieja",
-      "motivo_texto": "Publicada fuera del dia editorial en curso",
-      "title": "Ocho de cada 10 dólares en remesas que recibió República Dominicana en octubre llegaron desde Estados Unidos - Infobae",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPZ09QOWZ0UE9TYjRickw2Mk5IaGl3QzYyZ21jVlV2a3ZWVmlMYmh4SHRSYjJpYlI2dDZFcE5YSVZPQ3lXVDU2RjhoWU5OdHJwc0JsbXo1SXpQMjRjbWlWZXBXeHl6U2JubG1vdXdheHhwX0g4TmNJX0lVODRqNF9ha21KdV85M2syWDlONU9IUHcyUk5FNzRwWUNSOEZRYkN2VDNiMmRNS3o4Yll6NVJPRHhvcFBpQXNQV1F1bVMtQVZQOUhXLVhEaTJ4eGx0VjlIdlc5QTNPQ1IxSWN4eFl5aWhiYjlYV1dnVlYwcHlMa2VLT2NyeGlnR9IBkwJBVV95cUxPVDR1NkdxTFNrQ2Via1ZLMWhXcmNmSWNEWGlCTGdDR1JULXJWQnE2bmtQTEtYX3pXWWVXTU9rS2JFc2VaV3JLQjF3NkJ3M1U0dFVfdEhad1dmM0xwUklQT2tZREhZLTVMM1FvMHhiMldWUWtFNkZfTWwxbGhWQjZ4MURvZkNiRk5nWTdhVGV5dU1SQWtRWHVRZm5tUVpLdzNTaHlhZGY4aEk1YWVCcFBLMDliNF9LeF9xQVV4UGNaMVVIZ2FMSC14d3E4M1JGRGRlUUdMNkNXTVFCRjdjSWpNR09BaFdBNnpwQUdvR3FDYUZJa3dkQ2lETVVXQlpNQ0FaYTI0NHR0Y0c2Uy1yYVJHS3NiVQ?oc=5",
-      "source_name": "Google News · BCRD y política monetaria",
-      "relevance": null,
-      "señales": [],
-      "detalle": "el feed la fecha 2026-11-24, ventana 2026-12-11 a 2026-12-12",
-      "fetched_at": "2026-12-12T08:22:20.923206+00:00"
+      "detalle": "el feed la fecha 2026-12-11, ventana 2026-12-14 a 2026-12-15",
+      "fetched_at": "2026-12-15T10:31:34.204541+00:00"
     },
     {
       "id": "n_c06802f2eccf46f7",
@@ -687,32 +495,32 @@
       "source_name": "Google News · BCRD y política monetaria",
       "relevance": null,
       "señales": [],
-      "detalle": "el feed la fecha 2026-11-26, ventana 2026-12-11 a 2026-12-12",
-      "fetched_at": "2026-12-12T08:22:20.923252+00:00"
+      "detalle": "el feed la fecha 2026-11-26, ventana 2026-12-14 a 2026-12-15",
+      "fetched_at": "2026-12-15T10:31:34.204599+00:00"
     },
     {
-      "id": "n_9a877aa488770214",
+      "id": "n_13e1935ad79976af",
       "motivo": "vieja",
       "motivo_texto": "Publicada fuera del dia editorial en curso",
-      "title": "Precio del dólar hoy jueves 10 de diciembre de 2026 en RD: compra a RD$61.70 y venta a RD$62.15 - Revista Mercado",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOV0JfVzRNckJNZzFTazdhTU4xMFg4Nl9EQ1RjR1VNcWdvYnI0bmpTQ1hXQjVBM2Z4dUxZb1RPdEFkQTZKejdNLVBaNnlOWEF0R3BPLThmOTBueXlrYlp4a2JqaHhlcjZES0QtRUpkQi11WnZWWWFiUFF2WU5uT0lia09qQXphYWMyMENDR1BobkxWWWVXaVI0TkF3SFk5R2M?oc=5",
+      "title": "¿Cuánto dinero envía cada dominicano en remesas? US$645 al mes, y 2026 va camino a otro récord - Revista Mercado",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQR3pmbzRBbWpZUFJjb0lZODVCbndaelpocmtTNjY1WnEzbFJOTjBIRDdOVlEzQk9NdnBGd0xJYVEwRVkzRVJuRE9TMzJtdVJZWjBFZzBxYThVa1VvVEpUcDlxam5RSU53WGFPMXFjVC1ZckVtbldYWUEwUG50RlhuR3V3REsteGJySEtTOUhSWmx1R1JmaDRoRjJFa284OG5NM2l0MkpIekdyTVQxenVxNE1yV1lKSzA?oc=5",
       "source_name": "Google News · BCRD y política monetaria",
       "relevance": null,
       "señales": [],
-      "detalle": "el feed la fecha 2026-12-10, ventana 2026-12-11 a 2026-12-12",
-      "fetched_at": "2026-12-12T08:22:20.923297+00:00"
+      "detalle": "el feed la fecha 2026-12-13, ventana 2026-12-14 a 2026-12-15",
+      "fetched_at": "2026-12-15T10:31:34.204639+00:00"
     },
     {
-      "id": "n_6703230a97047ef8",
+      "id": "n_30f2a163513aa59c",
       "motivo": "vieja",
       "motivo_texto": "Publicada fuera del dia editorial en curso",
-      "title": "República Dominicana suma cuatro meses sin aumentos en las tasas bancarias - Infobae",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSlJfU1MyclpLaEtCSVdWcmRxaGF6Zlp6NTRjWVktdGs0QXFDTGNEVEs1Y29mX3dtbGQ1SnZTQl9YdlJFQ1VTSEVZQjMxemRIZTZNalVfME1QdmlzYnFXSkhJNmo2YVFxRnZ1Ni1GVU1veUVjZmxLYkNiOXFBNE5xdHcyOU1KT2ZNZ2VPNTF1QWxYTWIySVpRVlFQVU8yWU0zQy1od1VBREMyQm0tNE54VHVwZG1Yc1ZjdDFPX1U3dFczRnd1ZUVmYm0zMNIB5gFBVV95cUxNcFl3Smg5SWd6SkRpVE1aUld5Q1RhUVNtSE91WndjUm1CbThhazlHRElQRFBWOVU1OFZiNEtHR096cTBXRzFTZ0tCUXRSV2pnN0RYemJPNjZ5Q3liMGdyZUZqc3luWjhwemhjaXVlUHlnWVAzUHNqejBhbWtjOE1xZnFqUHA1ZmYxMHdNZGV1dzRJY2prQnlNSUtxRGVKbFJ4QUIya2VDbHZMTUNPemUzbWFtcWRIeFpWOTlVSU9zb25SQUxWSnprWDdNdnlYT3BENGFmcElmYTE1b3k5V1RXT2VaamxtUQ?oc=5",
+      "title": "República Dominicana reporta ingreso de 11.613 millones de dólares en remesas en 11 meses - Infobae",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQVmlyZi1BV3dheFBVX19SZFBkOFZCdlU5MVA2WUNSMVZPRkkzdTl1N2t5dWNJY0g2NXJIa3pZRUZFamY0NExNVEVIVloyZDVfaWMtSVdid1d0bnZrSnA0cUR5Y183M3AwakZkLUtxWkg0S0l2S0JFazF5WDBvbGw4eEpaaU9CdFpZcHB6S1VtZzU2VWdjcUdJNk5LdXg4LVNHUzJLb293VkZxaDlFTUZhbzRVRDVxUjRmYWJtOEs3ak1RQkhUczJDZGdaQUZOUEFqZDl2U3YwdjLSAfMBQVVfeXFMTzZHR1JPTWViYi11Mmpna3k2Qkl2ZDJnZWpWeUhQMF9aQVFnQ25GNWF4eGUyQ3Y0aC1QUEs4Rlc3WkZ3UFMtaW1oVnBTNW1YSXdXU3NOUnBOalhKdnAxc1ZtOHNRdExsZG4wVWlVbzdyZnZIcUptNVpUdDZQaGdhdnB2ekRTdklnVG9ocWM4TjV5NjZseVFyX0xNLURlNEt3ZFQzTElma3lxWnNoaEdCUUg1OG9pN0ZaSmZaZ1lDRnVlVjFVeTB3WTNvdzhHdzVYZGs2bkdhVmF3aXRNVFdWRnZ5OHkzaERCN0lfYmJsY1pubGdJ?oc=5",
       "source_name": "Google News · BCRD y política monetaria",
       "relevance": null,
       "señales": [],
-      "detalle": "el feed la fecha 2026-12-01, ventana 2026-12-11 a 2026-12-12",
-      "fetched_at": "2026-12-12T08:22:20.923372+00:00"
+      "detalle": "el feed la fecha 2026-12-13, ventana 2026-12-14 a 2026-12-15",
+      "fetched_at": "2026-12-15T10:31:34.204711+00:00"
     },
     {
       "id": "n_c653b5a092280008",
@@ -723,44 +531,20 @@
       "source_name": "Google News · BCRD y política monetaria",
       "relevance": null,
       "señales": [],
-      "detalle": "el feed la fecha 2026-10-11, ventana 2026-12-11 a 2026-12-12",
-      "fetched_at": "2026-12-12T08:22:20.923420+00:00"
+      "detalle": "el feed la fecha 2026-10-11, ventana 2026-12-14 a 2026-12-15",
+      "fetched_at": "2026-12-15T10:31:34.204756+00:00"
     },
     {
-      "id": "n_691fcc83448f56f3",
+      "id": "n_165f9fc9b3117f40",
       "motivo": "vieja",
       "motivo_texto": "Publicada fuera del dia editorial en curso",
-      "title": "El Banco Central de la República Dominicana eleva su tasa de política monetaria a 5.50% anual - Infobae",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNaExidE5KOEtaUGk1TmIwQmQyTWRUNnVjRWxZMzNGRWItYjdUVVZwYlk1TlA2UFhSQzhsY2pnYmZodDlaT3lmdlc0MUVITzZTdjlfYWk5S1RQSnNFMGpyRWFqX2VvR0E0MTM5a0M3OEVtUzBSTkJCaXRRdDNyb1RIaWNTZnV6TWM3NU03VmtjOFQ1RVBadng3Y3VtZDNSOHhHMHVhRkN4NGl6emJGM1JxYTRDT1ZQVG1xSnZkQXp2RldpRER3Z1MzcFlSZDFLTUNjOXdXd2tFd1l0dUY3ZU9Famtn0gH8AUFVX3lxTE50M080dFd5REJPcGNSN0pOYm1zUFpJR2lCcC1fSWtyVWk3cGUzaFA3TnhNQkhqcnVTN3gwenRMUThBR3M5RFNJTUV5akdKcTRURjVsaG9OUmR1bldpSG5SREFqc0ducVpnMkFtZHdZNnVTbjZrc3JSUDA3MDljd0hNRG5LTkt1QkNGXzE2ZlpITTJtWC1CaWpvX05jVzVzLXRhdHhWdHhjUHViRnZLN1RkQlVrX1hadURnbjBkeTZPVUI1MzlqMmZnSWQxUGZYZWpoOTZ4eWV1WFk1SGU4ZXYxeXlrd1lzQ0FtU0ZjelI0ajlVNW1zeU9SZVFKdA?oc=5",
+      "title": "Ocho de cada 10 dólares en remesas que recibió República Dominicana en octubre llegaron desde Estados Unidos - Infobae",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPZ09QOWZ0UE9TYjRickw2Mk5IaGl3QzYyZ21jVlV2a3ZWVmlMYmh4SHRSYjJpYlI2dDZFcE5YSVZPQ3lXVDU2RjhoWU5OdHJwc0JsbXo1SXpQMjRjbWlWZXBXeHl6U2JubG1vdXdheHhwX0g4TmNJX0lVODRqNF9ha21KdV85M2syWDlONU9IUHcyUk5FNzRwWUNSOEZRYkN2VDNiMmRNS3o4Yll6NVJPRHhvcFBpQXNQV1F1bVMtQVZQOUhXLVhEaTJ4eGx0VjlIdlc5QTNPQ1IxSWN4eFl5aWhiYjlYV1dnVlYwcHlMa2VLT2NyeGlnR9IBkwJBVV95cUxPVDR1NkdxTFNrQ2Via1ZLMWhXcmNmSWNEWGlCTGdDR1JULXJWQnE2bmtQTEtYX3pXWWVXTU9rS2JFc2VaV3JLQjF3NkJ3M1U0dFVfdEhad1dmM0xwUklQT2tZREhZLTVMM1FvMHhiMldWUWtFNkZfTWwxbGhWQjZ4MURvZkNiRk5nWTdhVGV5dU1SQWtRWHVRZm5tUVpLdzNTaHlhZGY4aEk1YWVCcFBLMDliNF9LeF9xQVV4UGNaMVVIZ2FMSC14d3E4M1JGRGRlUUdMNkNXTVFCRjdjSWpNR09BaFdBNnpwQUdvR3FDYUZJa3dkQ2lETVVXQlpNQ0FaYTI0NHR0Y0c2Uy1yYVJHS3NiVQ?oc=5",
       "source_name": "Google News · BCRD y política monetaria",
       "relevance": null,
       "señales": [],
-      "detalle": "el feed la fecha 2026-09-30, ventana 2026-12-11 a 2026-12-12",
-      "fetched_at": "2026-12-12T08:22:20.923470+00:00"
-    },
-    {
-      "id": "n_a7b38dce5f0d30c6",
-      "motivo": "vieja",
-      "motivo_texto": "Publicada fuera del dia editorial en curso",
-      "title": "Precio del dólar hoy lunes 7 de diciembre de 2026 en RD: compra a RD$61.30 y venta a RD$61.87 - Revista Mercado",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSTRyejk5cXd6cDJRM3Rrb2JaZ2czdFlVWmdWZHVscWFEOTFnQ0RYaGpXT2dlbHJia2RFQnZKQW1sVEp0aTRLeHdPZkJRR1VCaGk0RjJNSzhnY3FFNVdtNDMxTEZaM05IRWxCOUI2elpzS25pSDBZZTI2emVlRGxxWHpKRkRzcmoxRFFPUU40S3ZIdWU0QmIwTExRXzQxdw?oc=5",
-      "source_name": "Google News · BCRD y política monetaria",
-      "relevance": null,
-      "señales": [],
-      "detalle": "el feed la fecha 2026-12-07, ventana 2026-12-11 a 2026-12-12",
-      "fetched_at": "2026-12-12T08:22:20.923515+00:00"
-    },
-    {
-      "id": "n_65c5cfcf18f188c5",
-      "motivo": "vieja",
-      "motivo_texto": "Publicada fuera del dia editorial en curso",
-      "title": "💵 El Banco Central de la República informó que las tasas de cambio para la compra y venta del Dólar Estadounidense para este 14 de noviembre de 2026, son de RD$60.3636/US$ y RD$60.8132/US$, respectivamente, las cuales servirán de referencia para - Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBnd3JqX3pjd2pibFdYZlhtdllManpGcDAxX0VFbExOaGJTMTkwZzFOc0JTNUZYY0lNVkR1MUk4U2ZZbzZMRG5SME1NdlhFbmUwbnc?oc=5",
-      "source_name": "Google News · BCRD y política monetaria",
-      "relevance": null,
-      "señales": [],
-      "detalle": "el feed la fecha 2026-11-14, ventana 2026-12-11 a 2026-12-12",
-      "fetched_at": "2026-12-12T08:22:20.923562+00:00"
+      "detalle": "el feed la fecha 2026-11-24, ventana 2026-12-14 a 2026-12-15",
+      "fetched_at": "2026-12-15T10:31:34.204807+00:00"
     },
     {
       "id": "n_c322a6bd8cc13f79",
@@ -771,8 +555,20 @@
       "source_name": "Google News · BCRD y política monetaria",
       "relevance": null,
       "señales": [],
-      "detalle": "el feed la fecha 2026-11-15, ventana 2026-12-11 a 2026-12-12",
-      "fetched_at": "2026-12-12T08:22:20.923610+00:00"
+      "detalle": "el feed la fecha 2026-11-15, ventana 2026-12-14 a 2026-12-15",
+      "fetched_at": "2026-12-15T10:31:34.204854+00:00"
+    },
+    {
+      "id": "n_65c5cfcf18f188c5",
+      "motivo": "vieja",
+      "motivo_texto": "Publicada fuera del dia editorial en curso",
+      "title": "💵 El Banco Central de la República informó que las tasas de cambio para la compra y venta del Dólar Estadounidense para este 14 de noviembre de 2026, son de RD$60.3636/US$ y RD$60.8132/US$, respectivamente, las cuales servirán de referencia para - Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBnd3JqX3pjd2pibFdYZlhtdllManpGcDAxX0VFbExOaGJTMTkwZzFOc0JTNUZYY0lNVkR1MUk4U2ZZbzZMRG5SME1NdlhFbmUwbnc?oc=5",
+      "source_name": "Google News · BCRD y política monetaria",
+      "relevance": null,
+      "señales": [],
+      "detalle": "el feed la fecha 2026-11-14, ventana 2026-12-14 a 2026-12-15",
+      "fetched_at": "2026-12-15T10:31:34.204901+00:00"
     },
     {
       "id": "n_a9954b17a7824c05",
@@ -783,20 +579,8 @@
       "source_name": "Google News · BCRD y política monetaria",
       "relevance": null,
       "señales": [],
-      "detalle": "el feed la fecha 2026-10-12, ventana 2026-12-11 a 2026-12-12",
-      "fetched_at": "2026-12-12T08:22:20.923655+00:00"
-    },
-    {
-      "id": "n_02ff33bf7a922b52",
-      "motivo": "vieja",
-      "motivo_texto": "Publicada fuera del dia editorial en curso",
-      "title": "El Banco Central de la República Dominicana (BCRD) informó las tasas del dólar estadounidense en cumplimiento con lo establecido en el Literal b, Artículo 61 del Reglamento Cambiario de la Ley Monetaria y Financiera No.183-02 del 21 de noviembre de - Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HUGNWc3JuZ2hmR3NkblN0V0Qwd3lkQ29lLUlJb2pVVFFYbGs2WG50OUtxRDhseVlQTm5DRjhlRDBiQ3YxZmdWU01FYXdQT0pmb2RFVXpR?oc=5",
-      "source_name": "Google News · BCRD y política monetaria",
-      "relevance": null,
-      "señales": [],
-      "detalle": "el feed la fecha 2026-10-04, ventana 2026-12-11 a 2026-12-12",
-      "fetched_at": "2026-12-12T08:22:20.923699+00:00"
+      "detalle": "el feed la fecha 2026-10-12, ventana 2026-12-14 a 2026-12-15",
+      "fetched_at": "2026-12-15T10:31:34.204943+00:00"
     },
     {
       "id": "n_11914081dad29cd8",
@@ -807,8 +591,152 @@
       "source_name": "Google News · BCRD y política monetaria",
       "relevance": null,
       "señales": [],
-      "detalle": "el feed la fecha 2026-10-07, ventana 2026-12-11 a 2026-12-12",
-      "fetched_at": "2026-12-12T08:22:20.923742+00:00"
+      "detalle": "el feed la fecha 2026-10-07, ventana 2026-12-14 a 2026-12-15",
+      "fetched_at": "2026-12-15T10:31:34.204985+00:00"
+    },
+    {
+      "id": "n_02ff33bf7a922b52",
+      "motivo": "vieja",
+      "motivo_texto": "Publicada fuera del dia editorial en curso",
+      "title": "El Banco Central de la República Dominicana (BCRD) informó las tasas del dólar estadounidense en cumplimiento con lo establecido en el Literal b, Artículo 61 del Reglamento Cambiario de la Ley Monetaria y Financiera No.183-02 del 21 de noviembre de - Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HUGNWc3JuZ2hmR3NkblN0V0Qwd3lkQ29lLUlJb2pVVFFYbGs2WG50OUtxRDhseVlQTm5DRjhlRDBiQ3YxZmdWU01FYXdQT0pmb2RFVXpR?oc=5",
+      "source_name": "Google News · BCRD y política monetaria",
+      "relevance": null,
+      "señales": [],
+      "detalle": "el feed la fecha 2026-10-04, ventana 2026-12-14 a 2026-12-15",
+      "fetched_at": "2026-12-15T10:31:34.205029+00:00"
+    },
+    {
+      "id": "n_e691ffbc4c556607",
+      "motivo": "vieja",
+      "motivo_texto": "Publicada fuera del dia editorial en curso",
+      "title": "República Dominicana cerraría el año con ingresos por remesas superiores a US$12,600 millones - Diario Libre",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZEwyVWdkLWpwRjlZem1TYlJGVElZTV82aHptTzlqVmxBalpTSFE5c3FPREdNSUlBTnc4dDBJZjJqcFN2dmgydkFGYW1JejdhS3VtOHQ2VVd6VXRZdU5jYUVaOWFYSEp6b0hGMXdZbUNablFNMG91ZmpUcVNvZk9wdFN4V1FybW4zTHdQaVZQQ2NXU0sxNjVic3N3MWM2ckxkbUhVbHZwd2tCdjhKeEFOQnpn0gG3AUFVX3lxTE5HazFMMzNySU9oUHQ4QjRoNDBrNGtHLVRYamgzemgwQ1FQY0FURFJ1YzAxMGhZa0thTzQ3UFgzWDdwZGt2YUJmc0luS2lqN1pHZ3NOSnhhdWt4Q0ZrQVQ0RXA5X3Nub0VwRXBKWXdNZXg0bnpjOTg1c3lXcHFic19oWnJ2MVljSk5XTGw1Tl9HQ0V3YTh4Q2ZSb2J1ckhMQVkxVFpDWDNvTUFWcEdLMHJkbzBNZXMyVQ?oc=5",
+      "source_name": "Google News · BCRD y política monetaria",
+      "relevance": null,
+      "señales": [],
+      "detalle": "el feed la fecha 2026-12-13, ventana 2026-12-14 a 2026-12-15",
+      "fetched_at": "2026-12-15T10:31:34.205078+00:00"
+    },
+    {
+      "id": "n_6703230a97047ef8",
+      "motivo": "vieja",
+      "motivo_texto": "Publicada fuera del dia editorial en curso",
+      "title": "República Dominicana suma cuatro meses sin aumentos en las tasas bancarias - Infobae",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSlJfU1MyclpLaEtCSVdWcmRxaGF6Zlp6NTRjWVktdGs0QXFDTGNEVEs1Y29mX3dtbGQ1SnZTQl9YdlJFQ1VTSEVZQjMxemRIZTZNalVfME1QdmlzYnFXSkhJNmo2YVFxRnZ1Ni1GVU1veUVjZmxLYkNiOXFBNE5xdHcyOU1KT2ZNZ2VPNTF1QWxYTWIySVpRVlFQVU8yWU0zQy1od1VBREMyQm0tNE54VHVwZG1Yc1ZjdDFPX1U3dFczRnd1ZUVmYm0zMNIB5gFBVV95cUxNcFl3Smg5SWd6SkRpVE1aUld5Q1RhUVNtSE91WndjUm1CbThhazlHRElQRFBWOVU1OFZiNEtHR096cTBXRzFTZ0tCUXRSV2pnN0RYemJPNjZ5Q3liMGdyZUZqc3luWjhwemhjaXVlUHlnWVAzUHNqejBhbWtjOE1xZnFqUHA1ZmYxMHdNZGV1dzRJY2prQnlNSUtxRGVKbFJ4QUIya2VDbHZMTUNPemUzbWFtcWRIeFpWOTlVSU9zb25SQUxWSnprWDdNdnlYT3BENGFmcElmYTE1b3k5V1RXT2VaamxtUQ?oc=5",
+      "source_name": "Google News · BCRD y política monetaria",
+      "relevance": null,
+      "señales": [],
+      "detalle": "el feed la fecha 2026-12-01, ventana 2026-12-14 a 2026-12-15",
+      "fetched_at": "2026-12-15T10:31:34.205146+00:00"
+    },
+    {
+      "id": "n_968abb820ae54b19",
+      "motivo": "vieja",
+      "motivo_texto": "Publicada fuera del dia editorial en curso",
+      "title": "Remesas recibidas por RD superan los US$11,600 millones entre enero y noviembre de 2026 - El Nacional — La voz de todos",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYmhfOWFQcUZLX01pTDJUM2s1SG1MMGRhZmFMNmZnYnN5M1hmYjBTZV9EanB6SDlMUWlFaWhGY0U3cGhwLUlWR2hnZFlqNjI5ZENka0tvWDZpTjhLbHBRSjZ3dktvSU5zOW9BNjNmR2dHWUwwSUVlTy1BUC1FclY1YUxtVGkxVWM3QUJtemUyZ0J3NHhSN21iRFdSN1ZfcmNWdTd5WGk1Q3JKejBYMjFVM2xR0gGyAUFVX3lxTFBiaF85YVBxRktfTWlMMlQzazVIbUwwZGFmYUw2Zmdic3kzWGZiMFNlX0RqcHpIOUxRaUVpaEZjRTdwaHAtSVZHaGdkWWo2MjlkQ2RrS29YNmlOOEtscFFKNnd2S29JTnM5b0E2M2ZHZ0dZTDBJRWVPLUFQLUVyVjVhTG1UaTFVYzdBQm16ZTJnQnc0eFI3bWJEV1I3Vl9yY1Z1N3lYaTVDckp6MFgyMVUzbFE?oc=5",
+      "source_name": "Google News · BCRD y política monetaria",
+      "relevance": null,
+      "señales": [],
+      "detalle": "el feed la fecha 2026-12-13, ventana 2026-12-14 a 2026-12-15",
+      "fetched_at": "2026-12-15T10:31:34.205198+00:00"
+    },
+    {
+      "id": "n_2b7150bc555c4fe3",
+      "motivo": "vieja",
+      "motivo_texto": "Publicada fuera del dia editorial en curso",
+      "title": "Alimentos, pasajes aéreos y cerveza impulsaron la inflación de noviembre en República Dominicana - Infobae",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQQzYzeFcyWHlYUENYdkU5aWZfamQ1ZHI4bzZndFhWMlVGMlhURVN5Y0FEZGtYd3NFYU03UmhRd0dUNTBTaEIzV0tMbEQyUi1OZWUxb3lyMlBkbHVBcFpDQldHQXQ5dHVCMDl3c1ZONE1GVWVhZzNvQ1ZIZUI3aEs5WkRraFJ2ODNXVmdrWG9JWlUwQnh3WWRMZzhnNUlUUHpZbnczMDdSS2Z3aDhJTHV5U0c5VUJKbUljQmM1RnNibzdzeUZkMW9rT203YVBmRTBPZUZxaDlKcGFkUFNfZnlxQ3lwb3JPbVHSAYICQVVfeXFMTWZNakpfQVF4b1BHcGUzTXZBSTVCcWlFQ3dNWHdlWkR4YkwwSWZUWWtGZ3U4TGh2R3NWb3hJeS1QM0F4aTZheXlfVUhiMS1YN25wOWVNMEdUamhWUDU3ZWRxXzhNQ1JOVkRUYXNPZ2hYMFlHUkhueDMzTDRNSThGUjRTLUs1aDE2bWhDbDRVZjZRcWYxTGo1eGJCa3E3Ymg3QkxWeUlkeUQ4WXgxTFlZejFZaXc5aWZXeC1ma19rR0N0VDFyeFJkRktqOURoWTFwQk16MFgxYTFiNTU3NVJDZWgzbnlQcGhfWDZad1hweUlBNTBubFR3MkpENU5tbjQxcWlR?oc=5",
+      "source_name": "Google News · BCRD y política monetaria",
+      "relevance": null,
+      "señales": [],
+      "detalle": "el feed la fecha 2026-12-06, ventana 2026-12-14 a 2026-12-15",
+      "fetched_at": "2026-12-15T10:31:34.205249+00:00"
+    },
+    {
+      "id": "n_2c8e55bafbe31598",
+      "motivo": "sin_cuerpo",
+      "motivo_texto": "No se pudo leer el cuerpo del articulo",
+      "title": "Las remesas de República Dominicana superan los mil millones de dólares en noviembre de 2026 - Infobae",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOUEppOEpMOWRwQzQ2dEtCeU56OFVEcl9tZ25EdVFlQV9GS1JReTFjUzI2RGIzaUgwcEw2eUNnTjBISTY5eEUyV1YzR3RJRzlRQVYtOV9vWG11U2w2elFPTnp2ekRxSnZPb0ptbjgyMy1RdXVsVk93TUV4dUJ1ZTBVNFBGenJ5Y3djcnJDanM4SjZjblhqa1I2a3BadmFZX1Y3N2ZLV1VCVXliN2M4S0ltM25aa3RZQ2RlcWJxdXhPMEliVmxLVHFpT0dVdHBYN29PQWlfZVZmVTlzUzUwdWRoTzJHSdIB_gFBVV95cUxQSi00Z3lFZm9YN25XUXBDMDY0akpEaE11a1VvOFhPM2dyLU9pQjJFUmcxb3g4aHJvR0IxbzVIU2FwWEpsM2lsb3BfR1gzTVROYVJEWVpXdEJ1MlhXeWNuZXJReXBMdzlYTFZNbldzMWp5YUY4ZnlYSjdkaXBsWFJsTXhPR2hYRU5mbFZVenRoSGRpMC1kVmF4MjkzSHVxV3lIZnFQZlZxODRDZk53VWRIYm9UNmpTWmVVM1dyXzczNUYxZGJ5bmxMUW9xMlZDY3ltdE9nSVNsQ1ZYM3IwX2MwNy1oWVNHZFEwMksxb1pIaEtmcW8xaDNCMlo3OHNMdw?oc=5",
+      "source_name": "Google News · BCRD y política monetaria",
+      "relevance": null,
+      "señales": [],
+      "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
+      "fetched_at": "2026-12-15T10:31:34.264895+00:00"
+    },
+    {
+      "id": "n_dd7403f4895757e5",
+      "motivo": "sin_cuerpo",
+      "motivo_texto": "No se pudo leer el cuerpo del articulo",
+      "title": "Precio del dólar hoy lunes 14 de diciembre de 2026 en RD: compra a RD$61.93 y venta a RD$62.29 - Revista Mercado",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbGMtT3ZKaGpXLXI1ZjlUb2xXU3IzcXRxMkhEN3B1dnA2Mk01Q2hCdXlPalh0MF9FaEdXaUt0TnNCam5VWTB1akJPRnpxMG9lMERnQzJRU2tCWlpmZmdVdDNOYWJzVGdEZWxLX2tmbGthRDE2SlVlRkJ0c1QzTTBiaVRMU3dJVUlseDBjR3dmeVF0ME42d0dCVnJTcFFJTkU?oc=5",
+      "source_name": "Google News · BCRD y política monetaria",
+      "relevance": null,
+      "señales": [],
+      "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
+      "fetched_at": "2026-12-15T10:31:34.266119+00:00"
+    },
+    {
+      "id": "n_b00e4926fcaef4c3",
+      "motivo": "sin_cuerpo",
+      "motivo_texto": "No se pudo leer el cuerpo del articulo",
+      "title": "República Dominicana recibió más de USD 1,000 millones en remesas durante noviembre - Jambalaya News Louisiana",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNNS1PdElOeWZRd1l1YWE4Sjg3TE9iVndabjM4cTl0SW96dnNuOEYyU1FlMmpTeVFoMWt5UmxtUlJvZ3Q1ZVNJbktFZU5seEExUWZ0d2NkOEZaS002d0xEX2Y2UFFnQzE1SGlEUjB5MW02R3h2bVgtQlUyVjZjZHhUN2ZTdTVfR3o5MzJydEtVLVlLX3RUcHdpOXZQRkFEOHRLX0xLeDRSVVotalpLbkVuclhfTzJOdzg4RjN1VFlyWW1OcHZlME94NF93V0hwdmVYVU1kdlBzeUx5a2xXbC13Q3JieG81YTdGVFl6cHY4Tk1KcDB6VU1RLWRGY0Mwc2pYT1Z4S0dQUHNFVkVWeGc?oc=5",
+      "source_name": "Google News · BCRD y política monetaria",
+      "relevance": null,
+      "señales": [],
+      "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
+      "fetched_at": "2026-12-15T10:31:34.267105+00:00"
+    },
+    {
+      "id": "n_6468aee61a39a40d",
+      "motivo": "sin_cuerpo",
+      "motivo_texto": "No se pudo leer el cuerpo del articulo",
+      "title": "República Dominicana recibió más de US$11,600 millones en remesas entre enero y noviembre - Z Digital",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNjVfLTN5M1E4TjZkbllwSmFnUlZ5R0cydndZX2pkSFNPUGE1VkhNQzhfcC1UTEZGcS11eDRDYkdJMDYzaFc2RGtoN2dPVnBJUzRMU1EwaWRINDlUMGJBeU4wVktWWWNtVW1LMk05SDV5ZWRuM0VGZ0hSc2J6LTlNdTF2ZlBDT0xyOHgyMFNpd0tvbnRHWFhCRDJVUVhrZWx6dE1IZXl0dGgyZEszQjZ0Um13?oc=5",
+      "source_name": "Google News · BCRD y política monetaria",
+      "relevance": null,
+      "señales": [],
+      "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
+      "fetched_at": "2026-12-15T10:31:34.325551+00:00"
+    },
+    {
+      "id": "n_25f80c64f777343f",
+      "motivo": "sin_cuerpo",
+      "motivo_texto": "No se pudo leer el cuerpo del articulo",
+      "title": "EEUU y España encabezan los países origen de remesas a RD - AlMomento.net",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZl9QOENCTlNBNVNtd1JwR2JRcnJWRVJwbUsyRDJyRi0zTWVrZDFidTBWUXZBMmk1YlRCYzcxZlVVMC1uLWh4RTlYUTdPZ0FNMEFzaUcxajV3b3ZQaU1wYWVUalJfYlFGaFVNYjNpY25wbzNaU3V1YkUwNzF3ZHVVYlBLaFF2b2c?oc=5",
+      "source_name": "Google News · BCRD y política monetaria",
+      "relevance": null,
+      "señales": [],
+      "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
+      "fetched_at": "2026-12-15T10:31:34.332355+00:00"
+    },
+    {
+      "id": "n_feac5a3a4af5a074",
+      "motivo": "vieja",
+      "motivo_texto": "Publicada fuera del dia editorial en curso",
+      "title": "La Superintendencia de Bancos establece nuevas reglas para prevenir sobreendeudamiento - Presidencia de la República Dominicana",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZ1g1ckNWTnZxbk5HaGxLeFJxaFpuT2Y0dEc1Ukt0OVFIay02Z2k1OVM4a3VMaDdLZngtWVBhWk15WHVSY0VQb2R2VmdZUGJvT0F2R2xWWjhSdVlnbUpUSWpWREtDa2ZoYkpRUTFpU0xhd3ZzNVA4cGRZdmNVQVNsUmt6eDByZVRKTmZ5RTVPU1BTOTZfd1RDZ3FnQURtYnJmamt0UWxRTlVGeXdDbWgxNWo0T0l5aDJEREc3QWhKUQ?oc=5",
+      "source_name": "Google News · Banca y Superintendencia",
+      "relevance": null,
+      "señales": [],
+      "detalle": "el feed la fecha 2026-12-07, ventana 2026-12-14 a 2026-12-15",
+      "fetched_at": "2026-12-15T10:31:36.325318+00:00"
+    },
+    {
+      "id": "n_7e5dbd3420dfb001",
+      "motivo": "vieja",
+      "motivo_texto": "Publicada fuera del dia editorial en curso",
+      "title": "Solvencia de la banca dominicana alcanza 18.72 % a septiembre de 2026 - Acento",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNUhUSEsxbl9YQUFVYl9FTlh2SGd6RFBRX09mX3hfWEkwZkpfRDgwcjVaQllobW80UHE2YzBSZ3J3LXM4MVZfYVlCTE9kS0JhaGNieEZOdHNpQkJOUmlwdTh5SWNNcHJaeWdRZU5oU19nY0VrOFFrUDVTbDROaXFWdTBDT1pPakljaUVpSldYbGJmcFFoWTBWc0JNbnZkTlhiaF9QcUtReVRjQ0NuWVFKcdIBsAFBVV95cUxPNUhUSEsxbl9YQUFVYl9FTlh2SGd6RFBRX09mX3hfWEkwZkpfRDgwcjVaQllobW80UHE2YzBSZ3J3LXM4MVZfYVlCTE9kS0JhaGNieEZOdHNpQkJOUmlwdTh5SWNNcHJaeWdRZU5oU19nY0VrOFFrUDVTbDROaXFWdTBDT1pPakljaUVpSldYbGJmcFFoWTBWc0JNbnZkTlhiaF9QcUtReVRjQ0NuWVFKcQ?oc=5",
+      "source_name": "Google News · Banca y Superintendencia",
+      "relevance": null,
+      "señales": [],
+      "detalle": "el feed la fecha 2026-12-10, ventana 2026-12-14 a 2026-12-15",
+      "fetched_at": "2026-12-15T10:31:36.325360+00:00"
     }
   ]
 }
