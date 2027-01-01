@@ -1,24 +1,104 @@
 {
-  "generated_at": "2027-01-01T20:49:06.441488+00:00",
+  "generated_at": "2027-01-01T22:32:58.446865+00:00",
   "dia_editorial": "2027-01-01",
   "zona_horaria": "UTC-4 (Santo Domingo)",
   "ventana_frescura": "2026-12-31 a 2027-01-01",
   "gemini_model": "gemini-2.5-flash-lite",
   "min_relevance": 6,
-  "count": 7,
+  "count": 9,
   "count_by_day": {
     "2027-01-01": 4,
-    "2026-12-31": 3
+    "2026-12-31": 5
   },
-  "new_this_run": 7,
+  "new_this_run": 3,
   "already_published": 0,
   "out_of_window": 0,
   "ttl_days": 1,
   "max_age_days": 1,
   "errors": 0,
   "sources": 19,
-  "elapsed_s": 624.0,
+  "elapsed_s": 541.9,
   "candidates": [
+    {
+      "id": "n_75f13da01f20c076",
+      "source_key": "news_gnews_bcrd",
+      "source_name": "Google News · BCRD y política monetaria",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNN29yVjllVjZaUVFYV0RuZjAxdVp1NHlGSGZUanZLRm44QjFHRkh5V0k5MnphLUVFZGtYMEMwaW5CZ3c4bDZRRV9SVnJrRmwzQ0xYQVdyVE5vOVgyQzE2d3R1QWZDdk1qNGNmd2lRM0hIZTBRcnF3bVo1aHVhSXZFUmpfMjVOaWJPSGZKNnV6UGdIWmc?oc=5",
+      "title": "Banco Central eleva su tasa de política monetaria a 5.75 % - atardecer.com.do",
+      "summary": "URL Source: https://news.google.com/rss/articles/CBMikwFBVV95cUxNN29yVjllVjZaUVFYV0RuZjAxdVp1NHlGSGZUanZLRm44QjFHRkh5V0k5MnphLUVFZGtYMEMwaW5CZ3c4bDZRRV9SVnJrRmwzQ0xYQVdyVE5vOVgyQzE2d3R1QWZDdk1qNGNmd2lRM0hIZTBRcnF3bVo1aHVhSXZFUmpfMjVOaWJPSGZKNnV6UGdIWmc?oc=5",
+      "body": "URL Source: https://news.google.com/rss/articles/CBMikwFBVV95cUxNN29yVjllVjZaUVFYV0RuZjAxdVp1NHlGSGZUanZLRm44QjFHRkh5V0k5MnphLUVFZGtYMEMwaW5CZ3c4bDZRRV9SVnJrRmwzQ0xYQVdyVE5vOVgyQzE2d3R1QWZDdk1qNGNmd2lRM0hIZTBRcnF3bVo1aHVhSXZFUmpfMjVOaWJPSGZKNnV6UGdIWmc?oc=5 Final URL: https://news.google.com/rss/articles/CBMikwFBVV95cUxNN29yVjllVjZaUVFYV0RuZjAxdVp1NHlGSGZUanZLRm44QjFHRkh5V0k5MnphLUVFZGtYMEMwaW5CZ3c4bDZRRV9SVnJrRmwzQ0xYQVdyVE5vOVgyQzE2d3R1QWZDdk1qNGNmd2lRM0hIZTBRcnF3bVo1aHVhSXZFUmpfMjVOaWJPSGZKNnV6UGdIWmc?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "category": "Economia",
+      "relevance": 9,
+      "señales": [
+        "regulador",
+        "politica_monetaria",
+        "hecho"
+      ],
+      "rescatado_por_regla": false,
+      "cuerpo_recuperado": false,
+      "sin_ia": true,
+      "published_at": "2026-12-31T14:09:48+00:00",
+      "fecha_inferida_de_url": false,
+      "dia_editorial": "2026-12-31",
+      "fetched_at": "2027-01-01T22:32:37.979297+00:00",
+      "dia_lectura": "2027-01-01",
+      "status": "pending"
+    },
+    {
+      "id": "n_7b42f0ae58e737a5",
+      "source_key": "news_gnews_bcrd",
+      "source_name": "Google News · BCRD y política monetaria",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOY2RqQ2J1OG85c2Q5RHlrYV9SbTlSRkxzTFJ6VnQwcVFyYnZELThQMHc2OXpVU2pwR3lOaDd6bVdXR2tkSFowTDc3RWxpWi0wbFYyQ0o2MWVzekc3a0lTaEw0ai1OY0loZS1DZmxaZGQ2TkRjQkFyaElIMTQ0Si1jdjRvaTliUlNqN0I0cjRVeU5KM2l5Rjl0TGlXMzJzV3pBOHJJSkNWMmI0SVFhZHJnaEpYZ09zaHVpbVRFSWI5X2tYd3hMMHF1U05fQ1RjRENEVmVYMk9JdXNEZw?oc=5",
+      "title": "Banco Central sube la tasa a 5.75 %: qué puede pasar con tu préstamo, tu tarjeta y tu certificado - Revista Mercado",
+      "summary": "URL Source: https://news.google.com/rss/articles/CBMi2gFBVV95cUxOY2RqQ2J1OG85c2Q5RHlrYV9SbTlSRkxzTFJ6VnQwcVFyYnZELThQMHc2OXpVU2pwR3lOaDd6bVdXR2tkSFowTDc3RWxpWi0wbFYyQ0o2MWVzekc3a0lTaEw0ai1OY0loZS1DZmxaZGQ2TkRjQkFyaElIMTQ0Si1jdjRvaTliUlNqN0I0cjRVeU5KM2l5Rjl0TGlXMzJzV3pBOHJJSkNWMmI0SVFhZHJnaEpYZ09zaHVpbVRFSWI5X2tYd3hMMHF1U05fQ1RjRENEVmVYMk9JdXNEZw?oc=5",
+      "body": "URL Source: https://news.google.com/rss/articles/CBMi2gFBVV95cUxOY2RqQ2J1OG85c2Q5RHlrYV9SbTlSRkxzTFJ6VnQwcVFyYnZELThQMHc2OXpVU2pwR3lOaDd6bVdXR2tkSFowTDc3RWxpWi0wbFYyQ0o2MWVzekc3a0lTaEw0ai1OY0loZS1DZmxaZGQ2TkRjQkFyaElIMTQ0Si1jdjRvaTliUlNqN0I0cjRVeU5KM2l5Rjl0TGlXMzJzV3pBOHJJSkNWMmI0SVFhZHJnaEpYZ09zaHVpbVRFSWI5X2tYd3hMMHF1U05fQ1RjRENEVmVYMk9JdXNEZw?oc=5 Final URL: https://news.google.com/rss/articles/CBMi2gFBVV95cUxOY2RqQ2J1OG85c2Q5RHlrYV9SbTlSRkxzTFJ6VnQwcVFyYnZELThQMHc2OXpVU2pwR3lOaDd6bVdXR2tkSFowTDc3RWxpWi0wbFYyQ0o2MWVzekc3a0lTaEw0ai1OY0loZS1DZmxaZGQ2TkRjQkFyaElIMTQ0Si1jdjRvaTliUlNqN0I0cjRVeU5KM2l5Rjl0TGlXMzJzV3pBOHJJSkNWMmI0SVFhZHJnaEpYZ09zaHVpbVRFSWI5X2tYd3hMMHF1U05fQ1RjRENEVmVYMk9JdXNEZw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "category": "Economia",
+      "relevance": 9,
+      "señales": [
+        "regulador",
+        "hecho"
+      ],
+      "rescatado_por_regla": false,
+      "cuerpo_recuperado": false,
+      "sin_ia": true,
+      "published_at": "2026-12-31T20:44:13+00:00",
+      "fecha_inferida_de_url": false,
+      "dia_editorial": "2026-12-31",
+      "fetched_at": "2027-01-01T22:32:37.936258+00:00",
+      "dia_lectura": "2027-01-01",
+      "status": "pending"
+    },
+    {
+      "id": "n_f1c3d77f1c726d93",
+      "source_key": "news_gnews_bcrd",
+      "source_name": "Google News · BCRD y política monetaria",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQd1pGWndMbGFzLXVNRFJzQzhzdGxzMmZ4VUw3cjhuZnNoQTdTdllJYUx2VzdSaDRPU0JvQTMyejhwSExNZFJILUotUFdGeDY1cG1fenV6aFVQRXUxSEhmaVpJRHhfNXdWMmRsdnFvSUwzem1zc0FkWnlCRUEydlRDTGNxMnZNdVloX0g5bWRIdWZfNTd6dkF4dFlja2xBZTRuVjhHZWwtNWdRWmFJV3FWSXcwcHkwZmtlNzJZblZYRm11Z0U1T1HSAcsBQVVfeXFMTVZwNGtXeXBuUUNLZEF5UzhYejFaaGxSOS1CeFh4dHdTMFpNNy1DZVIxSzJKSDh2TjJNemNzLTJyYjRreHZ5Q0RlTVhvSTRRbjBTRE1CNC1UQlQtR3JibHpNU19ybTVGMXgwWXVsekdPVUtsTkFHeUVNS0FsTkdYY1czNm1TUTdYUXZXcjVXZGthcGdnSS1qcVN1WTNJZTRmSjJaOXNwQ1ZoVFJfZ0NDY0czWFB2dFA2eHZFM3ZMOTFCcS1icF8zLTVhYzQ?oc=5",
+      "title": "Banco Central aumenta su tasa de política monetaria en 25 puntos básicos - Listín Diario",
+      "summary": "URL Source: https://news.google.com/rss/articles/CBMixgFBVV95cUxQd1pGWndMbGFzLXVNRFJzQzhzdGxzMmZ4VUw3cjhuZnNoQTdTdllJYUx2VzdSaDRPU0JvQTMyejhwSExNZFJILUotUFdGeDY1cG1fenV6aFVQRXUxSEhmaVpJRHhfNXdWMmRsdnFvSUwzem1zc0FkWnlCRUEydlRDTGNxMnZNdVloX0g5bWRIdWZfNTd6dkF4dFlja2xBZTRuVjhHZWwtNWdRWmFJV3FWSXcwcHkwZmtlNzJZblZYRm11Z0U1T1HSAcsBQVVfeXFMTVZwNGtXeXBuUUNLZEF5UzhYejFaaGxSOS1CeFh4dHdTMFpNNy1DZVIxSzJKSDh2TjJ",
+      "body": "URL Source: https://news.google.com/rss/articles/CBMixgFBVV95cUxQd1pGWndMbGFzLXVNRFJzQzhzdGxzMmZ4VUw3cjhuZnNoQTdTdllJYUx2VzdSaDRPU0JvQTMyejhwSExNZFJILUotUFdGeDY1cG1fenV6aFVQRXUxSEhmaVpJRHhfNXdWMmRsdnFvSUwzem1zc0FkWnlCRUEydlRDTGNxMnZNdVloX0g5bWRIdWZfNTd6dkF4dFlja2xBZTRuVjhHZWwtNWdRWmFJV3FWSXcwcHkwZmtlNzJZblZYRm11Z0U1T1HSAcsBQVVfeXFMTVZwNGtXeXBuUUNLZEF5UzhYejFaaGxSOS1CeFh4dHdTMFpNNy1DZVIxSzJKSDh2TjJNemNzLTJyYjRreHZ5Q0RlTVhvSTRRbjBTRE1CNC1UQlQtR3JibHpNU19ybTVGMXgwWXVsekdPVUtsTkFHeUVNS0FsTkdYY1czNm1TUTdYUXZXcjVXZGthcGdnSS1qcVN1WTNJZTRmSjJaOXNwQ1ZoVFJfZ0NDY0czWFB2dFA2eHZFM3ZMOTFCcS1icF8zLTVhYzQ?oc=5 Final URL: https://news.google.com/rss/articles/CBMixgFBVV95cUxQd1pGWndMbGFzLXVNRFJzQzhzdGxzMmZ4VUw3cjhuZnNoQTdTdllJYUx2VzdSaDRPU0JvQTMyejhwSExNZFJILUotUFdGeDY1cG1fenV6aFVQRXUxSEhmaVpJRHhfNXdWMmRsdnFvSUwzem1zc0FkWnlCRUEydlRDTGNxMnZNdVloX0g5bWRIdWZfNTd6dkF4dFlja2xBZTRuVjhHZWwtNWdRWmFJV3FWSXcwcHkwZm",
+      "category": "Economia",
+      "relevance": 9,
+      "señales": [
+        "regulador",
+        "politica_monetaria"
+      ],
+      "rescatado_por_regla": false,
+      "cuerpo_recuperado": false,
+      "sin_ia": true,
+      "published_at": "2026-12-31T04:00:00+00:00",
+      "fecha_inferida_de_url": false,
+      "dia_editorial": "2026-12-31",
+      "fetched_at": "2027-01-01T22:32:37.515528+00:00",
+      "dia_lectura": "2027-01-01",
+      "status": "pending",
+      "tambien_en": [
+        {
+          "source_name": "Google News · BCRD y política monetaria",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUXVLNnY1VXh2TTdWVTdDbE54RDVwZlBqN0ctajMyNFYxREdYb3p0d0pic3RqT2E2TEVmS2ZhOEsySnN0ZGdrTDZHQ2FIRE9nRmFzdk5oX3B1dnZhMXRXNDlqMklzSGR1eTNoRzBsMUJhUFlad2hOckpOWEI0Wm9aYjI0V19ZSllnSmhvZldQX0dHT3c4T0o0RXpTZUdLYy1LWndsSVh0UEPSAagBQVVfeXFMUFF1SzZ2NVV4dk03VlU3Q2xOeEQ1cGZQajdHLWozMjRWMURHWG96dHdKYnN0ak9hNkxFZktmYThLMkpzdGRna0w2R0NhSERPZ0Zhc3ZOaF9wdXZ2YTF0VzQ5ajJJc0hkdXkzaEcwbDFCYVBZWndoTnJKTlhCNFpvWmIyNFdfWUpZZ0pob2ZXUF9HR093OE9KNEV6U2VHS2MtS1p3bElYdFBD?oc=5",
+          "title": "Banco Central eleva tasa de política monetaria de 5.50 % a 5.75 % - Acento"
+        }
+      ]
+    },
     {
       "id": "n_d48cb481726da9ea",
       "source_key": "news_gnews_bcrd",
@@ -64,31 +144,6 @@
       "fecha_inferida_de_url": false,
       "dia_editorial": "2027-01-01",
       "fetched_at": "2027-01-01T20:48:52.491736+00:00",
-      "dia_lectura": "2027-01-01",
-      "status": "pending"
-    },
-    {
-      "id": "n_25bdf1ed873dbcd5",
-      "source_key": "news_gnews_bcrd",
-      "source_name": "Google News · BCRD y política monetaria",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUXVLNnY1VXh2TTdWVTdDbE54RDVwZlBqN0ctajMyNFYxREdYb3p0d0pic3RqT2E2TEVmS2ZhOEsySnN0ZGdrTDZHQ2FIRE9nRmFzdk5oX3B1dnZhMXRXNDlqMklzSGR1eTNoRzBsMUJhUFlad2hOckpOWEI0Wm9aYjI0V19ZSllnSmhvZldQX0dHT3c4T0o0RXpTZUdLYy1LWndsSVh0UEPSAagBQVVfeXFMUFF1SzZ2NVV4dk03VlU3Q2xOeEQ1cGZQajdHLWozMjRWMURHWG96dHdKYnN0ak9hNkxFZktmYThLMkpzdGRna0w2R0NhSERPZ0Zhc3ZOaF9wdXZ2YTF0VzQ5ajJJc0hkdXkzaEcwbDFCYVBZWndoTnJKTlhCNFpvWmIyNFdfWUpZZ0pob2ZXUF9HR093OE9KNEV6U2VHS2MtS1p3bElYdFBD?oc=5",
-      "title": "Banco Central eleva tasa de política monetaria de 5.50 % a 5.75 % - Acento",
-      "summary": "URL Source: https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUXVLNnY1VXh2TTdWVTdDbE54RDVwZlBqN0ctajMyNFYxREdYb3p0d0pic3RqT2E2TEVmS2ZhOEsySnN0ZGdrTDZHQ2FIRE9nRmFzdk5oX3B1dnZhMXRXNDlqMklzSGR1eTNoRzBsMUJhUFlad2hOckpOWEI0Wm9aYjI0V19ZSllnSmhvZldQX0dHT3c4T0o0RXpTZUdLYy1LWndsSVh0UEPSAagBQVVfeXFMUFF1SzZ2NVV4dk03VlU3Q2xOeEQ1cGZQajdHLWozMjRWMURHWG96dHdKYnN0ak9hNkxFZktmYThLMkpzdGRna0w2R0NhSERPZ0Zhc3ZOaF9",
-      "body": "URL Source: https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUXVLNnY1VXh2TTdWVTdDbE54RDVwZlBqN0ctajMyNFYxREdYb3p0d0pic3RqT2E2TEVmS2ZhOEsySnN0ZGdrTDZHQ2FIRE9nRmFzdk5oX3B1dnZhMXRXNDlqMklzSGR1eTNoRzBsMUJhUFlad2hOckpOWEI0Wm9aYjI0V19ZSllnSmhvZldQX0dHT3c4T0o0RXpTZUdLYy1LWndsSVh0UEPSAagBQVVfeXFMUFF1SzZ2NVV4dk03VlU3Q2xOeEQ1cGZQajdHLWozMjRWMURHWG96dHdKYnN0ak9hNkxFZktmYThLMkpzdGRna0w2R0NhSERPZ0Zhc3ZOaF9wdXZ2YTF0VzQ5ajJJc0hkdXkzaEcwbDFCYVBZWndoTnJKTlhCNFpvWmIyNFdfWUpZZ0pob2ZXUF9HR093OE9KNEV6U2VHS2MtS1p3bElYdFBD?oc=5 La entidad atribuyó el ajuste a las presiones inflacionarias internacionales y a los riesgos externos que podrían afectar la evolución de los precios en República Dominicana (mailto:?subject=Te%20recomiendo%20esta%20nota%20de%20Acento&body=Lee%20esta%20nota%20de%20Acento:%20https://acento.com.do/economia/banco-central-eleva-tasa-de-politica-monetaria-de-5-50-a-5-75-9817177.html \"Com",
-      "category": "Economia",
-      "relevance": 9,
-      "señales": [
-        "regulador",
-        "politica_monetaria",
-        "hecho"
-      ],
-      "rescatado_por_regla": false,
-      "cuerpo_recuperado": false,
-      "sin_ia": true,
-      "published_at": "2026-12-31T16:00:37+00:00",
-      "fecha_inferida_de_url": false,
-      "dia_editorial": "2026-12-31",
-      "fetched_at": "2027-01-01T20:48:52.113361+00:00",
       "dia_lectura": "2027-01-01",
       "status": "pending"
     },
@@ -194,7 +249,7 @@
       "relevance": 5,
       "señales": [],
       "detalle": "",
-      "fetched_at": "2027-01-01T20:38:46.550147+00:00"
+      "fetched_at": "2027-01-01T22:24:01.755079+00:00"
     },
     {
       "id": "n_d78413d8c28e1374",
@@ -206,19 +261,31 @@
       "relevance": 5,
       "señales": [],
       "detalle": "",
-      "fetched_at": "2027-01-01T20:38:58.354965+00:00"
+      "fetched_at": "2027-01-01T22:24:07.792735+00:00"
     },
     {
-      "id": "n_546db648ad8e69fe",
+      "id": "n_d3f2d39eb814f001",
       "motivo": "relevancia_baja",
       "motivo_texto": "El modelo le puso poca relevancia financiera",
-      "title": "Dormir mal impide que el organismo complete su recuperación",
-      "url": "https://eldinero.com.do/393319/dormir-mal-impide-que-el-organismo-complete-su-recuperacion",
+      "title": "Industrias de bebidas no alcohólicas en RD impactan economía y sostenibilidad de pequeños negocios",
+      "url": "https://eldinero.com.do/393280/industrias-de-bebidas-no-alcoholicas-en-rd-impactan-economia-y-sostenibilidad-de-pequenos-negocios",
       "source_name": "El Dinero · Finanzas",
       "relevance": 5,
       "señales": [],
       "detalle": "",
-      "fetched_at": "2027-01-01T20:39:06.242419+00:00"
+      "fetched_at": "2027-01-01T22:24:25.719800+00:00"
+    },
+    {
+      "id": "n_21498d65d920f3ac",
+      "motivo": "relevancia_baja",
+      "motivo_texto": "El modelo le puso poca relevancia financiera",
+      "title": "Gobierno congela precios de principales combustibles",
+      "url": "https://eldinero.com.do/393273/gobierno-congela-precios-de-principales-combustibles-3",
+      "source_name": "El Dinero · Finanzas",
+      "relevance": 5,
+      "señales": [],
+      "detalle": "",
+      "fetched_at": "2027-01-01T22:24:31.652055+00:00"
     },
     {
       "id": "n_e2adfb7eba10eede",
@@ -269,66 +336,6 @@
       "fetched_at": "2027-01-01T20:39:52.298855+00:00"
     },
     {
-      "id": "n_d3f2d39eb814f001",
-      "motivo": "relevancia_baja",
-      "motivo_texto": "El modelo le puso poca relevancia financiera",
-      "title": "Industrias de bebidas no alcohólicas en RD impactan economía y sostenibilidad de pequeños negocios",
-      "url": "https://eldinero.com.do/393280/industrias-de-bebidas-no-alcoholicas-en-rd-impactan-economia-y-sostenibilidad-de-pequenos-negocios",
-      "source_name": "El Dinero · RSS",
-      "relevance": 5,
-      "señales": [],
-      "detalle": "",
-      "fetched_at": "2027-01-01T20:41:40.517612+00:00"
-    },
-    {
-      "id": "n_fad8569e38de6e5a",
-      "motivo": "relevancia_baja",
-      "motivo_texto": "El modelo le puso poca relevancia financiera",
-      "title": "El 82.5% de cigarros importados por República Dominicana se fabrica en este mismo país",
-      "url": "https://eldinero.com.do/393290/el-82-5-de-cigarros-importados-por-republica-dominicana-se-fabrica-en-este-mismo-pais",
-      "source_name": "El Dinero · RSS",
-      "relevance": 5,
-      "señales": [],
-      "detalle": "",
-      "fetched_at": "2027-01-01T20:41:46.452651+00:00"
-    },
-    {
-      "id": "n_21498d65d920f3ac",
-      "motivo": "relevancia_baja",
-      "motivo_texto": "El modelo le puso poca relevancia financiera",
-      "title": "Gobierno congela precios de principales combustibles",
-      "url": "https://eldinero.com.do/393273/gobierno-congela-precios-de-principales-combustibles-3",
-      "source_name": "El Dinero · RSS",
-      "relevance": 5,
-      "señales": [],
-      "detalle": "",
-      "fetched_at": "2027-01-01T20:41:52.305059+00:00"
-    },
-    {
-      "id": "n_11e095756ee3549a",
-      "motivo": "relevancia_baja",
-      "motivo_texto": "El modelo le puso poca relevancia financiera",
-      "title": "COE reporta cinco fallecidos y 43 accidentes de tránsito durante operativo de Año Nuevo",
-      "url": "https://hoy.com.do/el-pais/coe-reporta-cinco-fallecidos-43-accidentes-transito-operativo-ano-nuevo_1113277.html",
-      "source_name": "Hoy Digital · Economía",
-      "relevance": 5,
-      "señales": [],
-      "detalle": "",
-      "fetched_at": "2027-01-01T20:42:01.385616+00:00"
-    },
-    {
-      "id": "n_68731b4d708d4dda",
-      "motivo": "relevancia_baja",
-      "motivo_texto": "El modelo le puso poca relevancia financiera",
-      "title": "Dos muertos y 12 intoxicaciones por alcohol marca el primer boletín de la segunda fase del COE",
-      "url": "https://hoy.com.do/el-pais/dos-muertos-12-intoxicaciones-alcohol-marca-primer-boletin-segunda-fase-coe_1113245.html",
-      "source_name": "Hoy Digital · Economía",
-      "relevance": 5,
-      "señales": [],
-      "detalle": "",
-      "fetched_at": "2027-01-01T20:43:37.677036+00:00"
-    },
-    {
       "id": "n_e6ca60f83d905265",
       "motivo": "modelo_irrelevante",
       "motivo_texto": "El modelo la marco como no noticiosa",
@@ -341,16 +348,100 @@
       "fetched_at": "2027-01-01T20:39:46.479226+00:00"
     },
     {
-      "id": "n_c570405d8b8135b4",
-      "motivo": "modelo_irrelevante",
-      "motivo_texto": "El modelo la marco como no noticiosa",
-      "title": "Un ambiente cargado de emociones se vive en el Estadio Olímpico previo a La Batalla de la Fe",
-      "url": "https://www.diariolibre.com/revista/musica/2027/01/01/la-batalla-de-la-fe-2027-bajo-el-lema-despertar-de-la-fe/3763785",
-      "source_name": "Diario Libre · Economía",
-      "relevance": 0,
+      "id": "n_546db648ad8e69fe",
+      "motivo": "sin_detalle",
+      "motivo_texto": "El articulo no devolvio datos utiles",
+      "title": "Dormir mal impide que el organismo complete su recuperación",
+      "url": "https://eldinero.com.do/393319/dormir-mal-impide-que-el-organismo-complete-su-recuperacion",
+      "source_name": "El Dinero · Finanzas",
+      "relevance": null,
       "señales": [],
       "detalle": "",
-      "fetched_at": "2027-01-01T20:39:34.207123+00:00"
+      "fetched_at": "2027-01-01T22:30:13.200828+00:00"
+    },
+    {
+      "id": "n_fad8569e38de6e5a",
+      "motivo": "sin_detalle",
+      "motivo_texto": "El articulo no devolvio datos utiles",
+      "title": "El 82.5% de cigarros importados por RD se fabrica en este mismo país",
+      "url": "https://eldinero.com.do/393290/el-82-5-de-cigarros-importados-por-republica-dominicana-se-fabrica-en-este-mismo-pais",
+      "source_name": "El Dinero · Finanzas",
+      "relevance": null,
+      "señales": [],
+      "detalle": "",
+      "fetched_at": "2027-01-01T22:30:19.233022+00:00"
+    },
+    {
+      "id": "n_f25c18435d1e8a03",
+      "motivo": "sin_cuerpo",
+      "motivo_texto": "No se pudo leer el cuerpo del articulo",
+      "title": "Parques y otras zonas de la ciudad con poca presencia ciudadana",
+      "url": "https://www.diariolibre.com/actualidad/ciudad/2027/01/01/parques-y-otras-zonas-de-la-ciudad-con-poca-presencia-ciudadana/3763804",
+      "source_name": "Diario Libre · Economía",
+      "relevance": null,
+      "señales": [],
+      "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
+      "fetched_at": "2027-01-01T22:30:37.703226+00:00"
+    },
+    {
+      "id": "n_b2b47ec69018b092",
+      "motivo": "sin_cuerpo",
+      "motivo_texto": "No se pudo leer el cuerpo del articulo",
+      "title": "Cuba reconoce que fabricaba drones \"defensivos\"",
+      "url": "https://www.diariolibre.com/mundo/caribe/2027/01/01/cuba-reconoce-que-fabricaba-drones-defensivos/3763744",
+      "source_name": "Diario Libre · Economía",
+      "relevance": null,
+      "señales": [],
+      "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
+      "fetched_at": "2027-01-01T22:30:39.355886+00:00"
+    },
+    {
+      "id": "n_eefde5c5d939b8be",
+      "motivo": "sin_cuerpo",
+      "motivo_texto": "No se pudo leer el cuerpo del articulo",
+      "title": "Prevé lluvias durante este viernes por sistema frontal",
+      "url": "https://www.diariolibre.com/planeta/clima/2027/01/01/preve-lluvias-durante-este-viernes-por-sistema-frontal/3763836",
+      "source_name": "Diario Libre · Economía",
+      "relevance": null,
+      "señales": [],
+      "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
+      "fetched_at": "2027-01-01T22:30:39.738297+00:00"
+    },
+    {
+      "id": "n_f9a9df5db2d1c611",
+      "motivo": "sin_detalle",
+      "motivo_texto": "El articulo no devolvio datos utiles",
+      "title": "Abinader desea salud, paz y prosperidad por el Año Nuevo 2027",
+      "url": "https://www.diariolibre.com/politica/general/2027/01/01/abinader-desea-salud-paz-y-prosperidad-por-el-ano-nuevo-2027/3763762",
+      "source_name": "Diario Libre · Economía",
+      "relevance": null,
+      "señales": [],
+      "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
+      "fetched_at": "2027-01-01T22:30:56.718187+00:00"
+    },
+    {
+      "id": "n_c9b3c22faf5842ab",
+      "motivo": "sin_detalle",
+      "motivo_texto": "El articulo no devolvio datos utiles",
+      "title": "Se registra sismo en Puerto Rico el 1 de enero",
+      "url": "https://www.diariolibre.com/mundo/caribe/2027/01/01/se-registra-sismo-en-puerto-rico-el-1-de-enero/3763840",
+      "source_name": "Diario Libre · Economía",
+      "relevance": null,
+      "señales": [],
+      "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
+      "fetched_at": "2027-01-01T22:30:57.957468+00:00"
+    },
+    {
+      "id": "n_c570405d8b8135b4",
+      "motivo": "sin_cuerpo",
+      "motivo_texto": "No se pudo leer el cuerpo del articulo",
+      "title": "La Batalla de la Fe 2027 bajo el lema \"Despertar de la fe\"",
+      "url": "https://www.diariolibre.com/revista/musica/2027/01/01/la-batalla-de-la-fe-2027-bajo-el-lema-despertar-de-la-fe/3763785",
+      "source_name": "Diario Libre · Economía",
+      "relevance": null,
+      "señales": [],
+      "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
+      "fetched_at": "2027-01-01T22:30:58.300753+00:00"
     },
     {
       "id": "n_c42a0fd63787dded",
@@ -362,7 +453,7 @@
       "relevance": null,
       "señales": [],
       "detalle": "el feed la fecha 2026-12-21, ventana 2026-12-31 a 2027-01-01",
-      "fetched_at": "2027-01-01T20:40:51.926623+00:00"
+      "fetched_at": "2027-01-01T22:31:39.374735+00:00"
     },
     {
       "id": "n_f710f9c0be0f9881",
@@ -374,7 +465,7 @@
       "relevance": null,
       "señales": [],
       "detalle": "el feed la fecha 2026-12-17, ventana 2026-12-31 a 2027-01-01",
-      "fetched_at": "2027-01-01T20:40:51.926730+00:00"
+      "fetched_at": "2027-01-01T22:31:39.374871+00:00"
     },
     {
       "id": "n_ae73f0d7384f3602",
@@ -386,7 +477,7 @@
       "relevance": null,
       "señales": [],
       "detalle": "el feed la fecha 2026-12-10, ventana 2026-12-31 a 2027-01-01",
-      "fetched_at": "2027-01-01T20:40:51.926830+00:00"
+      "fetched_at": "2027-01-01T22:31:39.375030+00:00"
     },
     {
       "id": "n_fe8fa1e82c821b52",
@@ -398,7 +489,7 @@
       "relevance": null,
       "señales": [],
       "detalle": "el feed la fecha 2026-12-08, ventana 2026-12-31 a 2027-01-01",
-      "fetched_at": "2027-01-01T20:40:51.926924+00:00"
+      "fetched_at": "2027-01-01T22:31:39.375166+00:00"
     },
     {
       "id": "n_9393c8fde3db9394",
@@ -410,7 +501,7 @@
       "relevance": null,
       "señales": [],
       "detalle": "el feed la fecha 2026-12-07, ventana 2026-12-31 a 2027-01-01",
-      "fetched_at": "2027-01-01T20:40:51.927020+00:00"
+      "fetched_at": "2027-01-01T22:31:39.375304+00:00"
     },
     {
       "id": "n_fba87ca5ab875c3b",
@@ -422,7 +513,7 @@
       "relevance": null,
       "señales": [],
       "detalle": "el feed la fecha 2026-12-04, ventana 2026-12-31 a 2027-01-01",
-      "fetched_at": "2027-01-01T20:40:51.927115+00:00"
+      "fetched_at": "2027-01-01T22:31:39.375437+00:00"
     },
     {
       "id": "n_631ee78a26936828",
@@ -434,7 +525,7 @@
       "relevance": null,
       "señales": [],
       "detalle": "el feed la fecha 2026-12-01, ventana 2026-12-31 a 2027-01-01",
-      "fetched_at": "2027-01-01T20:40:51.927228+00:00"
+      "fetched_at": "2027-01-01T22:31:39.375584+00:00"
     },
     {
       "id": "n_40cbb18ae81cd4b4",
@@ -446,7 +537,7 @@
       "relevance": null,
       "señales": [],
       "detalle": "el feed la fecha 2026-11-26, ventana 2026-12-31 a 2027-01-01",
-      "fetched_at": "2027-01-01T20:40:51.927338+00:00"
+      "fetched_at": "2027-01-01T22:31:39.375734+00:00"
     },
     {
       "id": "n_8d661def6f7d8b41",
@@ -458,7 +549,7 @@
       "relevance": null,
       "señales": [],
       "detalle": "el feed la fecha 2026-11-24, ventana 2026-12-31 a 2027-01-01",
-      "fetched_at": "2027-01-01T20:40:51.927449+00:00"
+      "fetched_at": "2027-01-01T22:31:39.375865+00:00"
     },
     {
       "id": "n_e00d7603e7330352",
@@ -470,79 +561,79 @@
       "relevance": null,
       "señales": [],
       "detalle": "el feed la fecha 2026-11-23, ventana 2026-12-31 a 2027-01-01",
-      "fetched_at": "2027-01-01T20:40:51.927544+00:00"
-    },
-    {
-      "id": "n_3b5ce5eab1b49f37",
-      "motivo": "sin_cuerpo",
-      "motivo_texto": "No se pudo leer el cuerpo del articulo",
-      "title": "Precio del Dólar en Colombia hoy 31 de diciembre: El Peso colombiano se estabiliza en la última jornada del año",
-      "url": "https://www.fxstreet.es/news/precio-del-dolar-en-colombia-hoy-31-de-diciembre-el-peso-colombiano-se-estabiliza-en-la-ultima-jornada-del-ano-202612311617",
-      "source_name": "Fuente guardada",
-      "relevance": null,
-      "señales": [],
-      "detalle": "La pagina es un error o exige suscripcion",
-      "fetched_at": "2027-01-01T20:40:59.251207+00:00"
+      "fetched_at": "2027-01-01T22:31:39.375976+00:00"
     },
     {
       "id": "n_c86e9103c5284a29",
-      "motivo": "sin_cuerpo",
-      "motivo_texto": "No se pudo leer el cuerpo del articulo",
+      "motivo": "sin_detalle",
+      "motivo_texto": "El articulo no devolvio datos utiles",
       "title": "La libra esterlina apunta a pérdidas anuales mientras aumentan las probabilidades de una subida de la Fed",
       "url": "https://www.fxstreet.es/news/la-libra-esterlina-se-encamina-a-perdidas-en-2026-mientras-las-probabilidades-de-una-subida-de-la-fed-saltan-al-88-202612311530",
       "source_name": "Fuente guardada",
       "relevance": null,
       "señales": [],
-      "detalle": "La pagina es un error o exige suscripcion",
-      "fetched_at": "2027-01-01T20:40:59.708953+00:00"
+      "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
+      "fetched_at": "2027-01-01T22:31:45.949834+00:00"
     },
     {
       "id": "n_6e97716092d153e7",
-      "motivo": "sin_cuerpo",
-      "motivo_texto": "No se pudo leer el cuerpo del articulo",
+      "motivo": "sin_detalle",
+      "motivo_texto": "El articulo no devolvio datos utiles",
       "title": "Precio del Dólar en Chile hoy: El Peso chileno salta desde mínimos de 15 días en la última sesión de 2026",
       "url": "https://www.fxstreet.es/news/precio-del-dolar-en-chile-hoy-el-peso-chileno-salta-desde-minimos-de-15-dias-en-la-ultima-sesion-de-2026-202612311736",
       "source_name": "Fuente guardada",
       "relevance": null,
       "señales": [],
-      "detalle": "La pagina es un error o exige suscripcion",
-      "fetched_at": "2027-01-01T20:41:03.667295+00:00"
+      "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
+      "fetched_at": "2027-01-01T22:31:46.017774+00:00"
     },
     {
-      "id": "n_d63fe143b2903e86",
-      "motivo": "sin_cuerpo",
-      "motivo_texto": "No se pudo leer el cuerpo del articulo",
-      "title": "USD/MXN: El peso mexicano rebota ligeramente en medio de la fortaleza del Dólar estadounidense",
-      "url": "https://www.fxstreet.es/news/usd-mxn-el-peso-mexicano-rebota-ligeramente-en-medio-de-la-fortaleza-del-dolar-estadounidense-202612311520",
+      "id": "n_3b5ce5eab1b49f37",
+      "motivo": "sin_detalle",
+      "motivo_texto": "El articulo no devolvio datos utiles",
+      "title": "Precio del Dólar en Colombia hoy 31 de diciembre: El Peso colombiano se estabiliza en la última jornada del año",
+      "url": "https://www.fxstreet.es/news/precio-del-dolar-en-colombia-hoy-31-de-diciembre-el-peso-colombiano-se-estabiliza-en-la-ultima-jornada-del-ano-202612311617",
       "source_name": "Fuente guardada",
       "relevance": null,
       "señales": [],
-      "detalle": "La pagina es un error o exige suscripcion",
-      "fetched_at": "2027-01-01T20:41:04.438921+00:00"
+      "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
+      "fetched_at": "2027-01-01T22:31:46.382097+00:00"
     },
     {
       "id": "n_17626b77336cb573",
-      "motivo": "sin_cuerpo",
-      "motivo_texto": "No se pudo leer el cuerpo del articulo",
+      "motivo": "sin_detalle",
+      "motivo_texto": "El articulo no devolvio datos utiles",
       "title": "Pronóstico del Precio del USD/CHF: La perspectiva técnica sigue favoreciendo a los compradores",
       "url": "https://www.fxstreet.es/news/prevision-del-precio-del-usd-chf-la-configuracion-tecnica-sigue-favoreciendo-a-los-compradores-202612311524",
       "source_name": "Fuente guardada",
       "relevance": null,
       "señales": [],
-      "detalle": "La pagina es un error o exige suscripcion",
-      "fetched_at": "2027-01-01T20:41:05.010489+00:00"
+      "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
+      "fetched_at": "2027-01-01T22:31:50.608936+00:00"
     },
     {
       "id": "n_74e9de6792b2eda6",
-      "motivo": "sin_cuerpo",
-      "motivo_texto": "No se pudo leer el cuerpo del articulo",
+      "motivo": "sin_detalle",
+      "motivo_texto": "El articulo no devolvio datos utiles",
       "title": "El Dólar canadiense no logra capitalizar las ganancias del petróleo ante las perspectivas de línea dura de la Fed",
       "url": "https://www.fxstreet.es/news/el-dolar-canadiense-no-logra-capitalizar-las-ganancias-del-petroleo-ante-las-perspectivas-de-linea-dura-de-la-fed-202612311504",
       "source_name": "Fuente guardada",
       "relevance": null,
       "señales": [],
-      "detalle": "La pagina es un error o exige suscripcion",
-      "fetched_at": "2027-01-01T20:41:08.694346+00:00"
+      "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
+      "fetched_at": "2027-01-01T22:31:51.186940+00:00"
+    },
+    {
+      "id": "n_d63fe143b2903e86",
+      "motivo": "sin_detalle",
+      "motivo_texto": "El articulo no devolvio datos utiles",
+      "title": "USD/MXN: El peso mexicano rebota ligeramente en medio de la fortaleza del Dólar estadounidense",
+      "url": "https://www.fxstreet.es/news/usd-mxn-el-peso-mexicano-rebota-ligeramente-en-medio-de-la-fortaleza-del-dolar-estadounidense-202612311520",
+      "source_name": "Fuente guardada",
+      "relevance": null,
+      "señales": [],
+      "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
+      "fetched_at": "2027-01-01T22:31:56.018949+00:00"
     },
     {
       "id": "n_7b1bdf2931200f99",
@@ -554,43 +645,31 @@
       "relevance": null,
       "señales": [],
       "detalle": "el feed la fecha 2026-12-26, ventana 2026-12-31 a 2027-01-01",
-      "fetched_at": "2027-01-01T20:41:54.003583+00:00"
+      "fetched_at": "2027-01-01T22:32:03.640903+00:00"
     },
     {
-      "id": "n_a9bd3495d24a7bd9",
-      "motivo": "sin_cuerpo",
-      "motivo_texto": "No se pudo leer el cuerpo del articulo",
-      "title": "¡EO y AC en primero! Tatis pega jonrón en remontada antes los Tigres del Licey",
-      "url": "https://hoy.com.do/deportes/eo-ac-primero-tatis-pega-jonron-remontada-tigres-licey_1113227.html",
-      "source_name": "Hoy Digital · Economía",
-      "relevance": null,
-      "señales": [],
-      "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
-      "fetched_at": "2027-01-01T20:43:39.073593+00:00"
-    },
-    {
-      "id": "n_119aaef59057f838",
-      "motivo": "sin_cuerpo",
-      "motivo_texto": "No se pudo leer el cuerpo del articulo",
-      "title": "Hija de tiktoker Yensy Ventura es la primera bebé nacida este 2027 en la Maternidad La Altagracia",
-      "url": "https://hoy.com.do/el-pais/hija-tiktoker-yensy-ventura-primera-bebe-nacida-2027-maternidad-altagracia_1113272.html",
-      "source_name": "Hoy Digital · Economía",
-      "relevance": null,
-      "señales": [],
-      "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
-      "fetched_at": "2027-01-01T20:43:40.382671+00:00"
-    },
-    {
-      "id": "n_6c2be55844445d28",
+      "id": "n_11e095756ee3549a",
       "motivo": "sin_detalle",
       "motivo_texto": "El articulo no devolvio datos utiles",
-      "title": "Proyectil impacta cama donde duerme una niña durante celebraciones de Año Nuevo en Pedernales",
-      "url": "https://hoy.com.do/el-pais/proyectil-impacta-cama-duerme-nina-celebraciones-ano-nuevo-pedernales_1113274.html",
+      "title": "COE reporta cinco fallecidos y 43 accidentes de tránsito durante operativo de Año Nuevo",
+      "url": "https://hoy.com.do/el-pais/coe-reporta-cinco-fallecidos-43-accidentes-transito-operativo-ano-nuevo_1113277.html",
       "source_name": "Hoy Digital · Economía",
       "relevance": null,
       "señales": [],
-      "detalle": "",
-      "fetched_at": "2027-01-01T20:48:12.772078+00:00"
+      "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
+      "fetched_at": "2027-01-01T22:32:09.653000+00:00"
+    },
+    {
+      "id": "n_68731b4d708d4dda",
+      "motivo": "sin_detalle",
+      "motivo_texto": "El articulo no devolvio datos utiles",
+      "title": "Dos muertos y 12 intoxicaciones por alcohol marca el primer boletín de la segunda fase del COE",
+      "url": "https://hoy.com.do/el-pais/dos-muertos-12-intoxicaciones-alcohol-marca-primer-boletin-segunda-fase-coe_1113245.html",
+      "source_name": "Hoy Digital · Economía",
+      "relevance": null,
+      "señales": [],
+      "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
+      "fetched_at": "2027-01-01T22:32:11.051575+00:00"
     },
     {
       "id": "n_4b9ca29cf7ff88a2",
@@ -601,80 +680,116 @@
       "source_name": "Hoy Digital · Economía",
       "relevance": null,
       "señales": [],
-      "detalle": "",
-      "fetched_at": "2027-01-01T20:48:18.752666+00:00"
+      "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
+      "fetched_at": "2027-01-01T22:32:16.877006+00:00"
+    },
+    {
+      "id": "n_6c2be55844445d28",
+      "motivo": "sin_detalle",
+      "motivo_texto": "El articulo no devolvio datos utiles",
+      "title": "Proyectil impacta cama donde duerme una niña durante celebraciones de Año Nuevo en Pedernales",
+      "url": "https://hoy.com.do/el-pais/proyectil-impacta-cama-duerme-nina-celebraciones-ano-nuevo-pedernales_1113274.html",
+      "source_name": "Hoy Digital · Economía",
+      "relevance": null,
+      "señales": [],
+      "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
+      "fetched_at": "2027-01-01T22:32:19.455026+00:00"
+    },
+    {
+      "id": "n_a9bd3495d24a7bd9",
+      "motivo": "sin_detalle",
+      "motivo_texto": "El articulo no devolvio datos utiles",
+      "title": "¡EO y AC en primero! Tatis pega jonrón en remontada antes los Tigres del Licey",
+      "url": "https://hoy.com.do/deportes/eo-ac-primero-tatis-pega-jonron-remontada-tigres-licey_1113227.html",
+      "source_name": "Hoy Digital · Economía",
+      "relevance": null,
+      "señales": [],
+      "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
+      "fetched_at": "2027-01-01T22:32:20.006726+00:00"
+    },
+    {
+      "id": "n_119aaef59057f838",
+      "motivo": "sin_detalle",
+      "motivo_texto": "El articulo no devolvio datos utiles",
+      "title": "Hija de tiktoker Yensy Ventura es la primera bebé nacida este 2027 en la Maternidad La Altagracia",
+      "url": "https://hoy.com.do/el-pais/hija-tiktoker-yensy-ventura-primera-bebe-nacida-2027-maternidad-altagracia_1113272.html",
+      "source_name": "Hoy Digital · Economía",
+      "relevance": null,
+      "señales": [],
+      "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
+      "fetched_at": "2027-01-01T22:32:26.066414+00:00"
+    },
+    {
+      "id": "n_46a7e150cbac9a8f",
+      "motivo": "sin_cuerpo",
+      "motivo_texto": "No se pudo leer el cuerpo del articulo",
+      "title": "Ezequiel Molina sobre Ley Mirabal: \"Es un proyecto de Ley envenenado\"",
+      "url": "https://eldia.com.do/ezequiel-molina-sobre-ley-mirabal-es-un-proyecto-de-ley-envenenado",
+      "source_name": "El Día · Económicas",
+      "relevance": null,
+      "señales": [],
+      "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
+      "fetched_at": "2027-01-01T22:32:30.404326+00:00"
+    },
+    {
+      "id": "n_cb22a590c5f44f6a",
+      "motivo": "sin_cuerpo",
+      "motivo_texto": "No se pudo leer el cuerpo del articulo",
+      "title": "Miles desafían la lluvia en el Estadio Olímpico durante La Batalla de la Fe",
+      "url": "https://eldia.com.do/miles-desafian-la-lluvia-en-el-estadio-olimpico-durante-la-batalla-de-la-fe",
+      "source_name": "El Día · Económicas",
+      "relevance": null,
+      "señales": [],
+      "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
+      "fetched_at": "2027-01-01T22:32:30.423873+00:00"
     },
     {
       "id": "n_4bef6c0df3d3088b",
-      "motivo": "sin_detalle",
-      "motivo_texto": "El articulo no devolvio datos utiles",
+      "motivo": "sin_cuerpo",
+      "motivo_texto": "No se pudo leer el cuerpo del articulo",
       "title": "Explosión de un camión con tanque de propano deja al menos ocho heridos en el East Village de Nueva York",
       "url": "https://eldia.com.do/explosion-de-un-camion-con-tanque-de-propano-deja-al-menos-ocho-heridos-en-el-east-village-de-nueva-york",
       "source_name": "El Día · Económicas",
       "relevance": null,
       "señales": [],
-      "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
-      "fetched_at": "2027-01-01T20:48:25.013833+00:00"
-    },
-    {
-      "id": "n_5e2685e8ac7fd966",
-      "motivo": "sin_detalle",
-      "motivo_texto": "El articulo no devolvio datos utiles",
-      "title": "Sean 'Diddy' Combs podría salir de prisión antes de tiempo",
-      "url": "https://eldia.com.do/sean-diddy-combs-podria-salir-de-prision-antes-de-tiempo",
-      "source_name": "El Día · Económicas",
-      "relevance": null,
-      "señales": [],
-      "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
-      "fetched_at": "2027-01-01T20:48:25.614719+00:00"
-    },
-    {
-      "id": "n_04f9ee1dd7c8647b",
-      "motivo": "sin_detalle",
-      "motivo_texto": "El articulo no devolvio datos utiles",
-      "title": "Esta fue la causa oficial de muerte de Clint Eastwood y el destino de sus cenizas",
-      "url": "https://eldia.com.do/esta-fue-la-causa-oficial-de-muerte-de-clint-eastwood-y-el-destino-de-sus-cenizas",
-      "source_name": "El Día · Económicas",
-      "relevance": null,
-      "señales": [],
-      "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
-      "fetched_at": "2027-01-01T20:48:25.781387+00:00"
+      "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
+      "fetched_at": "2027-01-01T22:32:30.427810+00:00"
     },
     {
       "id": "n_0568d47cdffc6f75",
-      "motivo": "sin_detalle",
-      "motivo_texto": "El articulo no devolvio datos utiles",
+      "motivo": "sin_cuerpo",
+      "motivo_texto": "No se pudo leer el cuerpo del articulo",
       "title": "A ritmo de grandes estrellas de la música Santiago recibe el 2027 en El Monumento",
       "url": "https://eldia.com.do/a-ritmo-de-grandes-estrellas-de-la-musica-santiago-recibe-el-2027-en-el-monumento",
       "source_name": "El Día · Económicas",
       "relevance": null,
       "señales": [],
-      "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
-      "fetched_at": "2027-01-01T20:48:26.070622+00:00"
+      "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
+      "fetched_at": "2027-01-01T22:32:30.619769+00:00"
     },
     {
-      "id": "n_ece56eaec44c0cec",
-      "motivo": "sin_detalle",
-      "motivo_texto": "El articulo no devolvio datos utiles",
-      "title": "Muere Louie Pérez, cofundador de la mítica banda mexicano-estadounidense Los Lobos",
-      "url": "https://eldia.com.do/muere-louie-perez-cofundador-de-la-mitica-banda-mexicano-estadounidense-los-lobos",
+      "id": "n_04f9ee1dd7c8647b",
+      "motivo": "sin_cuerpo",
+      "motivo_texto": "No se pudo leer el cuerpo del articulo",
+      "title": "Esta fue la causa oficial de muerte de Clint Eastwood y el destino de sus cenizas",
+      "url": "https://eldia.com.do/esta-fue-la-causa-oficial-de-muerte-de-clint-eastwood-y-el-destino-de-sus-cenizas",
       "source_name": "El Día · Económicas",
       "relevance": null,
       "señales": [],
-      "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
-      "fetched_at": "2027-01-01T20:48:27.410772+00:00"
+      "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
+      "fetched_at": "2027-01-01T22:32:30.622583+00:00"
     },
     {
-      "id": "n_970cd7347a5deb2f",
-      "motivo": "sin_detalle",
-      "motivo_texto": "El articulo no devolvio datos utiles",
-      "title": "La Batalla de la Fe 2027 EN VIVO | Transmisión especial",
-      "url": "https://eldia.com.do/la-batalla-de-la-fe-2027-en-vivo-transmision-especial",
+      "id": "n_5e2685e8ac7fd966",
+      "motivo": "sin_cuerpo",
+      "motivo_texto": "No se pudo leer el cuerpo del articulo",
+      "title": "Sean 'Diddy' Combs podría salir de prisión antes de tiempo",
+      "url": "https://eldia.com.do/sean-diddy-combs-podria-salir-de-prision-antes-de-tiempo",
       "source_name": "El Día · Económicas",
       "relevance": null,
       "señales": [],
-      "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
-      "fetched_at": "2027-01-01T20:48:27.586961+00:00"
+      "detalle": "Ni la URL original ni una cobertura alterna se pudieron leer",
+      "fetched_at": "2027-01-01T22:32:30.642133+00:00"
     },
     {
       "id": "n_2e5f049cb6ce1c16",
@@ -686,7 +801,7 @@
       "relevance": null,
       "señales": [],
       "detalle": "el feed la fecha 2026-12-30, ventana 2026-12-31 a 2027-01-01",
-      "fetched_at": "2027-01-01T20:48:36.984595+00:00"
+      "fetched_at": "2027-01-01T22:32:37.063607+00:00"
     },
     {
       "id": "n_fe39c9fd1c48213f",
@@ -698,7 +813,7 @@
       "relevance": null,
       "señales": [],
       "detalle": "el feed la fecha 2026-12-30, ventana 2026-12-31 a 2027-01-01",
-      "fetched_at": "2027-01-01T20:48:36.984751+00:00"
+      "fetched_at": "2027-01-01T22:32:37.063887+00:00"
     },
     {
       "id": "n_a59350ffbce30e63",
@@ -710,7 +825,7 @@
       "relevance": null,
       "señales": [],
       "detalle": "el feed la fecha 2026-12-30, ventana 2026-12-31 a 2027-01-01",
-      "fetched_at": "2027-01-01T20:48:36.984852+00:00"
+      "fetched_at": "2027-01-01T22:32:37.064003+00:00"
     },
     {
       "id": "n_03edc34100c959bd",
@@ -722,7 +837,7 @@
       "relevance": null,
       "señales": [],
       "detalle": "el feed la fecha 2026-12-30, ventana 2026-12-31 a 2027-01-01",
-      "fetched_at": "2027-01-01T20:48:36.985040+00:00"
+      "fetched_at": "2027-01-01T22:32:37.064147+00:00"
     },
     {
       "id": "n_6b236240c594e8e9",
@@ -734,7 +849,7 @@
       "relevance": null,
       "señales": [],
       "detalle": "el feed la fecha 2026-12-30, ventana 2026-12-31 a 2027-01-01",
-      "fetched_at": "2027-01-01T20:48:36.985134+00:00"
+      "fetched_at": "2027-01-01T22:32:37.064252+00:00"
     },
     {
       "id": "n_bf9d0a6b14410a4a",
@@ -746,7 +861,7 @@
       "relevance": null,
       "señales": [],
       "detalle": "el feed la fecha 2026-12-30, ventana 2026-12-31 a 2027-01-01",
-      "fetched_at": "2027-01-01T20:48:36.985253+00:00"
+      "fetched_at": "2027-01-01T22:32:37.064424+00:00"
     },
     {
       "id": "n_b55dbd67c0630da9",
@@ -758,7 +873,7 @@
       "relevance": null,
       "señales": [],
       "detalle": "el feed la fecha 2026-12-30, ventana 2026-12-31 a 2027-01-01",
-      "fetched_at": "2027-01-01T20:48:36.985348+00:00"
+      "fetched_at": "2027-01-01T22:32:37.064522+00:00"
     },
     {
       "id": "n_2c8e55bafbe31598",
@@ -770,19 +885,55 @@
       "relevance": null,
       "señales": [],
       "detalle": "el feed la fecha 2026-12-14, ventana 2026-12-31 a 2027-01-01",
-      "fetched_at": "2027-01-01T20:48:36.985463+00:00"
+      "fetched_at": "2027-01-01T22:32:37.064657+00:00"
     },
     {
-      "id": "n_a29a4453c90fcc46",
-      "motivo": "sin_detalle",
-      "motivo_texto": "El articulo no devolvio datos utiles",
-      "title": "Precio del dólar en República Dominicana hoy, viernes 01 de enero: cuánto cuesta el USD a DOP, compra y venta - El Comercio Perú",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNZ0xoU0gwbHNYRk95UEd3X28zTVN1amp2SERMRzlSekthamFFR0UxTUdEQ214ZnVsdFptcHY1aGJjdnNCUUdQb1FLQ1VjRlBBT3htSmlyYXZkeml1WHlRTW5iaWlKY1BUT3FMdjJDYlFfQ21tclBQSnROXzNHLWwwRFYtUFJKbzB6cEpyVmNFZ2lld1F2ZURnR3RiUm5lVm5oc3pHdlhFZERMdDRxdzlMSkJ0MnlvbTZqTkc0aVMzczNVNklUcF9XRGNCb2kxUnFmS3ZGLU16bWNwUk0xdzhFbXBDN2Z4Q1ZfWFIxbUFpWElYeEpZ?oc=5",
+      "id": "n_76d356e4ad43cb47",
+      "motivo": "vieja",
+      "motivo_texto": "Publicada fuera del dia editorial en curso",
+      "title": "Banco Central incrementa tasa de política monetaria a 5.75% anual - www.superregional.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOWdaRUxwa0YxbTU0c3E1RjdrTHUxalZINzhUV2xmSkRvUG9EUkpfQWdiNTNMQmZtZDNHZ0J3UTQyQ1dvd3hkd1pITlZLMFlLd2g2NDNjSXQ2NnJmSEljWUY3OVJ0S19kNzJkOTI5RXNiZlllTlhNdVV6cnBVNF9SV0pWdk1TNlhNcmc3N2ZiRGxwaWYxR0RDeUxJbkRMdTBBajBZVExB?oc=5",
       "source_name": "Google News · BCRD y política monetaria",
       "relevance": null,
       "señales": [],
-      "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
-      "fetched_at": "2027-01-01T20:48:46.195064+00:00"
+      "detalle": "el feed la fecha 2026-12-30, ventana 2026-12-31 a 2027-01-01",
+      "fetched_at": "2027-01-01T22:32:37.064808+00:00"
+    },
+    {
+      "id": "n_67e1e55d06ef1af4",
+      "motivo": "vieja",
+      "motivo_texto": "Publicada fuera del dia editorial en curso",
+      "title": "El Banco Central de la República informó que las tasas de cambio para la compra y venta del Dólar Estadounidense para este 13 de diciembre de 2026, son de RD$61.9267/US$ y RD$62.2909/US$, respectivamente, las cuales servirán de referencia para la - Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9RZUkxS3pfM3hsck90U19iTUJMdVdKYzdkQUl3R1ZlNHVvSUlXdnFTdWlkaDZLT0VzbGhFU25WemlvVGFEbTRqc3lBbXM0aldLYmpQOHhR?oc=5",
+      "source_name": "Google News · BCRD y política monetaria",
+      "relevance": null,
+      "señales": [],
+      "detalle": "el feed la fecha 2026-12-13, ventana 2026-12-31 a 2027-01-01",
+      "fetched_at": "2027-01-01T22:32:37.064926+00:00"
+    },
+    {
+      "id": "n_b690338a18c430f5",
+      "motivo": "vieja",
+      "motivo_texto": "Publicada fuera del dia editorial en curso",
+      "title": "Asimismo, precisó que la tasa de compra del mercado spot será utilizada para la revaluación diaria de los activos y pasivos denominados en moneda extranjera, conforme a la Undécima Resolución de la Junta Monetaria, de fecha 14 de agosto de 2003. La i - Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0yWmI3LU1BN3NKdUpBOHJobWJVOGFVUFRoQWkxTEFBUVN6ZTV5cEwtNUZ3SllLa0dMcGhhYW01QUZCcElJN1BtQV9vVUFjdWZNbWc?oc=5",
+      "source_name": "Google News · BCRD y política monetaria",
+      "relevance": null,
+      "señales": [],
+      "detalle": "el feed la fecha 2026-12-18, ventana 2026-12-31 a 2027-01-01",
+      "fetched_at": "2027-01-01T22:32:37.065135+00:00"
+    },
+    {
+      "id": "n_1caf538dc22f75d0",
+      "motivo": "vieja",
+      "motivo_texto": "Publicada fuera del dia editorial en curso",
+      "title": "Banco Central aumenta en 25 puntos básicos su tasa de interés - El Dia.com.do",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQU3ZaUUJaZDJObF9Obk1IVE1XR1JFTklyWVdhQ0tIUmJ4TjlCdXpZVWpUQ25fZmtlSE1RT2FlNGU3bl9XLW9HUHdsWUNEYVRWdmloMVc0MldhemxPNFZreUVuVExFUDZxcGxYeHcxWFVERFY2NUVlVW9zQWNycEFkZkdmYTl3T09xa2Nj?oc=5",
+      "source_name": "Google News · BCRD y política monetaria",
+      "relevance": null,
+      "señales": [],
+      "detalle": "el feed la fecha 2026-12-30, ventana 2026-12-31 a 2027-01-01",
+      "fetched_at": "2027-01-01T22:32:37.065239+00:00"
     },
     {
       "id": "n_df0a9c9c6cc67961",
@@ -794,115 +945,19 @@
       "relevance": null,
       "señales": [],
       "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
-      "fetched_at": "2027-01-01T20:48:53.873490+00:00"
+      "fetched_at": "2027-01-01T22:32:37.441042+00:00"
     },
     {
-      "id": "n_bcdf27762f9de0b8",
-      "motivo": "vieja",
-      "motivo_texto": "Publicada fuera del dia editorial en curso",
-      "title": "Revelan desafíos de la banca dominicana para el 2027 - Listín Diario",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUnFMODlTdlViQmNTVXIxLWs3cHkxZWhjd2FLY2JjVnc2WTgzNUF2OTBHd052UXhHWk9LMkNRNEM0R3FCRUJvVWFzaF9CeFhZWHRoeFhnNWNlOVVoNDY5bFZaVUhQeVExQnV2ZG52QUdfYkN0ZWZkY0dBLUkySG9WWk5WQkhEMEtNRnNQTnE2Yl9FUjE2U3Bjb2IxeFpzRFZnY19UddIBqgFBVV95cUxNUi1JdmxiUjN3WmVrcVV5RXJJN2FjNGxaUnFqSzNTU0tOdUtYNmUtb3V2OHZhckhYdTNzNWxKM1ktcHA4LUFhOUJJdEdZVWo1Ynhvc0VFSUtrVmljZ0tON1Y2SWlyWXQ1emljWi1vT3gtMzNKQnowQkR1bDVkc09fcjBtVUNjcjdESU40MjJ3aVRORTVsYnk1Z0d5Zy02c1oxbUZUcFI0Z1pLdw?oc=5",
-      "source_name": "Google News · Banca y Superintendencia",
+      "id": "n_0bac712357324361",
+      "motivo": "sin_detalle",
+      "motivo_texto": "El articulo no devolvio datos utiles",
+      "title": "Precio del dólar en República Dominicana hoy, jueves 31 de diciembre: cuánto cuesta el USD a DOP, compra y venta - El Comercio Perú",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOc2tZR19iZDZqLVFUdFRPeGVNR0g4eXFpRWZQTUs0TldwSVVZZDUzS3NKdWV0Y2Z1aXZRQ2QzQUZhdUN4UGx6OG5TQWRuTE1TOVk5SG56SHVuX3hTR0V0YTRZM2c0WVhfOHpKdG91eDI2M2UtZTVheEVPeHFuc3BFczMxUXoxczk4bFhocHBOM0VPSW1TUHlOaXppWkZLaFRxaEVPZ01Dek5Ia0pXLWpUTmlzdWxOd1V0WTNFNnJscEQ2QXczMjdxcGx3T0llTEtxM1RKazdQMW5GSmI1elRDT1NYQW1GRUFyVkNRMllnZWZQaVpqRjcwZw?oc=5",
+      "source_name": "Google News · BCRD y política monetaria",
       "relevance": null,
       "señales": [],
-      "detalle": "el feed la fecha 2026-12-29, ventana 2026-12-31 a 2027-01-01",
-      "fetched_at": "2027-01-01T20:49:01.398241+00:00"
-    },
-    {
-      "id": "n_782226ccc7173d29",
-      "motivo": "vieja",
-      "motivo_texto": "Publicada fuera del dia editorial en curso",
-      "title": "Superintendencia de Bancos ordena devolver RD$144 mm - AlMomento.net",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1USXNrZmVZZnFkM1NxNTVJRUxhYWV5RFMzUEtGNEJzbEZmOGUycUxCa010RGV0MlZQRzZ2Q3pDR3JzNk55RVlsM2R4cURzeHhYalBoczd4MkxUby1jTmtJSy1oajJHVzhIbHpkd3U5TkhFMTlQWXBKVUpxeVlmaFU?oc=5",
-      "source_name": "Google News · Banca y Superintendencia",
-      "relevance": null,
-      "señales": [],
-      "detalle": "el feed la fecha 2026-12-29, ventana 2026-12-31 a 2027-01-01",
-      "fetched_at": "2027-01-01T20:49:01.398343+00:00"
-    },
-    {
-      "id": "n_91d15a8da7ab112c",
-      "motivo": "vieja",
-      "motivo_texto": "Publicada fuera del dia editorial en curso",
-      "title": "El Ministerio de Medio Ambiente, la Superintendencia de Bancos y GGGI impulsan plataforma para fortalecer las finanzas sostenibles - Presidencia de la República Dominicana",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMkVVT3FZVlpMdncxbC1HREs2eTJ3WTZmb3FRdWVPTmtDa1pZRm90bXNoLU1GYldsd3ZfOXJxdTZsQXBUTDNZd04wcHlfeVdrLUU5Y2RXQ3Aya3N2WkZXNWRWSnlOWUp4a3FuTHNUZHBXOGw1SFB1bVRpazNJVVB6YWs0Wkt4cHNmd1hnYVcySnAzYTFQeVhjdlp4TTZBSm1Zc19XN2NuVWdHbjhLU2ZyM2hmN3dURzdyWFFRVGxSSkRUZw?oc=5",
-      "source_name": "Google News · Banca y Superintendencia",
-      "relevance": null,
-      "señales": [],
-      "detalle": "el feed la fecha 2026-12-23, ventana 2026-12-31 a 2027-01-01",
-      "fetched_at": "2027-01-01T20:49:01.398462+00:00"
-    },
-    {
-      "id": "n_707feb7f9d395580",
-      "motivo": "vieja",
-      "motivo_texto": "Publicada fuera del dia editorial en curso",
-      "title": "Los reclamos bancarios aumentan un 30.8% en Panamá en dos años, impulsados por las transacciones no reconocidas - Infobae",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNbjVRVjRoUGkxSEsxVmhZYjBkaGM5V2E2ZV9XSURaR1VWMEQtR1YyX0lFSE1qeE00SVlibld4akllU3R3V3FJU2REek1mXzhhX1FsQkg5UnBHcllBMzJMR1FBMnJXcGJjNk54eTcxaTlXTUVLQmZGSnhlMkJnU2xScTc2V3YzVXh5Y1pTbkNnVWktZkpCZUJvOUlSVFVYR2FBOFhBYUxRM2ZfbnE5WjlaYlpLblZVNkhDaFBtRkk2MVBUcTFvUEZLVjB1VjBGbmZSUkpEeFRmZXlOSktkcEFVZXJMWklwUdIBgAJBVV95cUxPQVEteXhKVEVUVXdWN1FUSWRnX04wV0dGTF9SWVdHUzkxeGJzOXhhTWpaem9xdUFNSFpJdUd2eEIxRFg4NjVnRGFPZGJocmJ4aEZIenQyREV5c3phQ0N4czdPWFBIN05fUUlWT2Zuemc3VmRaVXVlZWtJbUtNSkFNUUhQeHctanlLeFJGaGpHN0hzVHF2QmRVUFNFVGM4bnFyMHJzV1g2MEwyZ0VRWkpYZUxWVTVkb2pTTWhjbXBURXZjY1p0VjFGRU00RG9VaGdtYThPYWhuenJhQVNxM2NnaGpleUZpdkZZdERJTEZ0NkV5ajVKb2ljNnAydkNGRXNB?oc=5",
-      "source_name": "Google News · Banca y Superintendencia",
-      "relevance": null,
-      "señales": [],
-      "detalle": "el feed la fecha 2026-12-28, ventana 2026-12-31 a 2027-01-01",
-      "fetched_at": "2027-01-01T20:49:01.398570+00:00"
-    },
-    {
-      "id": "n_78f48eceb0fcc0e3",
-      "motivo": "vieja",
-      "motivo_texto": "Publicada fuera del dia editorial en curso",
-      "title": "Ministerio de Defensa, Superintendencia de Bancos e ISSFA aportan al análisis de la seguridad social de FF.AA. - Asamblea Nacional del Ecuador",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOWhpdURRU0xmY0Z4QzhsV2ZCaVNVUy1sYW9PUnAzeWdMa1kxRnhjdUYtSWQ2Mk9kMk40QkJ3Y1VKclVXYmVwU3NENjhWLVJwNUpBeHJRVzZIQXY2LUltM3JYWGdGSklTSFU2ZmlmNWpKRmE1eTJOV2dhZVhBVUhwQjhOZDBwU0p1TjI5TW51Q1VsU29McVdUY2wwdUVCTzI4aHIwWXFQdw?oc=5",
-      "source_name": "Google News · Banca y Superintendencia",
-      "relevance": null,
-      "señales": [],
-      "detalle": "el feed la fecha 2026-12-18, ventana 2026-12-31 a 2027-01-01",
-      "fetched_at": "2027-01-01T20:49:01.398666+00:00"
-    },
-    {
-      "id": "n_08ee7cc303fcfb90",
-      "motivo": "vieja",
-      "motivo_texto": "Publicada fuera del dia editorial en curso",
-      "title": "Superintendencia de Bancos ordena devolver RD$144 millones a usuarios financieros en 2026 - El Dia.com.do",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVGp6OENoWWZ6RWFzZmd0bkZCUlNFV2xSM3lHUHhsYW02WG1GRDRqU1prVGxoUkdxRUFiNjAtTnVDVUF4c3ZJN21BdElmclc5MzNSY3J2M0tCb0JldHlkcTdDX3RvNXc2cjdyVTE4ZGZ3eXVxRldiTUoxaUk3TjJsbHNyaGQ5RDh5RHQ5QVJDb0t5YlBycjNjSXUxdnhxa0xfRkZ1ZEhuSEJBUGY0Nm9V?oc=5",
-      "source_name": "Google News · Banca y Superintendencia",
-      "relevance": null,
-      "señales": [],
-      "detalle": "el feed la fecha 2026-12-28, ventana 2026-12-31 a 2027-01-01",
-      "fetched_at": "2027-01-01T20:49:01.398759+00:00"
-    },
-    {
-      "id": "n_f8bb68bb3cbdb7aa",
-      "motivo": "vieja",
-      "motivo_texto": "Publicada fuera del dia editorial en curso",
-      "title": "Superintendencia de Bancos ordena devolver RD$ 144 millones a usuarios entre enero y noviembre - Z Digital",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPM1M0bHdEZzJhSWFmMDkxR0tRamlhSXBsNWFqV3JqMlVtVGFsdXUyMFpUZjlHNUNBNjk1MkE0YmdFSlpqOVJlTl9Ma0pYOWlUbTdZUlRQUURmalYxamY3OG5kN0ZKTjJDTi1jRzdZR25RMVIxQ2FYWklMMThMWi1lQzhkbGpHMDV3djlwenc3Y1QzblgzVHBMZmdIZUtpNGQzdWpaNDdRUjNNeHZsdC1qQ1lwWGVZUUVxWlE?oc=5",
-      "source_name": "Google News · Banca y Superintendencia",
-      "relevance": null,
-      "señales": [],
-      "detalle": "el feed la fecha 2026-12-28, ventana 2026-12-31 a 2027-01-01",
-      "fetched_at": "2027-01-01T20:49:01.398850+00:00"
-    },
-    {
-      "id": "n_b12b746f2e8fb53d",
-      "motivo": "vieja",
-      "motivo_texto": "Publicada fuera del dia editorial en curso",
-      "title": "Superintendencia de Bancos ordena devolver RD$ 144 millones a usuarios financieros en 2026 - Acento",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONDMwYmJIX1VFUXI0QmJjTkx1dV9zQlpjWWxiM3UzR18tZjMySVZQQXduZEdQLWhvRllpcGxGbkZqWHl1RVF1QXQ2dWszTnl6MmV6NkdOWlNqQnRvdjVtVHAyZVNUVV9JYWVoenVSLUdxVVBHWVVackVDYmVXSzFuYTEzbkFvWE51b2MyY0dkWWpMc0txaE5hc0VvNHNEUUNfOUdXMk9weV9RaldRVXB1dEFXMF9xNGtkZE1sc1RIOXVQX0Y5cklBR2lNOUg5UdIBzgFBVV95cUxONDMwYmJIX1VFUXI0QmJjTkx1dV9zQlpjWWxiM3UzR18tZjMySVZQQXduZEdQLWhvRllpcGxGbkZqWHl1RVF1QXQ2dWszTnl6MmV6NkdOWlNqQnRvdjVtVHAyZVNUVV9JYWVoenVSLUdxVVBHWVVackVDYmVXSzFuYTEzbkFvWE51b2MyY0dkWWpMc0txaE5hc0VvNHNEUUNfOUdXMk9weV9RaldRVXB1dEFXMF9xNGtkZE1sc1RIOXVQX0Y5cklBR2lNOUg5UQ?oc=5",
-      "source_name": "Google News · Banca y Superintendencia",
-      "relevance": null,
-      "señales": [],
-      "detalle": "el feed la fecha 2026-12-28, ventana 2026-12-31 a 2027-01-01",
-      "fetched_at": "2027-01-01T20:49:01.398945+00:00"
-    },
-    {
-      "id": "n_208f6e8c18ea01c4",
-      "motivo": "vieja",
-      "motivo_texto": "Publicada fuera del dia editorial en curso",
-      "title": "Superintendencia de Bancos dispone devolución de 144 millones de pesos a usuarios financieros - Proceso.com.do",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNOGtkelpLQjlTRFc2eVFjMnVSWFVSaXlHaGRQS0c3ZkZZaklWY2JJM2ZQOVBCc05jS0NTWEY5VVVKQk5yNV9oNEFNX3ZoaFJIdXloRVdCMXlaWjRnY19Pejd6Y3NIX05mRkdyR3JaU0xzRHNXd0c2Z0FPTDktY1JncUJ0bHNjUU11WThJcnpSMW9jdlFGbS14blZBUTR2NHpxUi1ONkFheGlzeWVDajFHYk95bUx5dW5uNmVIbWUxT0RXeEhKRGln?oc=5",
-      "source_name": "Google News · Banca y Superintendencia",
-      "relevance": null,
-      "señales": [],
-      "detalle": "el feed la fecha 2026-12-28, ventana 2026-12-31 a 2027-01-01",
-      "fetched_at": "2027-01-01T20:49:01.399037+00:00"
+      "detalle": "Sin cuota de Gemini y sin señal institucional que la sostenga",
+      "fetched_at": "2027-01-01T22:32:38.458514+00:00"
     }
   ]
 }
